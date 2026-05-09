@@ -1,0 +1,2954 @@
+[
+  {
+    "fact": "Blood is approximately 60% plasma containing antigens and antibodies and approximately 40% formed elements including RBCs and WBCs containing antigens.",
+    "concept": "Blood composition",
+    "objective": 1,
+    "priority": "medium",
+    "queries": [
+      "blood composition plasma formed elements percentage",
+      "blood 60% plasma 40% cells",
+      "blood antigens antibodies location",
+      "plasma vs formed elements blood"
+    ]
+  },
+  {
+    "fact": "For safe blood transfusions, transfused antigens must match the patient's blood type.",
+    "concept": "Transfusion compatibility principle",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "blood transfusion antigen matching requirement",
+      "safe transfusion blood type compatibility",
+      "why match blood type transfusion",
+      "transfusion antigen compatibility"
+    ]
+  },
+  {
+    "fact": "Incompatible transfusion can cause life-threatening complications including hemolysis leading to shock, acute renal failure, and DIC.",
+    "concept": "Transfusion complications",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "hemolytic transfusion reaction complications",
+      "transfusion reaction shock renal failure DIC",
+      "incompatible blood transfusion outcomes",
+      "hemolysis acute kidney injury DIC transfusion"
+    ]
+  },
+  {
+    "fact": "Incompatible transfusion can cause anaphylaxis ranging from urticaria to shock.",
+    "concept": "Transfusion anaphylaxis",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "transfusion reaction anaphylaxis presentation",
+      "blood transfusion urticaria to shock",
+      "anaphylactic transfusion reaction spectrum",
+      "transfusion allergy urticaria anaphylaxis"
+    ]
+  },
+  {
+    "fact": "Natural antibodies are present without prior exposure by transfusion, injection, or pregnancy.",
+    "concept": "Natural antibodies definition",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "natural antibodies blood no prior exposure",
+      "natural vs immune antibodies transfusion",
+      "antibodies without transfusion pregnancy",
+      "natural blood antibodies definition"
+    ]
+  },
+  {
+    "fact": "Natural antibodies are mostly cold-reacting antibodies composed of IgM that react at room temperature or below body temperature and activate complement.",
+    "concept": "Natural antibodies characteristics",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "natural antibodies cold reacting IgM",
+      "IgM room temperature complement activation",
+      "cold agglutinins natural antibodies",
+      "natural antibodies complement IgM"
+    ]
+  },
+  {
+    "fact": "Natural antibodies are most commonly directed against RBC ABO/ABH antigens.",
+    "concept": "Natural antibodies specificity",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "natural antibodies ABO ABH antigens",
+      "anti-ABO natural antibodies",
+      "ABO antibodies naturally occurring",
+      "ABH antigen natural antibodies"
+    ]
+  },
+  {
+    "fact": "Natural ABO antibodies are clinically significant when active at 37 degrees Celsius and cause intravascular hemolysis.",
+    "concept": "ABO antibodies clinical significance",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "ABO antibodies 37C intravascular hemolysis",
+      "anti-ABO body temperature significance",
+      "ABO antibodies intravascular destruction",
+      "natural ABO antibodies hemolysis mechanism"
+    ]
+  },
+  {
+    "fact": "Immune antibodies develop in people exposed to RBC antigens through transfusion, injection, or pregnancy.",
+    "concept": "Immune antibodies definition",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "immune antibodies RBC exposure alloimmunization",
+      "immune blood antibodies prior sensitization",
+      "alloimmunization RBC antigens",
+      "immune antibodies transfusion pregnancy"
+    ]
+  },
+  {
+    "fact": "Immune antibodies are mostly warm-reacting antibodies composed of IgG that bind antigen best at 37 degrees Celsius (body temperature).",
+    "concept": "Immune antibodies characteristics",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "immune antibodies warm reacting IgG",
+      "IgG antibodies 37C body temperature",
+      "warm antibodies IgG transfusion",
+      "immune antibodies body temperature binding"
+    ]
+  },
+  {
+    "fact": "The most common immune antibodies include anti-Rh, anti-Kell, anti-Duffy, and anti-Kidd.",
+    "concept": "Common immune antibodies",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "most common alloantibodies Rh Kell Duffy Kidd",
+      "anti-Rh anti-Kell immune antibodies",
+      "common RBC alloantibodies transfusion",
+      "Rh Kell Duffy Kidd antibodies"
+    ]
+  },
+  {
+    "fact": "Immune antibodies are usually hemolytic via opsonized RBCs causing extravascular hemolysis.",
+    "concept": "Immune antibodies mechanism",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "IgG antibodies extravascular hemolysis mechanism",
+      "opsonized RBCs spleen macrophages",
+      "extravascular hemolysis immune antibodies",
+      "IgG mediated RBC destruction extravascular"
+    ]
+  },
+  {
+    "fact": "Detection of IgG antibodies requires the use of anti-human globulin (Coombs reagent).",
+    "concept": "IgG antibody detection method",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "Coombs reagent anti-human globulin IgG detection",
+      "AHG test IgG antibodies",
+      "Coombs test warm antibodies",
+      "anti-human globulin IgG detection"
+    ]
+  },
+  {
+    "fact": "After antigen stimulation is removed, antibody titers fall to usually undetectable levels within days to weeks, but memory B cells remain.",
+    "concept": "Antibody titer kinetics",
+    "objective": 1,
+    "priority": "medium",
+    "queries": [
+      "antibody titers fall after antigen removal",
+      "memory B cells persist antibody titer decline",
+      "antibody levels undetectable days weeks",
+      "transfusion antibody titer kinetics"
+    ]
+  },
+  {
+    "fact": "Most cold antibodies are clinically insignificant, including anti-Lea, anti-Leb, anti-M, anti-N, and anti-P.",
+    "concept": "Cold antibodies significance",
+    "objective": 1,
+    "priority": "medium",
+    "queries": [
+      "clinically insignificant cold antibodies",
+      "anti-Lewis anti-M anti-N cold antibodies",
+      "Lewis MN P antibodies clinical significance",
+      "cold agglutinins not clinically significant"
+    ]
+  },
+  {
+    "fact": "The ABO blood group is a major exception to cold antibody clinical insignificance because it causes acute/immediate hemolytic transfusion reactions at body temperature.",
+    "concept": "ABO exception to cold antibodies",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "ABO antibodies exception cold antibodies",
+      "ABO immediate hemolytic transfusion reaction",
+      "ABO antibodies body temperature active",
+      "why ABO antibodies clinically significant"
+    ]
+  },
+  {
+    "fact": "Warm antibodies are usually associated with delayed hemolytic transfusion reactions and hemolytic disease of the fetus and newborn (HDFN).",
+    "concept": "Warm antibodies complications",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "warm antibodies delayed hemolytic transfusion reaction",
+      "IgG antibodies HDFN erythroblastosis fetalis",
+      "warm antibodies DHTR HDFN",
+      "IgG delayed hemolysis fetal disease"
+    ]
+  },
+  {
+    "fact": "IgM antibodies have five antibody units bound together with a total of ten antigen binding sites.",
+    "concept": "IgM structure",
+    "objective": 1,
+    "priority": "medium",
+    "queries": [
+      "IgM pentamer structure five antibodies",
+      "IgM ten antigen binding sites",
+      "IgM structure molecular size",
+      "pentameric IgM antibody"
+    ]
+  },
+  {
+    "fact": "IgM is a large molecule that can span red cells in circulation and cause direct agglutination.",
+    "concept": "IgM agglutination mechanism",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "IgM spans red cells agglutination",
+      "IgM direct hemagglutination mechanism",
+      "IgM large molecule RBC bridging",
+      "why IgM causes agglutination"
+    ]
+  },
+  {
+    "fact": "IgG has only two antigen binding sites and is smaller than IgM.",
+    "concept": "IgG structure",
+    "objective": 1,
+    "priority": "medium",
+    "queries": [
+      "IgG two antigen binding sites structure",
+      "IgG smaller than IgM size",
+      "IgG antibody structure molecular",
+      "IgG bivalent antibody"
+    ]
+  },
+  {
+    "fact": "IgG is the vast majority of antibody within a person's circulation.",
+    "concept": "IgG abundance",
+    "objective": 1,
+    "priority": "low",
+    "queries": [
+      "IgG most abundant antibody serum",
+      "IgG predominant immunoglobulin",
+      "majority antibody circulation IgG",
+      "IgG concentration blood"
+    ]
+  },
+  {
+    "fact": "IgM is highly effective at activating complement.",
+    "concept": "IgM complement activation",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "IgM complement activation efficiency",
+      "IgM activates complement cascade",
+      "IgM best complement fixer",
+      "IgM mediated complement hemolysis"
+    ]
+  },
+  {
+    "fact": "IgG can also activate complement but is less efficient than IgM.",
+    "concept": "IgG complement activation",
+    "objective": 1,
+    "priority": "medium",
+    "queries": [
+      "IgG complement activation capability",
+      "IgG can fix complement less than IgM",
+      "IgG mediated complement hemolysis",
+      "IgG complement activation efficiency"
+    ]
+  },
+  {
+    "fact": "IgG can cross the placenta, while IgM cannot.",
+    "concept": "IgG placental transfer",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "IgG crosses placenta HDFN",
+      "IgG placental transfer maternal fetal",
+      "why IgG crosses placenta IgM does not",
+      "placental IgG transport"
+    ]
+  },
+  {
+    "fact": "IgE antibodies bind to mast cells and basophils and are involved in Type I hypersensitivity reactions.",
+    "concept": "IgE function",
+    "objective": 1,
+    "priority": "medium",
+    "queries": [
+      "IgE mast cells basophils binding",
+      "IgE Type I hypersensitivity mechanism",
+      "IgE allergic reactions anaphylaxis",
+      "IgE mediated hypersensitivity"
+    ]
+  },
+  {
+    "fact": "RBC antigens that are proteins (e.g., Rh) are direct gene products.",
+    "concept": "Protein RBC antigens",
+    "objective": 1,
+    "priority": "medium",
+    "queries": [
+      "Rh antigens protein direct gene product",
+      "protein RBC antigens genetic",
+      "Rh antigen protein gene expression",
+      "RBC protein antigens direct coding"
+    ]
+  },
+  {
+    "fact": "RBC antigens that are carbohydrates (e.g., ABO) are determined indirectly by the action of enzymes.",
+    "concept": "Carbohydrate RBC antigens",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "ABO antigens carbohydrate enzyme synthesis",
+      "glycosyltransferases ABO antigens",
+      "carbohydrate RBC antigens indirect gene product",
+      "ABO antigen enzyme determination"
+    ]
+  },
+  {
+    "fact": "Glycosyltransferases add carbohydrates to a basic precursor substance oligosaccharide chain called paragloboside to form ABO antigens.",
+    "concept": "ABO antigen synthesis",
+    "objective": 1,
+    "priority": "medium",
+    "queries": [
+      "glycosyltransferases paragloboside ABO synthesis",
+      "paragloboside precursor ABO antigens",
+      "ABO antigen carbohydrate addition",
+      "glycosyltransferase ABO blood group"
+    ]
+  },
+  {
+    "fact": "The H gene transfers a terminal fucose to paragloboside to create H antigen/substance.",
+    "concept": "H antigen formation",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "H gene fucose transfer H antigen",
+      "H substance fucose paragloboside",
+      "H antigen synthesis fucosyltransferase",
+      "H gene H antigen formation"
+    ]
+  },
+  {
+    "fact": "The O gene does not produce an active enzyme, leaving H substance unmodified.",
+    "concept": "O blood type mechanism",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "O gene amorph no enzyme",
+      "type O unmodified H substance",
+      "O blood type H antigen only",
+      "O gene inactive enzyme"
+    ]
+  },
+  {
+    "fact": "Type O blood is unmodified H precursor without A or B antigens.",
+    "concept": "Type O blood composition",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "type O blood H antigen only",
+      "O blood type no A or B antigens",
+      "type O H substance composition",
+      "O blood group antigen profile"
+    ]
+  },
+  {
+    "fact": "ABO and Rh determine a person's blood type/group for suitability in blood transfusion.",
+    "concept": "Blood typing systems",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "ABO Rh blood type determination",
+      "blood group ABO and Rh systems",
+      "ABO Rh transfusion compatibility",
+      "blood typing ABO Rh importance"
+    ]
+  },
+  {
+    "fact": "ABO antigens are the most immunogenic of all blood group antigens.",
+    "concept": "ABO antigen immunogenicity",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "ABO most immunogenic blood group antigens",
+      "ABO antigen immunogenicity highest",
+      "most immunogenic RBC antigens ABO",
+      "ABO immunologic significance"
+    ]
+  },
+  {
+    "fact": "ABO genes produce enzymes that form complex carbohydrates with antigens varying due to terminal sugar epitopes.",
+    "concept": "ABO antigen structure",
+    "objective": 1,
+    "priority": "medium",
+    "queries": [
+      "ABO antigens terminal sugar epitopes",
+      "ABO complex carbohydrates terminal sugars",
+      "ABO antigen carbohydrate structure",
+      "terminal sugars define ABO type"
+    ]
+  },
+  {
+    "fact": "Type O (H) blood has fucose as the terminal sugar.",
+    "concept": "Type O terminal sugar",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "type O blood fucose terminal sugar",
+      "H antigen fucose epitope",
+      "O blood type fucose carbohydrate",
+      "fucose H substance type O"
+    ]
+  },
+  {
+    "fact": "Type A blood has N-acetyl-galactosamine as the terminal sugar.",
+    "concept": "Type A terminal sugar",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "type A blood N-acetyl-galactosamine sugar",
+      "A antigen N-acetylgalactosamine epitope",
+      "type A terminal sugar structure",
+      "N-acetylgalactosamine A blood type"
+    ]
+  },
+  {
+    "fact": "Type B blood has galactose as the terminal sugar.",
+    "concept": "Type B terminal sugar",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "type B blood galactose terminal sugar",
+      "B antigen galactose epitope",
+      "type B galactose carbohydrate",
+      "galactose B blood type"
+    ]
+  },
+  {
+    "fact": "Blood type O is the most common worldwide, followed by A, then B, and AB is the least common.",
+    "concept": "Blood type prevalence",
+    "objective": 1,
+    "priority": "medium",
+    "queries": [
+      "blood type O most common worldwide",
+      "ABO blood group distribution prevalence",
+      "type O A B AB frequency",
+      "most common blood type globally"
+    ]
+  },
+  {
+    "fact": "Bombay phenotype is rare and is due to a lack of H antigens.",
+    "concept": "Bombay phenotype definition",
+    "objective": 1,
+    "priority": "medium",
+    "queries": [
+      "Bombay phenotype no H antigen",
+      "Bombay blood type rare H deficiency",
+      "Bombay phenotype H antigen absence",
+      "hh blood type Bombay"
+    ]
+  },
+  {
+    "fact": "Bombay phenotype produces naturally occurring anti-A, anti-B, and anti-H antibodies that may cause intravascular hemolysis.",
+    "concept": "Bombay phenotype antibodies",
+    "objective": 1,
+    "priority": "medium",
+    "queries": [
+      "Bombay phenotype anti-H antibodies",
+      "Bombay blood type anti-A anti-B anti-H",
+      "Bombay phenotype intravascular hemolysis",
+      "anti-H antibody Bombay"
+    ]
+  },
+  {
+    "fact": "Bombay phenotype individuals can only receive blood from another person with Bombay phenotype.",
+    "concept": "Bombay phenotype transfusion",
+    "objective": 1,
+    "priority": "medium",
+    "queries": [
+      "Bombay phenotype transfusion compatibility",
+      "Bombay blood type can only receive Bombay",
+      "Bombay phenotype donor requirements",
+      "transfusion Bombay to Bombay only"
+    ]
+  },
+  {
+    "fact": "Laboratory forward grouping detects a patient's RBC sample ABO antigens using anti-A and anti-B reagents.",
+    "concept": "Forward blood typing",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "forward grouping ABO typing method",
+      "forward type anti-A anti-B reagents",
+      "RBC antigen testing forward grouping",
+      "forward ABO typing hemagglutination"
+    ]
+  },
+  {
+    "fact": "Forward grouping is performed with immediate spin centrifugation at room temperature and checked for hemagglutination.",
+    "concept": "Forward grouping technique",
+    "objective": 1,
+    "priority": "medium",
+    "queries": [
+      "forward grouping room temperature immediate spin",
+      "forward type centrifugation hemagglutination",
+      "ABO forward typing technique",
+      "immediate spin forward grouping"
+    ]
+  },
+  {
+    "fact": "Laboratory reverse grouping serves as confirmation of RBC forward grouping results by testing patient serum antibodies against reagent A and B cells.",
+    "concept": "Reverse blood typing",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "reverse grouping confirmation ABO typing",
+      "reverse type patient serum reagent cells",
+      "back type ABO confirmation",
+      "reverse grouping antibody detection"
+    ]
+  },
+  {
+    "fact": "Reverse grouping tests patient serum at immediate spin for hemagglutination with reagent A and B cells.",
+    "concept": "Reverse grouping technique",
+    "objective": 1,
+    "priority": "medium",
+    "queries": [
+      "reverse grouping immediate spin technique",
+      "reverse type hemagglutination testing",
+      "reverse ABO typing method",
+      "reverse grouping room temperature"
+    ]
+  },
+  {
+    "fact": "Typical blood typing routinely involves both ABO forward and reverse testing and Rh typing.",
+    "concept": "Complete blood typing",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "blood type and screen ABO Rh testing",
+      "forward reverse ABO Rh typing routine",
+      "complete blood typing components",
+      "ABO Rh typing procedures"
+    ]
+  },
+  {
+    "fact": "Red cells are surrounded by an ionic cloud that causes them to repel each other at approximately 25 nanometers distance.",
+    "concept": "RBC ionic cloud",
+    "objective": 1,
+    "priority": "low",
+    "queries": [
+      "RBC ionic cloud zeta potential",
+      "red cells repel each other ionic charge",
+      "RBC surface charge repulsion",
+      "ionic cloud RBC agglutination"
+    ]
+  },
+  {
+    "fact": "IgG is 14 nanometers from tip to tip, which is too small to bridge the ionic cloud gap between RBCs and cause direct agglutination.",
+    "concept": "IgG size limitation",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "IgG too small direct agglutination",
+      "IgG 14 nanometers cannot span RBCs",
+      "why IgG requires Coombs reagent",
+      "IgG size ionic cloud gap"
+    ]
+  },
+  {
+    "fact": "IgM is approximately 35 nanometers and can span the distance between RBCs to cause direct agglutination.",
+    "concept": "IgM agglutination capacity",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "IgM 35 nanometers spans RBC gap",
+      "IgM large enough direct agglutination",
+      "IgM bridges red cells hemagglutination",
+      "IgM size allows direct agglutination"
+    ]
+  },
+  {
+    "fact": "Direct antiglobulin test (DAT) detects IgG or C3 attached to patient RBCs in vivo.",
+    "concept": "DAT definition",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "direct Coombs test DAT IgG C3 detection",
+      "DAT in vivo RBC sensitization",
+      "direct antiglobulin test purpose",
+      "DAT detects antibody coated RBCs"
+    ]
+  },
+  {
+    "fact": "Direct antiglobulin test requires anti-human globulin reagent (AHG, Coombs reagent) that acts as a bridge to sensitized cells.",
+    "concept": "DAT methodology",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "DAT uses Coombs reagent AHG",
+      "anti-human globulin bridges sensitized RBCs",
+      "Coombs reagent mechanism DAT",
+      "AHG bridge antibody coated cells"
+    ]
+  },
+  {
+    "fact": "Indirect antiglobulin test (IAT) requires incubating patient IgG antibodies (serum) with reagent red cells to detect in vitro sensitization.",
+    "concept": "IAT definition",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "indirect Coombs test IAT serum antibodies",
+      "IAT in vitro sensitization reagent cells",
+      "indirect antiglobulin test methodology",
+      "IAT antibody screen procedure"
+    ]
+  },
+  {
+    "fact": "DAT is part of clinical workups for hemolytic transfusion reactions (HTR) and hemolytic disease of the fetus and newborn (HDFN).",
+    "concept": "DAT clinical indications",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "DAT indication HTR HDFN workup",
+      "direct Coombs test transfusion reaction",
+      "DAT hemolytic disease fetus newborn",
+      "when to order DAT test"
+    ]
+  },
+  {
+    "fact": "IAT is part of clinical workups for HTR and HDFN and serves as the antibody screen in type and screen procedures.",
+    "concept": "IAT clinical indications",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "IAT antibody screen type and screen",
+      "indirect Coombs HTR HDFN workup",
+      "IAT unexpected antibodies detection",
+      "antibody screen IAT procedure"
+    ]
+  },
+  {
+    "fact": "Type and screen (T&S) determines blood type and screens for patient unexpected antibodies against reagent screening cells.",
+    "concept": "Type and screen definition",
+    "objective": 3,
+    "priority": "high",
+    "queries": [
+      "type and screen T&S procedure",
+      "T&S ABO Rh antibody screen",
+      "type and screen components",
+      "what is type and screen test"
+    ]
+  },
+  {
+    "fact": "Major crossmatch tests donor red blood cells against recipient serum and is necessary for all transfusions.",
+    "concept": "Major crossmatch definition",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "major crossmatch donor RBCs recipient serum",
+      "crossmatch compatibility testing transfusion",
+      "major crossmatch requirement all transfusions",
+      "crossmatch procedure transfusion"
+    ]
+  },
+  {
+    "fact": "Immediate spin crossmatch detects ABO incompatibility only.",
+    "concept": "Immediate spin crossmatch",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "immediate spin crossmatch ABO detection",
+      "IS crossmatch ABO incompatibility",
+      "room temperature crossmatch ABO",
+      "immediate spin detects ABO only"
+    ]
+  },
+  {
+    "fact": "Full crossmatch involves incubation at 37C for significant unexpected IgG antibodies and antiglobulin phase after incubation.",
+    "concept": "Full crossmatch procedure",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "crossmatch 37C incubation antiglobulin phase",
+      "full crossmatch IgG antibody detection",
+      "major crossmatch incubation AHG",
+      "crossmatch procedure 37 degrees"
+    ]
+  },
+  {
+    "fact": "Type and cross (T&C) involves typing and major crossmatch and removes requested blood from inventory making it unavailable for others.",
+    "concept": "Type and crossmatch impact",
+    "objective": 3,
+    "priority": "medium",
+    "queries": [
+      "type and cross removes blood from inventory",
+      "T&C blood reservation unavailable others",
+      "crossmatch reserves blood units",
+      "type and cross vs type and screen"
+    ]
+  },
+  {
+    "fact": "The Rh blood group system is the most clinically important blood group after ABO.",
+    "concept": "Rh system importance",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "Rh second most important blood group",
+      "Rh system clinical significance transfusion",
+      "Rh after ABO importance",
+      "Rh blood group significance"
+    ]
+  },
+  {
+    "fact": "Rh is the most frequent target of alloantibodies caused by transfusions and in mothers alloimmunized to fetal antigens (HDFN).",
+    "concept": "Rh alloimmunization",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "Rh most common alloantibody transfusion",
+      "Rh alloimmunization HDFN pregnancy",
+      "anti-Rh antibodies frequency",
+      "Rh alloimmunization causes"
+    ]
+  },
+  {
+    "fact": "The first Rh antigen defined was the D antigen, and the term Rh positive/negative refers to the D phenotype.",
+    "concept": "Rh D antigen terminology",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "Rh positive negative D antigen",
+      "D antigen Rh status definition",
+      "Rh D phenotype positive negative",
+      "what does Rh positive mean D antigen"
+    ]
+  },
+  {
+    "fact": "The Rh blood group system is comprised of more than 40 individual antigens.",
+    "concept": "Rh system complexity",
+    "objective": 1,
+    "priority": "medium",
+    "queries": [
+      "Rh system over 40 antigens",
+      "Rh blood group multiple antigens",
+      "how many Rh antigens exist",
+      "Rh system antigen number"
+    ]
+  },
+  {
+    "fact": "The most common Rh antigens routinely identified in tests are D (most immunogenic) > c > E > C > e.",
+    "concept": "Rh antigen immunogenicity ranking",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "D antigen most immunogenic Rh",
+      "Rh antigen immunogenicity order D c E C e",
+      "most immunogenic Rh antigens ranking",
+      "Rh D most immunogenic antigen"
+    ]
+  },
+  {
+    "fact": "Approximately 95% of HDFN cases were caused by maternal anti-Rh(D) antibodies before the use of Rh(D) immune globulin.",
+    "concept": "HDFN etiology historical",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "HDFN 95% anti-D before RhIG",
+      "Rh D most common cause HDFN historical",
+      "anti-D antibodies HDFN frequency",
+      "HDFN Rh D etiology"
+    ]
+  },
+  {
+    "fact": "Rh immune globulin (RhIG) is anti-D antibody given to Rh-negative mothers to prevent HDFN.",
+    "concept": "RhIG definition",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "RhIG anti-D antibody prevent HDFN",
+      "Rh immune globulin RhoGAM",
+      "RhIG prevents hemolytic disease newborn",
+      "anti-D immunoglobulin pregnancy"
+    ]
+  },
+  {
+    "fact": "In HDFN, an Rh-negative mother carrying an Rh-positive fetus can become sensitized when fetal blood leaks into maternal circulation across the placenta.",
+    "concept": "HDFN sensitization mechanism",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "HDFN fetomaternal hemorrhage sensitization",
+      "Rh negative mother positive fetus alloimmunization",
+      "fetal blood maternal circulation Rh sensitization",
+      "HDFN mechanism placental leak"
+    ]
+  },
+  {
+    "fact": "First exposure to Rh(D) antigen produces some IgG antibody but not high titers or high affinity, whereas second exposure produces high titer, high affinity antibodies.",
+    "concept": "Rh sensitization primary vs secondary",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "first vs second exposure Rh D antibodies",
+      "primary Rh sensitization low titer",
+      "secondary Rh response high affinity antibodies",
+      "anamnestic response Rh alloimmunization"
+    ]
+  },
+  {
+    "fact": "RhIG binds to fetal Rh(D) positive red cells that leak into maternal circulation and inactivates them, preventing maternal antibody formation.",
+    "concept": "RhIG mechanism of action",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "RhIG mechanism prevents maternal sensitization",
+      "how RhIG works bind fetal RBCs",
+      "Rh immune globulin prevents alloimmunization",
+      "RhIG inactivates fetal cells"
+    ]
+  },
+  {
+    "fact": "HDFN can occur when maternal IgG antibodies cross the placenta in a subsequent Rh-positive pregnancy and cause lysis of fetal RBCs.",
+    "concept": "HDFN pathophysiology",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "HDFN maternal IgG crosses placenta lyses fetal RBCs",
+      "hemolytic disease newborn antibody mechanism",
+      "IgG placental transfer fetal hemolysis",
+      "HDFN erythroblastosis fetalis mechanism"
+    ]
+  },
+  {
+    "fact": "The overall incidence of transfusion reactions is approximately 1%.",
+    "concept": "Transfusion reaction incidence overall",
+    "objective": 5,
+    "priority": "medium",
+    "queries": [
+      "transfusion reaction overall incidence 1%",
+      "how common are transfusion reactions",
+      "transfusion reaction frequency",
+      "overall transfusion reaction rate"
+    ]
+  },
+  {
+    "fact": "Allergic (urticarial) transfusion reactions occur in 1-3% of transfusions.",
+    "concept": "Allergic transfusion reaction incidence",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "allergic transfusion reaction 1-3% incidence",
+      "urticarial transfusion reaction frequency",
+      "allergic reaction blood transfusion rate",
+      "urticaria transfusion incidence"
+    ]
+  },
+  {
+    "fact": "Febrile non-hemolytic transfusion reactions occur in 1-3% of transfusions.",
+    "concept": "FNHTR incidence",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "febrile non-hemolytic transfusion reaction 1-3%",
+      "FNHTR incidence rate",
+      "febrile transfusion reaction frequency",
+      "FNHTR how common"
+    ]
+  },
+  {
+    "fact": "TACO (Transfusion-Associated Circulatory Overload) occurs in approximately 1 in 200 transfusions.",
+    "concept": "TACO incidence",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "TACO incidence 1 in 200 transfusions",
+      "transfusion associated circulatory overload frequency",
+      "TACO rate blood transfusion",
+      "circulatory overload transfusion incidence"
+    ]
+  },
+  {
+    "fact": "Delayed hemolytic transfusion reactions occur in approximately 1 in 2,500 transfusions.",
+    "concept": "DHTR incidence",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "delayed hemolytic transfusion reaction 1 in 2500",
+      "DHTR incidence rate",
+      "delayed hemolysis transfusion frequency",
+      "extravascular hemolysis transfusion incidence"
+    ]
+  },
+  {
+    "fact": "Septic transfusion reaction from bacterial contamination occurs in approximately 1 in 5,000 transfusions.",
+    "concept": "Septic transfusion reaction incidence",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "bacterial contamination transfusion 1 in 5000",
+      "septic transfusion reaction incidence",
+      "transfusion sepsis frequency",
+      "bacterial contamination blood products rate"
+    ]
+  },
+  {
+    "fact": "TRALI (Transfusion-Related Acute Lung Injury) occurs in approximately 1 in 10,000 transfusions.",
+    "concept": "TRALI incidence",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "TRALI incidence 1 in 10000",
+      "transfusion related acute lung injury frequency",
+      "TRALI rate blood transfusion",
+      "TRALI how common"
+    ]
+  },
+  {
+    "fact": "Anaphylactic transfusion reactions occur in approximately 1 in 50,000 transfusions.",
+    "concept": "Anaphylaxis transfusion incidence",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "anaphylactic transfusion reaction 1 in 50000",
+      "anaphylaxis blood transfusion incidence",
+      "severe allergic reaction transfusion rate",
+      "anaphylaxis transfusion frequency"
+    ]
+  },
+  {
+    "fact": "Acute/immediate hemolytic transfusion reactions occur in approximately 1 in 75,000 transfusions.",
+    "concept": "AHTR incidence",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "acute hemolytic transfusion reaction 1 in 75000",
+      "AHTR incidence rate",
+      "immediate hemolysis transfusion frequency",
+      "intravascular hemolysis transfusion incidence"
+    ]
+  },
+  {
+    "fact": "Transfusion-associated graft-versus-host disease (TA-GVHD) occurs in approximately 1 in 500,000 transfusions.",
+    "concept": "TA-GVHD incidence",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "TA-GVHD incidence 1 in 500000",
+      "transfusion GVHD frequency",
+      "transfusion associated graft versus host incidence",
+      "TA-GVHD how rare"
+    ]
+  },
+  {
+    "fact": "Delayed hemolytic transfusion reactions (DHTR) often involve the Rh system.",
+    "concept": "DHTR etiology",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "DHTR Rh system involvement",
+      "delayed hemolytic reaction Rh antibodies",
+      "Rh alloimmunization delayed hemolysis",
+      "DHTR anti-Rh antibodies"
+    ]
+  },
+  {
+    "fact": "DHTR is characterized by decreased hemoglobin, increased bilirubin, new antibody detection, and positive DAT.",
+    "concept": "DHTR laboratory findings",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "DHTR lab findings low Hgb high bilirubin",
+      "delayed hemolytic reaction positive DAT",
+      "DHTR new antibody detection",
+      "DHTR laboratory diagnosis"
+    ]
+  },
+  {
+    "fact": "DHTR is characterized by hematocrit that fails to rise or decreases after transfusion.",
+    "concept": "DHTR clinical presentation",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "DHTR hematocrit fails to rise",
+      "delayed hemolysis hematocrit decrease",
+      "DHTR inadequate transfusion response",
+      "DHTR falling hematocrit"
+    ]
+  },
+  {
+    "fact": "The most common cause of acute hemolytic transfusion reaction (AHTR) is ABO incompatibility.",
+    "concept": "AHTR etiology",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "AHTR ABO incompatibility most common",
+      "acute hemolytic reaction ABO mismatch",
+      "ABO incompatible transfusion AHTR",
+      "AHTR cause ABO error"
+    ]
+  },
+  {
+    "fact": "Kidd, Rh, Kell, and Duffy antigen incompatibility have rarely been implicated in acute hemolytic transfusion reactions.",
+    "concept": "AHTR alternative etiologies",
+    "objective": 5,
+    "priority": "medium",
+    "queries": [
+      "Kidd Kell Duffy Rh acute hemolysis rare",
+      "AHTR from non-ABO antibodies",
+      "acute hemolytic reaction IgG antibodies",
+      "Kidd Kell AHTR causes"
+    ]
+  },
+  {
+    "fact": "Management of AHTR includes stopping the blood transfusion immediately.",
+    "concept": "AHTR management first step",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "AHTR stop transfusion immediately",
+      "acute hemolytic reaction first step management",
+      "stop blood transfusion AHTR",
+      "AHTR emergency management"
+    ]
+  },
+  {
+    "fact": "AHTR management includes maintaining blood pressure with intravenous fluids, vasopressors, and diuretics.",
+    "concept": "AHTR hemodynamic support",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "AHTR maintain blood pressure IV fluids",
+      "acute hemolytic reaction vasopressor support",
+      "AHTR diuretics renal protection",
+      "AHTR hemodynamic management"
+    ]
+  },
+  {
+    "fact": "AHTR management includes maintaining airway.",
+    "concept": "AHTR airway management",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "AHTR airway management",
+      "acute hemolytic reaction respiratory support",
+      "AHTR maintain airway",
+      "AHTR ABC management"
+    ]
+  },
+  {
+    "fact": "In AHTR, blood and transfusion set should be returned to the lab for analysis.",
+    "concept": "AHTR investigation",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "AHTR return blood to lab investigation",
+      "acute hemolytic reaction send blood bank",
+      "AHTR transfusion set return",
+      "AHTR workup send products"
+    ]
+  },
+  {
+    "fact": "AHTR laboratory evaluation includes checking for serum hemolysis (pink/brown serum).",
+    "concept": "AHTR serum hemolysis",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "AHTR pink serum hemolysis",
+      "acute hemolytic reaction brown serum",
+      "serum hemolysis AHTR lab finding",
+      "free hemoglobin serum AHTR"
+    ]
+  },
+  {
+    "fact": "AHTR laboratory evaluation includes checking for peripheral blood schistocytes.",
+    "concept": "AHTR schistocytes",
+    "objective": 5,
+    "priority": "medium",
+    "queries": [
+      "AHTR schistocytes peripheral smear",
+      "acute hemolytic reaction fragmented RBCs",
+      "schistocytes AHTR diagnosis",
+      "RBC fragments AHTR"
+    ]
+  },
+  {
+    "fact": "AHTR laboratory evaluation shows increased LDH due to RBC lysis.",
+    "concept": "AHTR LDH elevation",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "AHTR elevated LDH hemolysis",
+      "LDH increased acute hemolytic reaction",
+      "AHTR LDH marker",
+      "lactate dehydrogenase AHTR"
+    ]
+  },
+  {
+    "fact": "AHTR laboratory evaluation shows increased total and indirect bilirubin causing jaundice.",
+    "concept": "AHTR bilirubin elevation",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "AHTR increased indirect bilirubin",
+      "acute hemolytic reaction jaundice hyperbilirubinemia",
+      "AHTR total bilirubin elevated",
+      "unconjugated bilirubin AHTR"
+    ]
+  },
+  {
+    "fact": "AHTR laboratory evaluation shows decreased haptoglobin, which becomes overwhelmed by free hemoglobin.",
+    "concept": "AHTR haptoglobin decrease",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "AHTR decreased haptoglobin",
+      "low haptoglobin acute hemolytic reaction",
+      "haptoglobin overwhelmed AHTR",
+      "AHTR haptoglobin consumption"
+    ]
+  },
+  {
+    "fact": "AHTR laboratory evaluation includes checking for hemoglobinuria (free hemoglobin in urine, pink urine).",
+    "concept": "AHTR hemoglobinuria",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "AHTR hemoglobinuria pink urine",
+      "acute hemolytic reaction free Hgb urine",
+      "pink urine AHTR",
+      "hemoglobin urine AHTR"
+    ]
+  },
+  {
+    "fact": "AHTR laboratory evaluation includes checking for hemoglobinemia (free hemoglobin in blood).",
+    "concept": "AHTR hemoglobinemia",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "AHTR hemoglobinemia free Hgb blood",
+      "acute hemolytic reaction plasma hemoglobin",
+      "free hemoglobin AHTR",
+      "hemoglobinemia intravascular hemolysis"
+    ]
+  },
+  {
+    "fact": "AHTR management includes monitoring renal function with BUN and creatinine.",
+    "concept": "AHTR renal monitoring",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "AHTR monitor BUN creatinine",
+      "acute hemolytic reaction renal function",
+      "AHTR acute kidney injury monitoring",
+      "AHTR check kidney function"
+    ]
+  },
+  {
+    "fact": "AHTR evaluation includes repeating compatibility testing (crossmatch).",
+    "concept": "AHTR repeat crossmatch",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "AHTR repeat crossmatch compatibility testing",
+      "acute hemolytic reaction re-crossmatch",
+      "AHTR repeat type and cross",
+      "AHTR compatibility retest"
+    ]
+  },
+  {
+    "fact": "AHTR evaluation includes repeating DAT and IAT.",
+    "concept": "AHTR repeat antibody testing",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "AHTR repeat DAT IAT",
+      "acute hemolytic reaction Coombs test",
+      "AHTR repeat direct indirect antiglobulin",
+      "AHTR antibody detection repeat"
+    ]
+  },
+  {
+    "fact": "Febrile non-hemolytic transfusion reactions (FNHTR) are due to cytokines released during component storage.",
+    "concept": "FNHTR etiology cytokines",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "FNHTR cytokines storage lesion",
+      "febrile reaction cytokine release blood",
+      "FNHTR storage cytokines mechanism",
+      "cytokine accumulation FNHTR"
+    ]
+  },
+  {
+    "fact": "Febrile non-hemolytic transfusion reactions are due to antibodies in patient plasma to donor leukocytes or platelets.",
+    "concept": "FNHTR etiology antibodies",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "FNHTR anti-leukocyte antibodies",
+      "febrile reaction anti-HLA antibodies",
+      "FNHTR platelet antibodies",
+      "FNHTR alloimmunization leukocytes"
+    ]
+  },
+  {
+    "fact": "FNHTR is more common in multiply transfused patients or multiparous women.",
+    "concept": "FNHTR risk factors",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "FNHTR multiply transfused patients",
+      "febrile reaction multiparous women",
+      "FNHTR risk previous transfusions pregnancy",
+      "FNHTR alloimmunization risk"
+    ]
+  },
+  {
+    "fact": "FNHTR presents with fever, often accompanied by chills, and sometimes nausea/vomiting without evidence of hemolysis or allergic reaction.",
+    "concept": "FNHTR clinical presentation",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "FNHTR fever chills nausea presentation",
+      "febrile non-hemolytic reaction symptoms",
+      "FNHTR no hemolysis no allergy",
+      "FNHTR clinical features"
+    ]
+  },
+  {
+    "fact": "FNHTR is usually more uncomfortable than clinically serious.",
+    "concept": "FNHTR severity",
+    "objective": 5,
+    "priority": "medium",
+    "queries": [
+      "FNHTR benign usually not serious",
+      "febrile reaction uncomfortable not dangerous",
+      "FNHTR mild severity",
+      "FNHTR prognosis benign"
+    ]
+  },
+  {
+    "fact": "FNHTR management includes stopping transfusion, monitoring for symptom progression, and administering antipyretics.",
+    "concept": "FNHTR management",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "FNHTR stop transfusion antipyretics",
+      "febrile reaction management acetaminophen",
+      "FNHTR treatment monitor symptoms",
+      "FNHTR stop and observe"
+    ]
+  },
+  {
+    "fact": "Allergic transfusion reactions are caused by antibodies from prior exposure to donor plasma proteins.",
+    "concept": "Allergic reaction etiology",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "allergic transfusion reaction plasma protein antibodies",
+      "transfusion allergy prior exposure mechanism",
+      "allergic reaction donor plasma proteins",
+      "anti-plasma protein antibodies transfusion"
+    ]
+  },
+  {
+    "fact": "Allergic transfusion reactions are most common with plasma-rich components like platelets or FFP.",
+    "concept": "Allergic reaction risk products",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "allergic reaction platelets FFP plasma",
+      "transfusion allergy plasma rich products",
+      "allergic reaction plasma components",
+      "FFP platelet allergic reaction risk"
+    ]
+  },
+  {
+    "fact": "Allergic transfusion reactions are a Type I hypersensitivity reaction.",
+    "concept": "Allergic reaction hypersensitivity type",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "allergic transfusion reaction Type I hypersensitivity",
+      "transfusion allergy IgE mediated",
+      "Type 1 hypersensitivity transfusion",
+      "allergic reaction transfusion hypersensitivity classification"
+    ]
+  },
+  {
+    "fact": "Allergic transfusion reactions manifest immediately with urticaria being common.",
+    "concept": "Allergic reaction presentation urticaria",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "allergic transfusion reaction urticaria hives",
+      "transfusion allergy immediate urticaria",
+      "hives blood transfusion reaction",
+      "urticarial transfusion reaction"
+    ]
+  },
+  {
+    "fact": "Allergic transfusion reactions can present with bronchospasm.",
+    "concept": "Allergic reaction bronchospasm",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "allergic transfusion reaction bronchospasm",
+      "transfusion allergy wheezing",
+      "bronchospasm blood transfusion",
+      "respiratory allergic transfusion reaction"
+    ]
+  },
+  {
+    "fact": "Allergic transfusion reactions can present with anaphylaxis.",
+    "concept": "Allergic reaction anaphylaxis",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "allergic transfusion reaction anaphylaxis",
+      "transfusion anaphylaxis severe allergy",
+      "anaphylactic transfusion reaction",
+      "severe allergic reaction transfusion"
+    ]
+  },
+  {
+    "fact": "Difficulty breathing symptoms of allergic transfusion reaction require rapid treatment.",
+    "concept": "Allergic reaction urgency",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "allergic transfusion reaction dyspnea urgent",
+      "breathing difficulty transfusion emergency",
+      "anaphylaxis transfusion rapid treatment",
+      "allergic reaction respiratory distress urgent"
+    ]
+  },
+  {
+    "fact": "Allergic transfusion reaction treatment includes stopping the transfusion and monitoring for progression.",
+    "concept": "Allergic reaction initial management",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "allergic reaction stop transfusion monitor",
+      "transfusion allergy management stop",
+      "allergic transfusion reaction first step",
+      "stop transfusion allergic reaction"
+    ]
+  },
+  {
+    "fact": "Allergic transfusion reaction treatment includes diphenhydramine (antihistamine).",
+    "concept": "Allergic reaction antihistamine",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "allergic transfusion reaction diphenhydramine",
+      "Benadryl transfusion allergy treatment",
+      "antihistamine allergic transfusion reaction",
+      "diphenhydramine transfusion urticaria"
+    ]
+  },
+  {
+    "fact": "Allergic transfusion reaction treatment may include oxygen.",
+    "concept": "Allergic reaction oxygen",
+    "objective": 5,
+    "priority": "medium",
+    "queries": [
+      "allergic transfusion reaction oxygen therapy",
+      "transfusion allergy respiratory support",
+      "oxygen allergic reaction management",
+      "supplemental O2 transfusion reaction"
+    ]
+  },
+  {
+    "fact": "Allergic transfusion reaction treatment may include hydrocortisone for severe reactions.",
+    "concept": "Allergic reaction corticosteroid",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "allergic transfusion reaction hydrocortisone steroid",
+      "corticosteroid severe transfusion allergy",
+      "hydrocortisone anaphylaxis transfusion",
+      "steroid allergic transfusion reaction"
+    ]
+  },
+  {
+    "fact": "Allergic transfusion reaction treatment includes epinephrine for anaphylaxis.",
+    "concept": "Allergic reaction epinephrine",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "epinephrine transfusion anaphylaxis",
+      "allergic reaction transfusion epi treatment",
+      "anaphylaxis transfusion epinephrine dose",
+      "epinephrine severe allergic transfusion"
+    ]
+  },
+  {
+    "fact": "TACO (Transfusion-Associated Circulatory Overload) is cardiogenic pulmonary edema due to volume overload (hypervolemia).",
+    "concept": "TACO definition",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "TACO cardiogenic pulmonary edema hypervolemia",
+      "transfusion circulatory overload volume",
+      "TACO fluid overload transfusion",
+      "TACO definition mechanism"
+    ]
+  },
+  {
+    "fact": "TACO presents with systolic hypertension, dyspnea, hypoxemia, tachycardia, and crackles.",
+    "concept": "TACO clinical presentation",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "TACO hypertension dyspnea crackles",
+      "TACO tachycardia hypoxemia presentation",
+      "TACO signs symptoms pulmonary edema",
+      "TACO clinical features"
+    ]
+  },
+  {
+    "fact": "TACO risk factors include diseases that increase blood volume such as liver, heart, or kidney failure and receiving many transfusions.",
+    "concept": "TACO risk factors",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "TACO risk factors CHF renal failure",
+      "TACO liver heart kidney failure risk",
+      "TACO multiple transfusions risk",
+      "TACO volume overload risk factors"
+    ]
+  },
+  {
+    "fact": "TACO is managed similar to congestive heart failure.",
+    "concept": "TACO management principle",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "TACO management like CHF",
+      "TACO treat as heart failure",
+      "TACO congestive heart failure treatment",
+      "TACO management similar CHF"
+    ]
+  },
+  {
+    "fact": "TACO management includes stopping the transfusion, administering oxygen, diuretics, and slowing or limiting transfusions.",
+    "concept": "TACO treatment",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "TACO stop transfusion oxygen diuretics",
+      "TACO management Lasix furosemide",
+      "TACO treatment slow transfusion",
+      "TACO diuresis oxygen therapy"
+    ]
+  },
+  {
+    "fact": "TRALI (Transfusion-Related Acute Lung Injury) is non-cardiogenic pulmonary edema presenting with acute respiratory distress, tachypnea, dyspnea, and hypotension.",
+    "concept": "TRALI definition and presentation",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "TRALI non-cardiogenic pulmonary edema",
+      "TRALI respiratory distress hypotension",
+      "transfusion related acute lung injury presentation",
+      "TRALI dyspnea tachypnea"
+    ]
+  },
+  {
+    "fact": "TRALI can occur after previous transfusion or transplantation that leads to donor sensitization to neutrophil antibodies.",
+    "concept": "TRALI donor sensitization",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "TRALI donor sensitization anti-neutrophil antibodies",
+      "TRALI multiparous donor antibodies",
+      "TRALI donor anti-HNA antibodies",
+      "TRALI donor alloimmunization"
+    ]
+  },
+  {
+    "fact": "TRALI mechanism involves pre-existing patient pulmonary pathology causing neutrophils to accumulate in pulmonary microvasculature, then anti-neutrophil antibodies transfused react with recipient leukocytes.",
+    "concept": "TRALI pathophysiology",
+    "objective": 5,
+    "priority": "medium",
+    "queries": [
+      "TRALI two-hit hypothesis mechanism",
+      "TRALI anti-neutrophil antibody mechanism",
+      "TRALI neutrophil sequestration lung",
+      "TRALI pathophysiology antibody leukocyte"
+    ]
+  },
+  {
+    "fact": "Multiparous female donors have higher risk of causing TRALI in recipients.",
+    "concept": "TRALI donor risk",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "TRALI multiparous female donor risk",
+      "TRALI pregnancy alloimmunization donor",
+      "female donor TRALI risk higher",
+      "TRALI donor screening multiparous"
+    ]
+  },
+  {
+    "fact": "TRALI typically occurs with products containing plasma.",
+    "concept": "TRALI product association",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "TRALI plasma containing products",
+      "TRALI FFP platelet risk",
+      "TRALI plasma product association",
+      "TRALI which blood products"
+    ]
+  },
+  {
+    "fact": "TRALI treatment is supportive.",
+    "concept": "TRALI management",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "TRALI treatment supportive care",
+      "TRALI management respiratory support",
+      "TRALI supportive therapy",
+      "TRALI treatment options"
+    ]
+  },
+  {
+    "fact": "Transfusion-associated graft-versus-host disease (TA-GVHD) occurs in immunocompetent hosts when donor T lymphocytes engraft and attack the host.",
+    "concept": "TA-GVHD pathophysiology",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "TA-GVHD donor T cells engraft attack host",
+      "transfusion GVHD immunocompetent host",
+      "TA-GVHD mechanism T lymphocytes",
+      "TA-GVHD pathophysiology"
+    ]
+  },
+  {
+    "fact": "TA-GVHD presents with pancytopenia and multiorgan failure affecting skin, liver, and gut.",
+    "concept": "TA-GVHD clinical presentation",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "TA-GVHD pancytopenia multiorgan failure",
+      "TA-GVHD skin liver gut involvement",
+      "transfusion GVHD presentation",
+      "TA-GVHD clinical features"
+    ]
+  },
+  {
+    "fact": "TA-GVHD is usually fatal in greater than 90% of cases.",
+    "concept": "TA-GVHD prognosis",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "TA-GVHD mortality over 90%",
+      "transfusion GVHD usually fatal",
+      "TA-GVHD prognosis poor",
+      "TA-GVHD high mortality"
+    ]
+  },
+  {
+    "fact": "Most common causes of death in TA-GVHD are infections and hemorrhages.",
+    "concept": "TA-GVHD cause of death",
+    "objective": 5,
+    "priority": "medium",
+    "queries": [
+      "TA-GVHD death from infection hemorrhage",
+      "TA-GVHD causes mortality",
+      "TA-GVHD bleeding infection death",
+      "TA-GVHD fatal complications"
+    ]
+  },
+  {
+    "fact": "TA-GVHD is prevented by gamma irradiation of blood products.",
+    "concept": "TA-GVHD prevention",
+    "objective": 2,
+    "priority": "high",
+    "queries": [
+      "TA-GVHD prevention gamma irradiation",
+      "irradiated blood products prevent GVHD",
+      "gamma irradiation inactivate T cells",
+      "TA-GVHD prophylaxis irradiation"
+    ]
+  },
+  {
+    "fact": "Indications for irradiated blood products include premature low-birthweight infants.",
+    "concept": "Irradiation indication neonatal",
+    "objective": 2,
+    "priority": "high",
+    "queries": [
+      "irradiated blood premature infants",
+      "low birthweight neonate irradiated products",
+      "neonatal transfusion irradiation indication",
+      "preemie irradiated blood"
+    ]
+  },
+  {
+    "fact": "Indications for irradiated blood products include congenital immune deficiencies.",
+    "concept": "Irradiation indication immunodeficiency",
+    "objective": 2,
+    "priority": "high",
+    "queries": [
+      "irradiated blood congenital immunodeficiency",
+      "SCID irradiated blood products",
+      "primary immunodeficiency irradiation",
+      "congenital immune deficiency transfusion irradiation"
+    ]
+  },
+  {
+    "fact": "Indications for irradiated blood products include hematologic malignancies and solid tumors.",
+    "concept": "Irradiation indication malignancy",
+    "objective": 2,
+    "priority": "high",
+    "queries": [
+      "irradiated blood leukemia lymphoma",
+      "hematologic malignancy irradiated products",
+      "cancer patient irradiated transfusion",
+      "solid tumor irradiated blood"
+    ]
+  },
+  {
+    "fact": "Indications for irradiated blood products include peripheral blood stem cell or bone marrow transplantation.",
+    "concept": "Irradiation indication transplant",
+    "objective": 2,
+    "priority": "high",
+    "queries": [
+      "irradiated blood stem cell transplant",
+      "bone marrow transplant irradiated products",
+      "HSCT irradiated transfusion",
+      "transplant patient irradiated blood"
+    ]
+  },
+  {
+    "fact": "Indications for irradiated blood products include HLA-matched components.",
+    "concept": "Irradiation indication HLA-matched",
+    "objective": 2,
+    "priority": "high",
+    "queries": [
+      "HLA-matched blood irradiation required",
+      "irradiated HLA matched platelets",
+      "HLA matched transfusion irradiation",
+      "HLA selected products irradiation"
+    ]
+  },
+  {
+    "fact": "Indications for irradiated blood products include directed donations from blood relatives.",
+    "concept": "Irradiation indication directed donation",
+    "objective": 2,
+    "priority": "high",
+    "queries": [
+      "directed donation family irradiated blood",
+      "relative donor irradiated products",
+      "family directed transfusion irradiation",
+      "directed donor irradiation indication"
+    ]
+  },
+  {
+    "fact": "Septic transfusion reaction has higher incidence with platelets than with RBCs.",
+    "concept": "Septic reaction platelet risk",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "bacterial contamination platelets higher than RBC",
+      "septic transfusion reaction platelet risk",
+      "platelet bacterial contamination incidence",
+      "why platelets more bacterial contamination"
+    ]
+  },
+  {
+    "fact": "Gram-negative bacteria (e.g., Yersinia and Pseudomonas) contaminate RBCs.",
+    "concept": "RBC bacterial contamination",
+    "objective": 6,
+    "priority": "medium",
+    "queries": [
+      "RBC contamination gram negative bacteria",
+      "Yersinia Pseudomonas RBC contamination",
+      "gram negative RBC septic transfusion",
+      "bacterial contamination refrigerated RBCs"
+    ]
+  },
+  {
+    "fact": "Gram-positive organisms (e.g., Staphylococcus) contaminate platelets.",
+    "concept": "Platelet bacterial contamination",
+    "objective": 6,
+    "priority": "medium",
+    "queries": [
+      "platelet contamination gram positive bacteria",
+      "Staphylococcus platelet contamination",
+      "gram positive platelet septic transfusion",
+      "Staph platelet bacterial contamination"
+    ]
+  },
+  {
+    "fact": "Septic transfusion reaction presents with fever, rigors, hypotension (septic shock), and can cause death.",
+    "concept": "Septic transfusion presentation",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "septic transfusion reaction fever rigors hypotension",
+      "bacterial contamination transfusion septic shock",
+      "septic transfusion reaction presentation",
+      "transfusion sepsis symptoms"
+    ]
+  },
+  {
+    "fact": "Septic transfusion reaction management includes stopping transfusion, administering antibiotics, and obtaining cultures.",
+    "concept": "Septic transfusion management",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "septic transfusion stop antibiotics culture",
+      "bacterial contamination transfusion treatment",
+      "septic transfusion management",
+      "transfusion sepsis treatment protocol"
+    ]
+  },
+  {
+    "fact": "Blood donors must generally be in good health and feeling well.",
+    "concept": "Donor eligibility health",
+    "objective": 6,
+    "priority": "medium",
+    "queries": [
+      "blood donor must be healthy",
+      "donor eligibility good health requirement",
+      "blood donation health criteria",
+      "donor screening health status"
+    ]
+  },
+  {
+    "fact": "Blood donors must be at least 17 years old in most states.",
+    "concept": "Donor eligibility age",
+    "objective": 6,
+    "priority": "medium",
+    "queries": [
+      "blood donor minimum age 17",
+      "donor eligibility age requirement",
+      "how old to donate blood",
+      "minimum donor age"
+    ]
+  },
+  {
+    "fact": "Blood donors must weigh at least 110 pounds.",
+    "concept": "Donor eligibility weight",
+    "objective": 6,
+    "priority": "medium",
+    "queries": [
+      "blood donor minimum weight 110 pounds",
+      "donor eligibility weight requirement",
+      "how much must donor weigh",
+      "minimum donor weight"
+    ]
+  },
+  {
+    "fact": "Blood donors cannot have donated blood in the last 56 days.",
+    "concept": "Donor eligibility interval",
+    "objective": 6,
+    "priority": "medium",
+    "queries": [
+      "blood donation 56 day interval",
+      "donor eligibility 8 week waiting period",
+      "how often can donate blood",
+      "donor deferral 56 days"
+    ]
+  },
+  {
+    "fact": "Blood donors are temporarily excluded for recent infection, fever, travel to endemic disease areas, certain drugs (e.g., teratogens), and illicit drug use.",
+    "concept": "Donor temporary deferrals",
+    "objective": 6,
+    "priority": "medium",
+    "queries": [
+      "blood donor temporary deferral reasons",
+      "donor exclusion infection travel drugs",
+      "temporary donor ineligibility criteria",
+      "donor deferral infection travel teratogen"
+    ]
+  },
+  {
+    "fact": "Hepatitis B transmission risk is less than 1 in 800,000 transfusions.",
+    "concept": "Hepatitis B transmission risk",
+    "objective": 6,
+    "priority": "medium",
+    "queries": [
+      "hepatitis B transfusion risk 1 in 800000",
+      "HBV transmission blood transfusion",
+      "hepatitis B transfusion transmitted disease",
+      "HBV TTD incidence"
+    ]
+  },
+  {
+    "fact": "Hepatitis C transmission risk is less than 1 in 1,000,000 transfusions.",
+    "concept": "Hepatitis C transmission risk",
+    "objective": 6,
+    "priority": "medium",
+    "queries": [
+      "hepatitis C transfusion risk 1 in million",
+      "HCV transmission blood transfusion",
+      "hepatitis C transfusion transmitted disease",
+      "HCV TTD incidence"
+    ]
+  },
+  {
+    "fact": "HIV transmission risk is less than 1 in 1,000,000 transfusions.",
+    "concept": "HIV transmission risk",
+    "objective": 6,
+    "priority": "medium",
+    "queries": [
+      "HIV transfusion risk 1 in million",
+      "HIV transmission blood transfusion",
+      "HIV transfusion transmitted disease",
+      "HIV TTD incidence"
+    ]
+  },
+  {
+    "fact": "HTLV I and II transmission risk is less than 1 in 250,000 transfusions.",
+    "concept": "HTLV transmission risk",
+    "objective": 6,
+    "priority": "low",
+    "queries": [
+      "HTLV transfusion risk 1 in 250000",
+      "HTLV I II transmission blood",
+      "HTLV transfusion transmitted disease",
+      "HTLV TTD incidence"
+    ]
+  },
+  {
+    "fact": "Syphilis has had no cases transmitted by transfusion in over 40 years.",
+    "concept": "Syphilis transmission risk",
+    "objective": 6,
+    "priority": "low",
+    "queries": [
+      "syphilis transfusion no cases 40 years",
+      "syphilis transfusion transmitted disease rare",
+      "T pallidum transfusion risk",
+      "syphilis TTD incidence zero"
+    ]
+  },
+  {
+    "fact": "T. cruzi transmission is approximately 1 in 200,000 in endemic areas with screening, with about 20 cases in US in past 20 years.",
+    "concept": "Chagas transmission risk",
+    "objective": 6,
+    "priority": "low",
+    "queries": [
+      "Chagas disease transfusion 1 in 200000",
+      "T cruzi transfusion transmitted",
+      "Chagas transfusion US cases",
+      "T cruzi TTD incidence"
+    ]
+  },
+  {
+    "fact": "Babesia transmission risk is less than 1 in 100,000 transfusions from 2011-2015.",
+    "concept": "Babesia transmission risk",
+    "objective": 6,
+    "priority": "low",
+    "queries": [
+      "Babesia transfusion risk 1 in 100000",
+      "Babesia transmission blood transfusion",
+      "Babesia TTD incidence",
+      "babesiosis transfusion transmitted"
+    ]
+  },
+  {
+    "fact": "West Nile virus transmission is approximately 1 per 35 million donations from 2003-2016.",
+    "concept": "West Nile transmission risk",
+    "objective": 6,
+    "priority": "low",
+    "queries": [
+      "West Nile virus transfusion 1 in 35 million",
+      "WNV transmission blood transfusion",
+      "West Nile TTD incidence",
+      "WNV transfusion risk"
+    ]
+  },
+  {
+    "fact": "Zika virus had no transfusion-transmitted cases from 2016-2019, with few cases worldwide.",
+    "concept": "Zika transmission risk",
+    "objective": 6,
+    "priority": "low",
+    "queries": [
+      "Zika virus transfusion no cases 2016-2019",
+      "Zika transmission blood transfusion",
+      "Zika TTD incidence zero",
+      "Zika transfusion risk"
+    ]
+  },
+  {
+    "fact": "Donor screening for hepatitis B includes HBsAg, anti-HBc, and HBV DNA testing.",
+    "concept": "Hepatitis B donor screening",
+    "objective": 6,
+    "priority": "high",
+    "queries": [
+      "hepatitis B donor screening tests HBsAg anti-HBc DNA",
+      "HBV donor testing requirements",
+      "hepatitis B surface antigen donor screen",
+      "HBV NAT donor screening"
+    ]
+  },
+  {
+    "fact": "Donor screening for hepatitis C includes anti-HCV and HCV RNA testing.",
+    "concept": "Hepatitis C donor screening",
+    "objective": 6,
+    "priority": "high",
+    "queries": [
+      "hepatitis C donor screening anti-HCV RNA",
+      "HCV donor testing requirements",
+      "hepatitis C antibody donor screen",
+      "HCV NAT donor screening"
+    ]
+  },
+  {
+    "fact": "Donor screening for HIV includes anti-HIV 1/2 and HIV-1 RNA testing.",
+    "concept": "HIV donor screening",
+    "objective": 6,
+    "priority": "high",
+    "queries": [
+      "HIV donor screening antibody RNA",
+      "HIV 1 2 donor testing",
+      "HIV NAT donor screening",
+      "anti-HIV donor test"
+    ]
+  },
+  {
+    "fact": "Donor screening for HTLV includes anti-HTLV I/II testing.",
+    "concept": "HTLV donor screening",
+    "objective": 6,
+    "priority": "medium",
+    "queries": [
+      "HTLV donor screening antibody test",
+      "anti-HTLV I II donor testing",
+      "HTLV donor screen requirement",
+      "HTLV antibody donor"
+    ]
+  },
+  {
+    "fact": "Donor screening for syphilis includes RPR or IgG to T. pallidum testing.",
+    "concept": "Syphilis donor screening",
+    "objective": 6,
+    "priority": "medium",
+    "queries": [
+      "syphilis donor screening RPR",
+      "T pallidum IgG donor test",
+      "syphilis donor testing requirement",
+      "RPR donor screening"
+    ]
+  },
+  {
+    "fact": "Donor screening for West Nile virus includes WNV RNA testing.",
+    "concept": "West Nile donor screening",
+    "objective": 6,
+    "priority": "medium",
+    "queries": [
+      "West Nile virus donor screening RNA",
+      "WNV NAT donor testing",
+      "West Nile donor screen requirement",
+      "WNV RNA donor test"
+    ]
+  },
+  {
+    "fact": "Donor screening for Chagas disease includes IgG to T. cruzi testing.",
+    "concept": "Chagas donor screening",
+    "objective": 6,
+    "priority": "medium",
+    "queries": [
+      "Chagas disease donor screening T cruzi antibody",
+      "T cruzi IgG donor test",
+      "Chagas donor testing requirement",
+      "anti-T cruzi donor screening"
+    ]
+  },
+  {
+    "fact": "Donor screening includes Babesia antibody testing.",
+    "concept": "Babesia donor screening",
+    "objective": 6,
+    "priority": "medium",
+    "queries": [
+      "Babesia donor screening antibody test",
+      "Babesia antibody donor testing",
+      "Babesia donor screen requirement",
+      "anti-Babesia donor test"
+    ]
+  },
+  {
+    "fact": "Donor screening includes Zika virus RNA testing.",
+    "concept": "Zika donor screening",
+    "objective": 6,
+    "priority": "medium",
+    "queries": [
+      "Zika virus donor screening RNA",
+      "Zika NAT donor testing",
+      "Zika donor screen requirement",
+      "Zika RNA donor test"
+    ]
+  },
+  {
+    "fact": "Whole blood consists of 450-500 ml with 60 ml of citrate anticoagulant/preservative solution.",
+    "concept": "Whole blood composition",
+    "objective": 2,
+    "priority": "medium",
+    "queries": [
+      "whole blood volume 450-500 ml citrate",
+      "whole blood unit composition",
+      "citrate anticoagulant whole blood",
+      "whole blood collection volume"
+    ]
+  },
+  {
+    "fact": "Citrate anticoagulant can cause citrate toxicity resulting in hypocalcemia.",
+    "concept": "Citrate toxicity",
+    "objective": 2,
+    "priority": "high",
+    "queries": [
+      "citrate toxicity hypocalcemia transfusion",
+      "citrate chelates calcium transfusion",
+      "massive transfusion citrate toxicity",
+      "hypocalcemia citrate anticoagulant"
+    ]
+  },
+  {
+    "fact": "Whole blood has a shelf life of 21-35 days when refrigerated.",
+    "concept": "Whole blood storage",
+    "objective": 2,
+    "priority": "medium",
+    "queries": [
+      "whole blood shelf life 21-35 days",
+      "whole blood storage duration refrigerated",
+      "how long whole blood stored",
+      "whole blood expiration"
+    ]
+  },
+  {
+    "fact": "Whole blood is uncommon use today except for trauma and massive transfusions.",
+    "concept": "Whole blood indications",
+    "objective": 2,
+    "priority": "high",
+    "queries": [
+      "whole blood indication trauma massive transfusion",
+      "when to use whole blood",
+      "whole blood vs component therapy",
+      "whole blood current use"
+    ]
+  },
+  {
+    "fact": "Packed red blood cells (pRBCs) are made by removing plasma and platelets from whole blood and mixing with additive solution (e.g., Adsol).",
+    "concept": "pRBC preparation",
+    "objective": 2,
+    "priority": "high",
+    "queries": [
+      "pRBC preparation remove plasma platelets additive",
+      "packed red cells Adsol additive",
+      "how pRBCs made from whole blood",
+      "pRBC composition additive solution"
+    ]
+  },
+  {
+    "fact": "Additive solution in pRBCs provides lower volume, which is an advantage, and extends storage period to 42 days refrigerated.",
+    "concept": "pRBC additive solution benefits",
+    "objective": 2,
+    "priority": "medium",
+    "queries": [
+      "pRBC additive solution extends storage 42 days",
+      "Adsol extends RBC shelf life",
+      "pRBC storage 42 days refrigerated",
+      "additive solution lower volume advantage"
+    ]
+  },
+  {
+    "fact": "Leukocytes are contaminants of cellular blood components.",
+    "concept": "Leukocyte contamination",
+    "objective": 2,
+    "priority": "medium",
+    "queries": [
+      "leukocytes contaminant cellular blood products",
+      "WBC contamination RBC platelet products",
+      "leukocyte presence blood components",
+      "white cells contaminant transfusion"
+    ]
+  },
+  {
+    "fact": "Leukocyte contamination has adverse immunologically-mediated consequences including FNHTRs, platelet refractoriness, transplant rejection, GVHD, and immunosuppression.",
+    "concept": "Leukocyte immunologic complications",
+    "objective": 2,
+    "priority": "high",
+    "queries": [
+      "leukocyte contamination FNHTR platelet refractoriness GVHD",
+      "WBC contamination immunologic complications",
+      "leukocytes cause transfusion reactions",
+      "adverse effects leukocyte contamination"
+    ]
+  },
+  {
+    "fact": "Leukocyte contamination can cause transmission or reactivation of viral diseases.",
+    "concept": "Leukocyte viral transmission",
+    "objective": 2,
+    "priority": "medium",
+    "queries": [
+      "leukocytes transmit viral diseases transfusion",
+      "WBC contamination CMV transmission",
+      "leukocyte viral reactivation",
+      "leukocytes carry viruses transfusion"
+    ]
+  },
+  {
+    "fact": "Leukoreduction uses filters to remove leukocytes from blood products.",
+    "concept": "Leukoreduction method",
+    "objective": 2,
+    "priority": "high",
+    "queries": [
+      "leukoreduction filter remove WBCs",
+      "leukocyte reduction filter transfusion",
+      "how leukoreduction performed",
+      "WBC filter blood products"
+    ]
+  },
+  {
+    "fact": "Leukoreduction prevents FNHTRs, HLA alloimmunization, and CMV transmission.",
+    "concept": "Leukoreduction benefits",
+    "objective": 2,
+    "priority": "high",
+    "queries": [
+      "leukoreduction prevents FNHTR HLA alloimmunization CMV",
+      "benefits leukocyte reduced blood",
+      "leukoreduction CMV prevention",
+      "leukoreduced products advantages"
+    ]
+  },
+  {
+    "fact": "Neutrophils are occasionally transfused for severely neutropenic patients or patients with infections unresponsive to antibiotics, but risks may outweigh benefits.",
+    "concept": "Granulocyte transfusion indication",
+    "objective": 2,
+    "priority": "low",
+    "queries": [
+      "granulocyte transfusion severe neutropenia",
+      "neutrophil transfusion indication",
+      "granulocyte transfusion risks benefits",
+      "when to transfuse granulocytes"
+    ]
+  },
+  {
+    "fact": "Granulocyte components should be irradiated and transfused with minimum delay.",
+    "concept": "Granulocyte transfusion handling",
+    "objective": 2,
+    "priority": "low",
+    "queries": [
+      "granulocyte transfusion irradiated immediately",
+      "neutrophil transfusion irradiation requirement",
+      "granulocyte product handling",
+      "granulocyte transfusion timing"
+    ]
+  },
+  {
+    "fact": "Red cells and platelets can be washed using isotonic saline to remove plasma proteins for severe/recurrent allergic transfusion reactions.",
+    "concept": "Washed blood products indication",
+    "objective": 2,
+    "priority": "medium",
+    "queries": [
+      "washed RBCs platelets remove plasma proteins",
+      "washed blood products allergic reactions",
+      "saline washing blood components",
+      "indication for washed cells"
+    ]
+  },
+  {
+    "fact": "The major indication for freezing red cells is to collect rare donor units.",
+    "concept": "Frozen RBC indication",
+    "objective": 2,
+    "priority": "low",
+    "queries": [
+      "frozen red cells rare donor units",
+      "frozen RBC storage rare blood type",
+      "why freeze red blood cells",
+      "indication frozen RBCs"
+    ]
+  },
+  {
+    "fact": "RBC transfusion is indicated when alternative treatment is not available or clinical manifestations in patient demand treatment.",
+    "concept": "RBC transfusion general indication",
+    "objective": 3,
+    "priority": "high",
+    "queries": [
+      "RBC transfusion indication no alternative",
+      "when to transfuse packed red cells",
+      "pRBC transfusion indications",
+      "RBC transfusion criteria"
+    ]
+  },
+  {
+    "fact": "RBC transfusion guideline is hemoglobin less than 7 g/dL for most patients.",
+    "concept": "RBC transfusion threshold general",
+    "objective": 3,
+    "priority": "high",
+    "queries": [
+      "RBC transfusion threshold hemoglobin 7 g/dL",
+      "transfusion trigger Hgb less than 7",
+      "restrictive transfusion strategy 7 g/dL",
+      "when to transfuse RBC Hgb 7"
+    ]
+  },
+  {
+    "fact": "Patients with active coronary artery disease are often transfused at hemoglobin less than 8 g/dL.",
+    "concept": "RBC transfusion threshold CAD",
+    "objective": 3,
+    "priority": "high",
+    "queries": [
+      "RBC transfusion CAD threshold 8 g/dL",
+      "coronary artery disease transfusion Hgb 8",
+      "cardiac patient transfusion trigger",
+      "transfusion threshold heart disease"
+    ]
+  },
+  {
+    "fact": "One unit of red blood cells is expected to increase hemoglobin by 1 g/dL or hematocrit by 3%.",
+    "concept": "RBC transfusion response",
+    "objective": 3,
+    "priority": "high",
+    "queries": [
+      "1 unit RBC increases Hgb 1 g/dL Hct 3%",
+      "expected response RBC transfusion",
+      "how much does 1 unit RBC raise Hgb",
+      "RBC transfusion increment"
+    ]
+  },
+  {
+    "fact": "Alternatives to RBC transfusion include treating the underlying cause of anemia.",
+    "concept": "Transfusion alternative treat cause",
+    "objective": 4,
+    "priority": "high",
+    "queries": [
+      "treat cause of anemia instead transfusion",
+      "alternatives to RBC transfusion",
+      "avoid transfusion treat underlying anemia",
+      "transfusion alternatives"
+    ]
+  },
+  {
+    "fact": "Erythropoietin is an alternative to RBC transfusion.",
+    "concept": "Transfusion alternative EPO",
+    "objective": 4,
+    "priority": "high",
+    "queries": [
+      "erythropoietin alternative to transfusion",
+      "EPO instead of RBC transfusion",
+      "erythropoietin stimulating agent transfusion alternative",
+      "EPO avoid transfusion"
+    ]
+  },
+  {
+    "fact": "Autologous transfusions involve collection and reinfusion of a patient's own blood and are mainly for elective surgical procedures.",
+    "concept": "Autologous transfusion definition",
+    "objective": 4,
+    "priority": "high",
+    "queries": [
+      "autologous transfusion own blood collection",
+      "autologous blood donation surgery",
+      "autotransfusion elective surgery",
+      "self-transfusion autologous"
+    ]
+  },
+  {
+    "fact": "Pre-deposit self-transfusion is a type of autologous transfusion.",
+    "concept": "Pre-deposit autologous transfusion",
+    "objective": 4,
+    "priority": "medium",
+    "queries": [
+      "pre-deposit autologous transfusion",
+      "preoperative autologous donation",
+      "pre-deposit self-transfusion",
+      "autologous blood pre-surgery"
+    ]
+  },
+  {
+    "fact": "Acute normovolemic hemodilution is a type of autologous transfusion.",
+    "concept": "Acute normovolemic hemodilution",
+    "objective": 4,
+    "priority": "medium",
+    "queries": [
+      "acute normovolemic hemodilution autologous",
+      "ANH blood conservation technique",
+      "hemodilution autologous transfusion",
+      "intraoperative hemodilution"
+    ]
+  },
+  {
+    "fact": "Cell savers are a type of autologous transfusion device.",
+    "concept": "Cell saver autologous transfusion",
+    "objective": 4,
+    "priority": "medium",
+    "queries": [
+      "cell saver intraoperative blood salvage",
+      "autotransfusion cell saver device",
+      "intraoperative cell salvage",
+      "cell saver autologous"
+    ]
+  },
+  {
+    "fact": "Most surgical procedures do not require blood transfusion.",
+    "concept": "Surgery transfusion frequency",
+    "objective": 3,
+    "priority": "medium",
+    "queries": [
+      "most surgery no transfusion needed",
+      "surgical procedures transfusion rate",
+      "surgery rarely requires transfusion",
+      "transfusion uncommon surgery"
+    ]
+  },
+  {
+    "fact": "Most patients with hemoglobin less than 7 g/dL will require transfusion.",
+    "concept": "Surgery transfusion Hgb threshold",
+    "objective": 3,
+    "priority": "high",
+    "queries": [
+      "surgery transfusion Hgb less than 7",
+      "perioperative transfusion threshold",
+      "surgical patient transfusion Hgb 7",
+      "when to transfuse surgical patient"
+    ]
+  },
+  {
+    "fact": "Greater than 25% estimated blood loss indicates pRBC transfusion with crystalloid resuscitation.",
+    "concept": "Surgery transfusion blood loss threshold",
+    "objective": 3,
+    "priority": "high",
+    "queries": [
+      "transfusion 25% blood loss surgery",
+      "perioperative transfusion blood loss threshold",
+      "estimated blood loss 25% transfuse",
+      "surgical blood loss transfusion indication"
+    ]
+  },
+  {
+    "fact": "Type and screen is prudent to obtain if blood products are anticipated prior to surgery.",
+    "concept": "Preoperative type and screen",
+    "objective": 3,
+    "priority": "high",
+    "queries": [
+      "preoperative type and screen when anticipated",
+      "T&S before surgery blood may be needed",
+      "type and screen surgical preparation",
+      "preop T&S indication"
+    ]
+  },
+  {
+    "fact": "Type and cross for surgical procedures with low likelihood of transfusion wastes time and resources.",
+    "concept": "Inappropriate type and cross",
+    "objective": 3,
+    "priority": "medium",
+    "queries": [
+      "type and cross wastes resources low transfusion risk",
+      "unnecessary crossmatch surgery",
+      "T&C inappropriate low risk surgery",
+      "avoid crossmatch unlikely transfusion"
+    ]
+  },
+  {
+    "fact": "Massive bleeding includes replacement of 1 entire blood volume within 24 hours.",
+    "concept": "Massive bleeding definition",
+    "objective": 3,
+    "priority": "high",
+    "queries": [
+      "massive bleeding definition 1 blood volume 24 hours",
+      "massive transfusion criteria",
+      "what is massive hemorrhage",
+      "massive bleeding volume replacement"
+    ]
+  },
+  {
+    "fact": "Massive transfusion protocol (MTP) describes the process of management of blood transfusion requirements in major bleeding episodes.",
+    "concept": "MTP definition",
+    "objective": 3,
+    "priority": "high",
+    "queries": [
+      "massive transfusion protocol MTP definition",
+      "MTP major bleeding management",
+      "what is MTP transfusion",
+      "massive transfusion protocol purpose"
+    ]
+  },
+  {
+    "fact": "MTP involves locally agreed and specific guidelines including clinical, laboratory, blood bank, and logistic responses.",
+    "concept": "MTP components",
+    "objective": 3,
+    "priority": "medium",
+    "queries": [
+      "MTP components clinical lab blood bank logistics",
+      "massive transfusion protocol guidelines",
+      "MTP multidisciplinary response",
+      "MTP coordinated transfusion response"
+    ]
+  },
+  {
+    "fact": "MTP is activated by a clinician in response to massive/severe bleeding.",
+    "concept": "MTP activation",
+    "objective": 3,
+    "priority": "high",
+    "queries": [
+      "MTP activation clinician severe bleeding",
+      "how to activate massive transfusion protocol",
+      "MTP trigger criteria",
+      "when to activate MTP"
+    ]
+  },
+  {
+    "fact": "MTP uses balanced transfusions including pRBCs and clotting factors to avoid dilutional coagulopathy.",
+    "concept": "MTP balanced transfusion strategy",
+    "objective": 3,
+    "priority": "high",
+    "queries": [
+      "MTP balanced transfusion RBCs clotting factors",
+      "massive transfusion avoid dilutional coagulopathy",
+      "MTP 1:1:1 ratio transfusion",
+      "balanced transfusion strategy MTP"
+    ]
+  },
+  {
+    "fact": "Platelets have a normal lifespan of 5-10 days and are stored at room temperature with gentle agitation.",
+    "concept": "Platelet storage conditions",
+    "objective": 2,
+    "priority": "medium",
+    "queries": [
+      "platelet storage room temperature agitation",
+      "platelet shelf life 5-10 days",
+      "how platelets stored",
+      "platelet storage conditions"
+    ]
+  },
+  {
+    "fact": "Platelets are usually transfused within 5 days of collection.",
+    "concept": "Platelet storage duration",
+    "objective": 2,
+    "priority": "medium",
+    "queries": [
+      "platelet transfusion within 5 days",
+      "platelet expiration 5 days",
+      "platelet shelf life transfusion",
+      "how long can platelets be stored"
+    ]
+  },
+  {
+    "fact": "Platelet transfusion is indicated for thrombocytopenia less than 10,000/mcL to avoid spontaneous hemorrhage.",
+    "concept": "Platelet transfusion threshold prophylactic",
+    "objective": 3,
+    "priority": "high",
+    "queries": [
+      "platelet transfusion threshold 10000 prophylactic",
+      "transfuse platelets less than 10K prevent bleeding",
+      "platelet count 10000 transfusion indication",
+      "prophylactic platelet transfusion threshold"
+    ]
+  },
+  {
+    "fact": "Platelet transfusion is indicated for thrombocytopenia less than 50,000/mcL with bleeding or surgery.",
+    "concept": "Platelet transfusion threshold bleeding/surgery",
+    "objective": 3,
+    "priority": "high",
+    "queries": [
+      "platelet transfusion 50000 bleeding surgery",
+      "transfuse platelets less than 50K active bleeding",
+      "platelet count 50000 surgery indication",
+      "platelet transfusion threshold procedure"
+    ]
+  },
+  {
+    "fact": "Platelet transfusion is indicated for thrombocytopenia less than 100,000/mcL with CNS bleed or surgery.",
+    "concept": "Platelet transfusion threshold CNS",
+    "objective": 3,
+    "priority": "high",
+    "queries": [
+      "platelet transfusion 100000 CNS bleed surgery",
+      "transfuse platelets less than 100K neurosurgery",
+      "platelet count 100000 brain surgery",
+      "platelet threshold CNS hemorrhage"
+    ]
+  },
+  {
+    "fact": "Platelet transfusion is indicated for bleeding or invasive procedures in patients with platelet dysfunction.",
+    "concept": "Platelet transfusion qualitative defect",
+    "objective": 3,
+    "priority": "high",
+    "queries": [
+      "platelet transfusion platelet dysfunction",
+      "qualitative platelet defect transfusion indication",
+      "platelet function defect transfusion",
+      "transfuse platelets dysfunctional"
+    ]
+  },
+  {
+    "fact": "Neonatal alloimmune thrombocytopenia (NAIT) is due to sensitization to platelet-specific alloantigens, most commonly HPA-1a.",
+    "concept": "NAIT definition",
+    "objective": 1,
+    "priority": "medium",
+    "queries": [
+      "NAIT platelet alloantigen HPA-1a",
+      "neonatal alloimmune thrombocytopenia mechanism",
+      "NAIT HPA-1a sensitization",
+      "fetal neonatal thrombocytopenia platelet antibodies"
+    ]
+  },
+  {
+    "fact": "Post-transfusion purpura (PTP) is due to sensitization to platelet-specific alloantigens, most commonly HPA-1a, and occurs most often in previously non-transfused multiparous women.",
+    "concept": "PTP definition",
+    "objective": 5,
+    "priority": "low",
+    "queries": [
+      "post-transfusion purpura PTP HPA-1a",
+      "PTP multiparous women platelet antibodies",
+      "post-transfusion purpura mechanism",
+      "PTP platelet alloantigen sensitization"
+    ]
+  },
+  {
+    "fact": "NAIT and PTP are uncommon syndromes that can cause severe thrombocytopenia.",
+    "concept": "NAIT and PTP severity",
+    "objective": 5,
+    "priority": "low",
+    "queries": [
+      "NAIT PTP severe thrombocytopenia",
+      "neonatal alloimmune thrombocytopenia severity",
+      "PTP severe platelet drop",
+      "NAIT PTP low platelet count"
+    ]
+  },
+  {
+    "fact": "Fresh frozen plasma (FFP) is indicated for bleeding with multiple coagulation factor deficiency.",
+    "concept": "FFP indication general",
+    "objective": 3,
+    "priority": "high",
+    "queries": [
+      "FFP indication multiple factor deficiency bleeding",
+      "fresh frozen plasma coagulopathy",
+      "FFP transfusion multiple clotting factors",
+      "when to transfuse FFP"
+    ]
+  },
+  {
+    "fact": "FFP is indicated for liver disease with bleeding.",
+    "concept": "FFP indication liver disease",
+    "objective": 3,
+    "priority": "high",
+    "queries": [
+      "FFP liver disease coagulopathy",
+      "fresh frozen plasma cirrhosis bleeding",
+      "FFP hepatic coagulopathy",
+      "liver failure FFP transfusion"
+    ]
+  },
+  {
+    "fact": "FFP is indicated for disseminated intravascular coagulation (DIC).",
+    "concept": "FFP indication DIC",
+    "objective": 3,
+    "priority": "high",
+    "queries": [
+      "FFP DIC treatment",
+      "fresh frozen plasma disseminated intravascular coagulation",
+      "FFP transfusion DIC",
+      "DIC FFP indication"
+    ]
+  },
+  {
+    "fact": "FFP is indicated for fluid replacement during plasma exchange.",
+    "concept": "FFP indication plasmapheresis",
+    "objective": 3,
+    "priority": "medium",
+    "queries": [
+      "FFP plasma exchange replacement fluid",
+      "fresh frozen plasma plasmapheresis",
+      "FFP therapeutic plasma exchange",
+      "plasmapheresis FFP replacement"
+    ]
+  },
+  {
+    "fact": "FFP is indicated for rapid reversal of warfarin effect if factor concentrates are unavailable.",
+    "concept": "FFP indication warfarin reversal",
+    "objective": 3,
+    "priority": "high",
+    "queries": [
+      "FFP warfarin reversal no PCC",
+      "fresh frozen plasma reverse Coumadin",
+      "FFP vitamin K antagonist reversal",
+      "warfarin reversal FFP indication"
+    ]
+  },
+  {
+    "fact": "Liquid plasma (never frozen) is used for rapid, immediate transfusion in MTPs and trauma/hemorrhage until FFP is thawed.",
+    "concept": "Liquid plasma use",
+    "objective": 2,
+    "priority": "medium",
+    "queries": [
+      "liquid plasma MTP immediate transfusion",
+      "never frozen plasma trauma",
+      "liquid plasma vs FFP thawing time",
+      "liquid plasma massive transfusion"
+    ]
+  },
+  {
+    "fact": "Cryoprecipitate is indicated for fibrinogen deficiency.",
+    "concept": "Cryoprecipitate indication fibrinogen",
+    "objective": 3,
+    "priority": "high",
+    "queries": [
+      "cryoprecipitate fibrinogen deficiency",
+      "cryo low fibrinogen indication",
+      "cryoprecipitate hypofibrinogenemia",
+      "fibrinogen replacement cryoprecipitate"
+    ]
+  },
+  {
+    "fact": "Cryoprecipitate is indicated for DIC.",
+    "concept": "Cryoprecipitate indication DIC",
+    "objective": 3,
+    "priority": "high",
+    "queries": [
+      "cryoprecipitate DIC treatment",
+      "cryo disseminated intravascular coagulation",
+      "cryoprecipitate DIC indication",
+      "DIC cryoprecipitate fibrinogen"
+    ]
+  },
+  {
+    "fact": "Cryoprecipitate is indicated for uremic bleeding.",
+    "concept": "Cryoprecipitate indication uremia",
+    "objective": 3,
+    "priority": "medium",
+    "queries": [
+      "cryoprecipitate uremic bleeding",
+      "cryo renal failure platelet dysfunction",
+      "cryoprecipitate uremia indication",
+      "uremic bleeding cryoprecipitate treatment"
+    ]
+  },
+  {
+    "fact": "Cryoprecipitate is indicated for von Willebrand disease (vWD).",
+    "concept": "Cryoprecipitate indication vWD",
+    "objective": 3,
+    "priority": "high",
+    "queries": [
+      "cryoprecipitate von Willebrand disease",
+      "cryo vWD treatment",
+      "cryoprecipitate vWF replacement",
+      "von Willebrand cryoprecipitate indication"
+    ]
+  },
+  {
+    "fact": "Cryoprecipitate contains at least 80-100 units of Factor VIII.",
+    "concept": "Cryoprecipitate Factor VIII content",
+    "objective": 2,
+    "priority": "medium",
+    "queries": [
+      "cryoprecipitate Factor VIII 80-100 units",
+      "cryo Factor 8 content",
+      "cryoprecipitate composition Factor VIII",
+      "how much Factor VIII in cryo"
+    ]
+  },
+  {
+    "fact": "Cryoprecipitate contains at least 150 mg of fibrinogen.",
+    "concept": "Cryoprecipitate fibrinogen content",
+    "objective": 2,
+    "priority": "high",
+    "queries": [
+      "cryoprecipitate fibrinogen 150 mg",
+      "cryo fibrinogen content",
+      "cryoprecipitate composition fibrinogen",
+      "how much fibrinogen in cryo"
+    ]
+  },
+  {
+    "fact": "Cryoprecipitate contains 40-70% of the von Willebrand factor (vWF).",
+    "concept": "Cryoprecipitate vWF content",
+    "objective": 2,
+    "priority": "medium",
+    "queries": [
+      "cryoprecipitate vWF 40-70%",
+      "cryo von Willebrand factor content",
+      "cryoprecipitate composition vWF",
+      "how much vWF in cryo"
+    ]
+  },
+  {
+    "fact": "Cryoprecipitate contains Factor XIII.",
+    "concept": "Cryoprecipitate Factor XIII content",
+    "objective": 2,
+    "priority": "low",
+    "queries": [
+      "cryoprecipitate Factor XIII",
+      "cryo Factor 13 content",
+      "cryoprecipitate composition Factor XIII",
+      "Factor XIII in cryoprecipitate"
+    ]
+  },
+  {
+    "fact": "Cryoprecipitate contains fibronectin.",
+    "concept": "Cryoprecipitate fibronectin content",
+    "objective": 2,
+    "priority": "low",
+    "queries": [
+      "cryoprecipitate fibronectin",
+      "cryo fibronectin content",
+      "cryoprecipitate composition fibronectin",
+      "fibronectin in cryoprecipitate"
+    ]
+  },
+  {
+    "fact": "Albumin represents approximately 60% of protein in plasma.",
+    "concept": "Albumin plasma proportion",
+    "objective": 2,
+    "priority": "low",
+    "queries": [
+      "albumin 60% plasma protein",
+      "albumin proportion serum",
+      "albumin percentage plasma",
+      "most abundant plasma protein albumin"
+    ]
+  },
+  {
+    "fact": "Albumin maintains plasma colloid oncotic pressure.",
+    "concept": "Albumin function",
+    "objective": 2,
+    "priority": "medium",
+    "queries": [
+      "albumin maintains oncotic pressure",
+      "albumin colloid osmotic pressure",
+      "albumin prevents edema oncotic",
+      "albumin function plasma oncotic"
+    ]
+  },
+  {
+    "fact": "Albumin is indicated for nephrotic syndrome resistant to diuretics.",
+    "concept": "Albumin indication nephrotic syndrome",
+    "objective": 3,
+    "priority": "medium",
+    "queries": [
+      "albumin nephrotic syndrome diuretic resistant",
+      "albumin indication nephrotic",
+      "albumin hypoalbuminemia nephrotic syndrome",
+      "nephrotic syndrome albumin transfusion"
+    ]
+  },
+  {
+    "fact": "Albumin is indicated for volume/fluid replacement in plasmapheresis.",
+    "concept": "Albumin indication plasmapheresis",
+    "objective": 3,
+    "priority": "medium",
+    "queries": [
+      "albumin plasmapheresis replacement fluid",
+      "albumin therapeutic plasma exchange",
+      "albumin indication apheresis",
+      "plasmapheresis albumin replacement"
+    ]
+  },
+  {
+    "fact": "Albumin is indicated for large volume paracentesis.",
+    "concept": "Albumin indication paracentesis",
+    "objective": 3,
+    "priority": "medium",
+    "queries": [
+      "albumin large volume paracentesis",
+      "albumin ascites drainage",
+      "albumin indication paracentesis cirrhosis",
+      "paracentesis albumin replacement"
+    ]
+  },
+  {
+    "fact": "IVIG (intravenous immune globulin) is prepared by fractionation of pools of human plasma.",
+    "concept": "IVIG preparation",
+    "objective": 2,
+    "priority": "low",
+    "queries": [
+      "IVIG prepared from pooled plasma",
+      "intravenous immunoglobulin plasma fractionation",
+      "how IVIG made",
+      "IVIG source pooled donors"
+    ]
+  },
+  {
+    "fact": "IVIG is indicated for primary immunodeficiency syndromes.",
+    "concept": "IVIG indication primary immunodeficiency",
+    "objective": 3,
+    "priority": "high",
+    "queries": [
+      "IVIG primary immunodeficiency",
+      "intravenous immunoglobulin CVID agammaglobulinemia",
+      "IVIG indication antibody deficiency",
+      "primary immune deficiency IVIG treatment"
+    ]
+  },
+  {
+    "fact": "IVIG is indicated for acquired immunodeficiency such as chronic lymphocytic leukemia (CLL).",
+    "concept": "IVIG indication acquired immunodeficiency",
+    "objective": 3,
+    "priority": "medium",
+    "queries": [
+      "IVIG chronic lymphocytic leukemia CLL",
+      "intravenous immunoglobulin acquired hypogammaglobulinemia",
+      "IVIG indication CLL",
+      "CLL IVIG treatment"
+    ]
+  },
+  {
+    "fact": "IVIG is indicated for some autoimmune diseases such as autoimmune hemolytic anemia and immune thrombocytopenia.",
+    "concept": "IVIG indication autoimmune disease",
+    "objective": 3,
+    "priority": "high",
+    "queries": [
+      "IVIG autoimmune hemolytic anemia ITP",
+      "intravenous immunoglobulin immune thrombocytopenia",
+      "IVIG AIHA ITP treatment",
+      "autoimmune disease IVIG indication"
+    ]
+  },
+  {
+    "fact": "Hemophilia A is treated with recombinant Factor VIII (antihemophilic factor).",
+    "concept": "Hemophilia A treatment recombinant",
+    "objective": 2,
+    "priority": "high",
+    "queries": [
+      "hemophilia A recombinant Factor VIII",
+      "Factor 8 replacement hemophilia A",
+      "recombinant antihemophilic factor",
+      "hemophilia A treatment rFVIII"
+    ]
+  },
+  {
+    "fact": "Hemophilia A is treated with plasma-derived Factor VIII concentrates.",
+    "concept": "Hemophilia A treatment plasma-derived",
+    "objective": 2,
+    "priority": "medium",
+    "queries": [
+      "hemophilia A plasma-derived Factor VIII",
+      "Factor 8 concentrate hemophilia A",
+      "plasma Factor VIII hemophilia treatment",
+      "hemophilia A pdFVIII"
+    ]
+  },
+  {
+    "fact": "Hemophilia A is treated with recombinant factor VIIa.",
+    "concept": "Hemophilia A treatment rFVIIa",
+    "objective": 2,
+    "priority": "medium",
+    "queries": [
+      "hemophilia A recombinant Factor VIIa",
+      "rFVIIa hemophilia A inhibitor",
+      "Factor 7a hemophilia treatment",
+      "hemophilia A NovoSeven"
+    ]
+  },
+  {
+    "fact": "Hemophilia A is treated with DDAVP (desmopressin) for mild cases.",
+    "concept": "Hemophilia A treatment DDAVP",
+    "objective": 2,
+    "priority": "high",
+    "queries": [
+      "hemophilia A DDAVP desmopressin",
+      "mild hemophilia A DDAVP treatment",
+      "desmopressin releases Factor VIII",
+      "hemophilia A DDAVP indication"
+    ]
+  },
+  {
+    "fact": "Hemophilia A can be treated with cryoprecipitate if factor concentrates are unavailable.",
+    "concept": "Hemophilia A treatment cryoprecipitate",
+    "objective": 2,
+    "priority": "medium",
+    "queries": [
+      "hemophilia A cryoprecipitate alternative",
+      "cryo hemophilia A Factor VIII",
+      "cryoprecipitate hemophilia treatment",
+      "hemophilia A cryoprecipitate if no concentrate"
+    ]
+  },
+  {
+    "fact": "Hemophilia B is treated with recombinant Factor IX.",
+    "concept": "Hemophilia B treatment recombinant",
+    "objective": 2,
+    "priority": "high",
+    "queries": [
+      "hemophilia B recombinant Factor IX",
+      "Factor 9 replacement hemophilia B",
+      "recombinant FIX hemophilia B",
+      "hemophilia B treatment rFIX"
+    ]
+  },
+  {
+    "fact": "Hemophilia B is treated with plasma-derived Factor IX concentrates.",
+    "concept": "Hemophilia B treatment plasma-derived",
+    "objective": 2,
+    "priority": "medium",
+    "queries": [
+      "hemophilia B plasma-derived Factor IX",
+      "Factor 9 concentrate hemophilia B",
+      "plasma Factor IX hemophilia treatment",
+      "hemophilia B pdFIX"
+    ]
+  },
+  {
+    "fact": "Hemophilia B is treated with recombinant factor VIIa.",
+    "concept": "Hemophilia B treatment rFVIIa",
+    "objective": 2,
+    "priority": "medium",
+    "queries": [
+      "hemophilia B recombinant Factor VIIa",
+      "rFVIIa hemophilia B inhibitor",
+      "Factor 7a hemophilia B treatment",
+      "hemophilia B NovoSeven"
+    ]
+  },
+  {
+    "fact": "von Willebrand disease is treated with Humate-P (Factor VIII/vWF concentrate).",
+    "concept": "vWD treatment Humate-P",
+    "objective": 2,
+    "priority": "high",
+    "queries": [
+      "von Willebrand disease Humate-P",
+      "vWD Factor VIII vWF concentrate",
+      "Humate-P von Willebrand treatment",
+      "vWD vWF replacement"
+    ]
+  },
+  {
+    "fact": "von Willebrand disease is treated with DDAVP (desmopressin) for mild cases.",
+    "concept": "vWD treatment DDAVP",
+    "objective": 2,
+    "priority": "high",
+    "queries": [
+      "von Willebrand disease DDAVP desmopressin",
+      "mild vWD DDAVP treatment",
+      "desmopressin releases vWF",
+      "vWD DDAVP indication"
+    ]
+  },
+  {
+    "fact": "von Willebrand disease can be treated with cryoprecipitate if factor concentrates are unavailable.",
+    "concept": "vWD treatment cryoprecipitate",
+    "objective": 2,
+    "priority": "medium",
+    "queries": [
+      "von Willebrand disease cryoprecipitate alternative",
+      "cryo vWD vWF replacement",
+      "cryoprecipitate vWD treatment",
+      "vWD cryoprecipitate if no concentrate"
+    ]
+  }
+]

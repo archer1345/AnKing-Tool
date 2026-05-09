@@ -1,0 +1,2158 @@
+[
+  {
+    "fact": "In the fetus, hematopoiesis begins in the yolk sac at the 3rd week of gestation with formation of blood islands.",
+    "concept": "Fetal hematopoiesis location",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "where does hematopoiesis occur in fetus",
+      "yolk sac blood islands 3rd week gestation",
+      "fetal hematopoiesis yolk sac",
+      "embryonic blood formation yolk sac",
+      "blood islands formation week 3",
+      "fetal blood cell development yolk sac"
+    ]
+  },
+  {
+    "fact": "After the yolk sac phase, hematopoiesis shifts to the hepatic phase in the fetal liver, mostly producing erythropoiesis.",
+    "concept": "Fetal hepatic hematopoiesis",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "hepatic phase hematopoiesis fetus",
+      "liver erythropoiesis fetal development",
+      "fetal liver blood formation",
+      "hepatic hematopoiesis red blood cells",
+      "liver phase fetal hematopoiesis",
+      "fetal liver RBC production"
+    ]
+  },
+  {
+    "fact": "Bone marrow begins hematopoiesis in the fetus during the 2nd trimester.",
+    "concept": "Fetal bone marrow hematopoiesis",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "bone marrow hematopoiesis 2nd trimester",
+      "fetal bone marrow blood formation",
+      "when does bone marrow start hematopoiesis",
+      "second trimester bone marrow development",
+      "fetal marrow blood cell production",
+      "bone marrow hematopoiesis timing fetus"
+    ]
+  },
+  {
+    "fact": "In infants, hematopoiesis occurs in the bone marrow of all bones.",
+    "concept": "Infant hematopoiesis location",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "infant hematopoiesis location",
+      "bone marrow all bones infant",
+      "where does hematopoiesis occur in infants",
+      "infant blood cell formation bone marrow",
+      "newborn hematopoiesis all bones",
+      "infant bone marrow distribution"
+    ]
+  },
+  {
+    "fact": "In adults, hematopoiesis occurs mostly in flat bones and the proximal femur.",
+    "concept": "Adult hematopoiesis location",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "adult hematopoiesis location",
+      "flat bones proximal femur hematopoiesis",
+      "where does hematopoiesis occur in adults",
+      "adult bone marrow flat bones",
+      "hematopoiesis adult proximal femur",
+      "adult blood cell formation sites"
+    ]
+  },
+  {
+    "fact": "Red bone marrow is highly vascular and composed of stroma, irregular sinusoids, and hematopoietic stem cells.",
+    "concept": "Red bone marrow composition",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "red bone marrow composition",
+      "red marrow vascular structure",
+      "red bone marrow sinusoids stroma",
+      "hematopoietic stem cells red marrow",
+      "red marrow anatomy histology",
+      "red bone marrow characteristics"
+    ]
+  },
+  {
+    "fact": "Red bone marrow is the site of blood cell formation.",
+    "concept": "Red bone marrow function",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "red bone marrow function",
+      "red marrow blood cell formation",
+      "site of hematopoiesis red marrow",
+      "red bone marrow produces blood cells",
+      "red marrow hematopoiesis",
+      "red bone marrow role"
+    ]
+  },
+  {
+    "fact": "Yellow bone marrow is filled with adipocytes and is located in long bones of adults.",
+    "concept": "Yellow bone marrow composition",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "yellow bone marrow composition",
+      "yellow marrow adipocytes",
+      "yellow bone marrow location adults",
+      "yellow marrow fat cells",
+      "yellow bone marrow long bones",
+      "yellow marrow vs red marrow"
+    ]
+  },
+  {
+    "fact": "In newborns, all bone marrow is red and active in blood cell production.",
+    "concept": "Newborn bone marrow",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "newborn bone marrow red",
+      "all red marrow at birth",
+      "newborn hematopoiesis all bones",
+      "infant bone marrow all red",
+      "red marrow newborn distribution",
+      "newborn bone marrow composition"
+    ]
+  },
+  {
+    "fact": "As a child grows, most red bone marrow converts to yellow bone marrow.",
+    "concept": "Bone marrow conversion",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "red to yellow bone marrow conversion",
+      "bone marrow conversion with age",
+      "red marrow changes to yellow",
+      "pediatric bone marrow conversion",
+      "marrow conversion childhood",
+      "red bone marrow to yellow with growth"
+    ]
+  },
+  {
+    "fact": "Red bone marrow is also called medulla ossium rubra.",
+    "concept": "Red bone marrow terminology",
+    "objective": 1,
+    "priority": "low",
+    "queries": [
+      "medulla ossium rubra",
+      "red bone marrow Latin name",
+      "red marrow terminology",
+      "medulla ossium rubra definition",
+      "red bone marrow alternate name",
+      "Latin term red bone marrow"
+    ]
+  },
+  {
+    "fact": "Yellow bone marrow is also called medulla ossium flava.",
+    "concept": "Yellow bone marrow terminology",
+    "objective": 1,
+    "priority": "low",
+    "queries": [
+      "medulla ossium flava",
+      "yellow bone marrow Latin name",
+      "yellow marrow terminology",
+      "medulla ossium flava definition",
+      "yellow bone marrow alternate name",
+      "Latin term yellow bone marrow"
+    ]
+  },
+  {
+    "fact": "Red bone marrow produces RBCs, WBCs, and platelets.",
+    "concept": "Red bone marrow products",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "red bone marrow produces what cells",
+      "red marrow RBC WBC platelet production",
+      "red bone marrow cell types",
+      "red marrow hematopoiesis products",
+      "cells produced by red marrow",
+      "red bone marrow output"
+    ]
+  },
+  {
+    "fact": "Yellow bone marrow produces fat cells, cartilage, and bones, and stores fat.",
+    "concept": "Yellow bone marrow function",
+    "objective": 1,
+    "priority": "medium",
+    "queries": [
+      "yellow bone marrow function",
+      "yellow marrow produces fat cartilage bone",
+      "yellow marrow stores fat",
+      "yellow bone marrow role",
+      "yellow marrow fat storage",
+      "yellow bone marrow products"
+    ]
+  },
+  {
+    "fact": "Red bone marrow is present at the ends of long bones such as shoulder blades, ribs, skull, and spine.",
+    "concept": "Red bone marrow distribution",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "red bone marrow location adults",
+      "red marrow ribs skull spine",
+      "where is red bone marrow located",
+      "red marrow distribution body",
+      "red bone marrow anatomical sites",
+      "red marrow shoulder blades ribs"
+    ]
+  },
+  {
+    "fact": "Yellow bone marrow is present in the marrow cavity of most long human bones.",
+    "concept": "Yellow bone marrow location",
+    "objective": 1,
+    "priority": "medium",
+    "queries": [
+      "yellow bone marrow location",
+      "yellow marrow long bones cavity",
+      "where is yellow bone marrow",
+      "yellow marrow distribution",
+      "yellow bone marrow anatomical sites",
+      "yellow marrow long bone shafts"
+    ]
+  },
+  {
+    "fact": "Normal bone marrow consists of three cell lines: myeloid, erythroid, and megakaryocytic lines, known as trilineage maturation.",
+    "concept": "Trilineage bone marrow",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "trilineage bone marrow",
+      "three cell lines bone marrow",
+      "myeloid erythroid megakaryocytic lineages",
+      "normal bone marrow trilineage",
+      "bone marrow three lineages",
+      "trilineage hematopoiesis"
+    ]
+  },
+  {
+    "fact": "Bone marrow cellularity changes with age and is estimated by the formula: 100 minus age plus or minus 10%.",
+    "concept": "Bone marrow cellularity formula",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "bone marrow cellularity formula",
+      "100 minus age cellularity",
+      "bone marrow cellularity calculation",
+      "age-related marrow cellularity",
+      "normal bone marrow cellularity by age",
+      "marrow cellularity estimation"
+    ]
+  },
+  {
+    "fact": "Hypercellular bone marrow has too many cells with little to no visible fat.",
+    "concept": "Hypercellular bone marrow",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "hypercellular bone marrow definition",
+      "hypercellular marrow histology",
+      "increased bone marrow cellularity",
+      "hypercellular marrow causes",
+      "bone marrow hypercellularity",
+      "too many cells bone marrow"
+    ]
+  },
+  {
+    "fact": "Hypocellular bone marrow has too much fat and not enough hematopoietic cells.",
+    "concept": "Hypocellular bone marrow",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "hypocellular bone marrow definition",
+      "hypocellular marrow histology",
+      "decreased bone marrow cellularity",
+      "hypocellular marrow causes",
+      "bone marrow hypocellularity",
+      "too much fat bone marrow"
+    ]
+  },
+  {
+    "fact": "Aplastic bone marrow has very few cells except for fat.",
+    "concept": "Aplastic bone marrow",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "aplastic bone marrow definition",
+      "aplastic marrow histology",
+      "aplastic anemia bone marrow",
+      "acellular bone marrow",
+      "aplastic marrow cellularity",
+      "bone marrow aplasia"
+    ]
+  },
+  {
+    "fact": "The monophyletic theory of hematopoiesis states that all blood cells arise from a common pluripotential stem cell.",
+    "concept": "Monophyletic theory hematopoiesis",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "monophyletic theory hematopoiesis",
+      "all blood cells common stem cell",
+      "pluripotential stem cell hematopoiesis",
+      "monophyletic hematopoiesis definition",
+      "common origin blood cells",
+      "hematopoietic stem cell theory"
+    ]
+  },
+  {
+    "fact": "The pluripotential stem cell gives rise to all other progenitor stem cells.",
+    "concept": "Pluripotential stem cell role",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "pluripotential stem cell function",
+      "pluripotent stem cell progenitors",
+      "hematopoietic stem cell differentiation",
+      "pluripotential stem cell gives rise to",
+      "stem cell hierarchy hematopoiesis",
+      "pluripotent HSC progenitors"
+    ]
+  },
+  {
+    "fact": "Stem cells are defined by the presence of the CD34+ surface marker protein.",
+    "concept": "Stem cell CD34 marker",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "CD34 positive stem cells",
+      "CD34 marker hematopoietic stem cells",
+      "CD34+ surface marker definition",
+      "stem cell CD34 expression",
+      "CD34 stem cell identification",
+      "CD34+ marker HSC"
+    ]
+  },
+  {
+    "fact": "Extramedullary hematopoiesis occurs when bone marrow cannot meet the demands for blood cell production.",
+    "concept": "Extramedullary hematopoiesis definition",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "extramedullary hematopoiesis definition",
+      "hematopoiesis outside bone marrow",
+      "EMH causes",
+      "extramedullary blood cell formation",
+      "bone marrow failure hematopoiesis",
+      "extramedullary hematopoiesis pathophysiology"
+    ]
+  },
+  {
+    "fact": "In extramedullary hematopoiesis, the liver, spleen, and lymph nodes may resume their embryonic hematopoietic activity.",
+    "concept": "Extramedullary hematopoiesis sites",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "extramedullary hematopoiesis sites",
+      "EMH liver spleen lymph nodes",
+      "where does extramedullary hematopoiesis occur",
+      "extramedullary blood formation organs",
+      "liver spleen EMH",
+      "extramedullary hematopoiesis locations"
+    ]
+  },
+  {
+    "fact": "Extramedullary hematopoiesis is observed in hemoglobinopathies, myeloproliferative disorders, neoplasms involving bone marrow, and other conditions.",
+    "concept": "Extramedullary hematopoiesis causes",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "extramedullary hematopoiesis causes",
+      "EMH hemoglobinopathy",
+      "extramedullary hematopoiesis myeloproliferative disorders",
+      "EMH bone marrow neoplasm",
+      "extramedullary hematopoiesis conditions",
+      "causes of EMH"
+    ]
+  },
+  {
+    "fact": "Progenitor stem cells are also called colony forming units (CFU).",
+    "concept": "Progenitor stem cells terminology",
+    "objective": 2,
+    "priority": "high",
+    "queries": [
+      "progenitor stem cells CFU",
+      "colony forming units definition",
+      "CFU progenitor cells",
+      "progenitor stem cell terminology",
+      "what are colony forming units",
+      "CFU hematopoiesis"
+    ]
+  },
+  {
+    "fact": "The myeloid lineage CFU is CFU-GEMM, which differentiates into granulocytes, erythrocytes, megakaryocytes, and monocytes.",
+    "concept": "CFU-GEMM differentiation",
+    "objective": 2,
+    "priority": "high",
+    "queries": [
+      "CFU-GEMM definition",
+      "CFU-GEMM myeloid lineage",
+      "CFU-GEMM differentiates into",
+      "granulocyte erythrocyte megakaryocyte monocyte CFU",
+      "CFU-GEMM progenitor",
+      "myeloid CFU-GEMM"
+    ]
+  },
+  {
+    "fact": "CFU-GEMM differentiates into CFU-GM, CFU-E, CFU-Meg, CFU-Eo, and CFU-B.",
+    "concept": "CFU-GEMM progenitors",
+    "objective": 2,
+    "priority": "high",
+    "queries": [
+      "CFU-GEMM differentiates into",
+      "CFU-GM CFU-E CFU-Meg",
+      "CFU-Eo CFU-B progenitors",
+      "myeloid progenitor cells types",
+      "CFU-GEMM lineages",
+      "colony forming units myeloid"
+    ]
+  },
+  {
+    "fact": "The lymphoid lineage CFU is CFU-L, which produces T-cells and B-cells.",
+    "concept": "Lymphoid CFU",
+    "objective": 2,
+    "priority": "high",
+    "queries": [
+      "CFU-L lymphoid lineage",
+      "lymphoid CFU T cells B cells",
+      "CFU-L definition",
+      "lymphoid colony forming unit",
+      "CFU-L produces lymphocytes",
+      "lymphoid progenitor CFU"
+    ]
+  },
+  {
+    "fact": "CFU-E differentiates into erythrocytes (red blood cells).",
+    "concept": "Erythroid CFU",
+    "objective": 2,
+    "priority": "high",
+    "queries": [
+      "CFU-E erythrocytes",
+      "erythroid colony forming unit",
+      "CFU-E red blood cells",
+      "CFU-E differentiation",
+      "erythroid progenitor CFU-E",
+      "CFU-E produces RBCs"
+    ]
+  },
+  {
+    "fact": "CFU-Meg differentiates into megakaryocytes and platelets.",
+    "concept": "Megakaryocytic CFU",
+    "objective": 2,
+    "priority": "high",
+    "queries": [
+      "CFU-Meg megakaryocytes",
+      "megakaryocytic colony forming unit",
+      "CFU-Meg platelets",
+      "CFU-Meg differentiation",
+      "megakaryocyte progenitor CFU",
+      "CFU-Meg produces platelets"
+    ]
+  },
+  {
+    "fact": "CFU-GM differentiates into granulocytes and monocytes.",
+    "concept": "Granulocyte-monocyte CFU",
+    "objective": 2,
+    "priority": "high",
+    "queries": [
+      "CFU-GM granulocytes monocytes",
+      "granulocyte monocyte colony forming unit",
+      "CFU-GM differentiation",
+      "CFU-GM progenitor",
+      "CFU-GM produces",
+      "granulocyte monocyte CFU"
+    ]
+  },
+  {
+    "fact": "CFU-Eo differentiates into eosinophils.",
+    "concept": "Eosinophil CFU",
+    "objective": 2,
+    "priority": "high",
+    "queries": [
+      "CFU-Eo eosinophils",
+      "eosinophil colony forming unit",
+      "CFU-Eo differentiation",
+      "eosinophil progenitor CFU",
+      "CFU-Eo produces eosinophils",
+      "eosinophil CFU"
+    ]
+  },
+  {
+    "fact": "CFU-B differentiates into basophils.",
+    "concept": "Basophil CFU",
+    "objective": 2,
+    "priority": "high",
+    "queries": [
+      "CFU-B basophils",
+      "basophil colony forming unit",
+      "CFU-B differentiation",
+      "basophil progenitor CFU",
+      "CFU-B produces basophils",
+      "basophil CFU"
+    ]
+  },
+  {
+    "fact": "Hematopoietic growth factors are cytokines that stimulate proliferation and differentiation of progenitor and precursor cells.",
+    "concept": "Hematopoietic growth factors",
+    "objective": 2,
+    "priority": "high",
+    "queries": [
+      "hematopoietic growth factors",
+      "cytokines hematopoiesis",
+      "growth factors stimulate blood cell production",
+      "hematopoietic cytokines function",
+      "colony stimulating factors",
+      "growth factors progenitor cells"
+    ]
+  },
+  {
+    "fact": "Colony stimulating factors (CSF), interleukins, erythropoietin, and thrombopoietin are the three main types of hematopoietic growth factors.",
+    "concept": "Types of growth factors",
+    "objective": 2,
+    "priority": "high",
+    "queries": [
+      "types of hematopoietic growth factors",
+      "CSF interleukin erythropoietin thrombopoietin",
+      "growth factors hematopoiesis types",
+      "colony stimulating factors interleukins",
+      "erythropoietin thrombopoietin growth factors",
+      "hematopoietic cytokines types"
+    ]
+  },
+  {
+    "fact": "GM-CSF promotes CFU-GM mitosis and differentiation and is produced by T cells and endothelial cells.",
+    "concept": "GM-CSF function",
+    "objective": 2,
+    "priority": "high",
+    "queries": [
+      "GM-CSF function",
+      "granulocyte macrophage colony stimulating factor",
+      "GM-CSF promotes CFU-GM",
+      "GM-CSF source T cells endothelial",
+      "GM-CSF hematopoiesis",
+      "GM-CSF mitosis differentiation"
+    ]
+  },
+  {
+    "fact": "G-CSF promotes CFU-G mitosis and differentiation, facilitates neutrophil activity, and is produced by macrophages and endothelial cells.",
+    "concept": "G-CSF function",
+    "objective": 2,
+    "priority": "high",
+    "queries": [
+      "G-CSF function",
+      "granulocyte colony stimulating factor",
+      "G-CSF promotes CFU-G",
+      "G-CSF neutrophil activity",
+      "G-CSF source macrophages endothelial",
+      "G-CSF hematopoiesis"
+    ]
+  },
+  {
+    "fact": "M-CSF promotes CFU-M mitosis and differentiation and is produced by macrophages and endothelial cells.",
+    "concept": "M-CSF function",
+    "objective": 2,
+    "priority": "medium",
+    "queries": [
+      "M-CSF function",
+      "macrophage colony stimulating factor",
+      "M-CSF promotes CFU-M",
+      "M-CSF source macrophages endothelial",
+      "M-CSF hematopoiesis",
+      "M-CSF monocyte differentiation"
+    ]
+  },
+  {
+    "fact": "IL-1 promotes proliferation of pluripotent hematopoietic stem cells and is produced by macrophages and helper T-cells.",
+    "concept": "IL-1 function",
+    "objective": 2,
+    "priority": "medium",
+    "queries": [
+      "IL-1 function hematopoiesis",
+      "interleukin 1 stem cells",
+      "IL-1 pluripotent stem cell proliferation",
+      "IL-1 source macrophages T cells",
+      "IL-1 hematopoietic growth factor",
+      "interleukin 1 HSC"
+    ]
+  },
+  {
+    "fact": "IL-2 stimulates activated T and B cell mitosis and induces differentiation of NK cells, produced by helper T cells.",
+    "concept": "IL-2 function",
+    "objective": 2,
+    "priority": "medium",
+    "queries": [
+      "IL-2 function",
+      "interleukin 2 T cell B cell mitosis",
+      "IL-2 NK cell differentiation",
+      "IL-2 source helper T cells",
+      "IL-2 lymphocyte proliferation",
+      "interleukin 2 immune function"
+    ]
+  },
+  {
+    "fact": "IL-3 promotes proliferation of pluripotent hematopoietic stem cells and is produced by helper T cells.",
+    "concept": "IL-3 function",
+    "objective": 2,
+    "priority": "high",
+    "queries": [
+      "IL-3 function hematopoiesis",
+      "interleukin 3 stem cells",
+      "IL-3 pluripotent stem cell proliferation",
+      "IL-3 source helper T cells",
+      "IL-3 hematopoietic growth factor",
+      "interleukin 3 HSC"
+    ]
+  },
+  {
+    "fact": "IL-4 stimulates B and T cell activation and development of mast cells and basophils, produced by helper T cells.",
+    "concept": "IL-4 function",
+    "objective": 2,
+    "priority": "medium",
+    "queries": [
+      "IL-4 function",
+      "interleukin 4 B cell T cell activation",
+      "IL-4 mast cell basophil development",
+      "IL-4 source helper T cells",
+      "IL-4 hematopoiesis",
+      "interleukin 4 immune function"
+    ]
+  },
+  {
+    "fact": "IL-5 promotes CFU-Eo mitosis and activates eosinophils, produced by helper T cells.",
+    "concept": "IL-5 function",
+    "objective": 2,
+    "priority": "medium",
+    "queries": [
+      "IL-5 function",
+      "interleukin 5 eosinophils",
+      "IL-5 CFU-Eo mitosis",
+      "IL-5 eosinophil activation",
+      "IL-5 source helper T cells",
+      "interleukin 5 hematopoiesis"
+    ]
+  },
+  {
+    "fact": "IL-6 promotes proliferation of pluripotent hematopoietic stem cells and is produced by macrophages, neutrophils, and endothelial cells.",
+    "concept": "IL-6 function",
+    "objective": 2,
+    "priority": "medium",
+    "queries": [
+      "IL-6 function hematopoiesis",
+      "interleukin 6 stem cells",
+      "IL-6 pluripotent stem cell proliferation",
+      "IL-6 source macrophages neutrophils",
+      "IL-6 hematopoietic growth factor",
+      "interleukin 6 HSC"
+    ]
+  },
+  {
+    "fact": "Erythropoietin (EPO) stimulates CFU-E differentiation and is produced by peritubular endothelial cells of kidney capillaries.",
+    "concept": "Erythropoietin function source",
+    "objective": 2,
+    "priority": "high",
+    "queries": [
+      "erythropoietin function",
+      "EPO CFU-E differentiation",
+      "erythropoietin kidney production",
+      "EPO source peritubular endothelial cells",
+      "erythropoietin red blood cell production",
+      "EPO hematopoiesis"
+    ]
+  },
+  {
+    "fact": "Thrombopoietin (TPO) stimulates CFU-Meg proliferation and differentiation and is produced by the kidney and liver.",
+    "concept": "Thrombopoietin function source",
+    "objective": 2,
+    "priority": "high",
+    "queries": [
+      "thrombopoietin function",
+      "TPO CFU-Meg proliferation",
+      "thrombopoietin kidney liver production",
+      "TPO platelet production",
+      "thrombopoietin megakaryocyte differentiation",
+      "TPO hematopoiesis"
+    ]
+  },
+  {
+    "fact": "The myeloblast is the earliest recognizable neutrophil precursor in bone marrow, with a large spherical nucleus, 3-5 nucleoli, and basophilic cytoplasm.",
+    "concept": "Myeloblast morphology",
+    "objective": 3,
+    "priority": "high",
+    "queries": [
+      "myeloblast morphology",
+      "earliest neutrophil precursor",
+      "myeloblast appearance",
+      "myeloblast nucleus nucleoli",
+      "myeloblast basophilic cytoplasm",
+      "myeloblast bone marrow"
+    ]
+  },
+  {
+    "fact": "Promyelocytes have a large spherical nucleus with azurophilic (primary) granules, which are only made in promyelocytes.",
+    "concept": "Promyelocyte morphology",
+    "objective": 3,
+    "priority": "high",
+    "queries": [
+      "promyelocyte morphology",
+      "promyelocyte primary granules",
+      "azurophilic granules promyelocyte",
+      "promyelocyte appearance",
+      "primary granules only in promyelocytes",
+      "promyelocyte neutrophil development"
+    ]
+  },
+  {
+    "fact": "In myelocytes, the nucleus becomes more heterochromatic and indented, and specific (secondary) granules begin to form.",
+    "concept": "Myelocyte morphology",
+    "objective": 3,
+    "priority": "high",
+    "queries": [
+      "myelocyte morphology",
+      "myelocyte specific granules",
+      "myelocyte nucleus indented",
+      "secondary granules myelocyte",
+      "myelocyte heterochromatic nucleus",
+      "myelocyte neutrophil development"
+    ]
+  },
+  {
+    "fact": "In metamyelocytes, the nucleus indentation deepens and becomes kidney-bean shaped, and many specific granules are present.",
+    "concept": "Metamyelocyte morphology",
+    "objective": 3,
+    "priority": "high",
+    "queries": [
+      "metamyelocyte morphology",
+      "metamyelocyte kidney bean nucleus",
+      "metamyelocyte specific granules",
+      "metamyelocyte appearance",
+      "metamyelocyte indented nucleus",
+      "metamyelocyte neutrophil development"
+    ]
+  },
+  {
+    "fact": "At the metamyelocyte stage, neutrophils, eosinophils, and basophils can be more definitely identified based on the presence of many specific granules.",
+    "concept": "Metamyelocyte differentiation",
+    "objective": 3,
+    "priority": "high",
+    "queries": [
+      "metamyelocyte granulocyte identification",
+      "metamyelocyte neutrophil eosinophil basophil",
+      "specific granules metamyelocyte stage",
+      "when can granulocytes be identified",
+      "metamyelocyte differentiation",
+      "granulocyte identification metamyelocyte"
+    ]
+  },
+  {
+    "fact": "The band (stab) form has an elongated, horseshoe-shaped nucleus and precedes development of the first distinct nuclear lobe.",
+    "concept": "Band neutrophil morphology",
+    "objective": 3,
+    "priority": "high",
+    "queries": [
+      "band neutrophil morphology",
+      "band form horseshoe nucleus",
+      "stab cell appearance",
+      "band neutrophil nucleus shape",
+      "band form vs segmented neutrophil",
+      "band cell neutrophil development"
+    ]
+  },
+  {
+    "fact": "When a neutrophil has 2 to 4 nuclear lobes, it is a mature neutrophil or PMN (polymorphonuclear neutrophil), also called a segmented neutrophil.",
+    "concept": "Mature neutrophil morphology",
+    "objective": 3,
+    "priority": "high",
+    "queries": [
+      "mature neutrophil morphology",
+      "PMN 2 to 4 lobes",
+      "polymorphonuclear neutrophil",
+      "segmented neutrophil appearance",
+      "mature neutrophil lobes",
+      "neutrophil segmentation"
+    ]
+  },
+  {
+    "fact": "Eosinophils develop through the stages: myeloblast, promyelocyte, eosinophilic myelocyte, eosinophilic metamyelocyte, and eosinophil.",
+    "concept": "Eosinophil development stages",
+    "objective": 3,
+    "priority": "high",
+    "queries": [
+      "eosinophil development stages",
+      "eosinophil maturation hierarchy",
+      "eosinophilic myelocyte metamyelocyte",
+      "eosinophil precursors",
+      "stages of eosinophil formation",
+      "eosinophil differentiation"
+    ]
+  },
+  {
+    "fact": "Basophils develop through the stages: myeloblast, promyelocyte, basophilic myelocyte, basophilic metamyelocyte, and basophil.",
+    "concept": "Basophil development stages",
+    "objective": 3,
+    "priority": "high",
+    "queries": [
+      "basophil development stages",
+      "basophil maturation hierarchy",
+      "basophilic myelocyte metamyelocyte",
+      "basophil precursors",
+      "stages of basophil formation",
+      "basophil differentiation"
+    ]
+  },
+  {
+    "fact": "Eosinophilic or basophilic precursors cannot be differentiated from neutrophilic precursors morphologically until late myelocyte or early metamyelocyte stage when specific granules appear.",
+    "concept": "Granulocyte differentiation timing",
+    "objective": 3,
+    "priority": "high",
+    "queries": [
+      "when can eosinophil basophil neutrophil be differentiated",
+      "granulocyte differentiation myelocyte stage",
+      "specific granules granulocyte identification",
+      "late myelocyte metamyelocyte granulocyte type",
+      "morphologic differentiation granulocytes",
+      "granulocyte identification by specific granules"
+    ]
+  },
+  {
+    "fact": "Monocytes develop from monoblast to promonocyte to monocyte/macrophage.",
+    "concept": "Monocyte development stages",
+    "objective": 3,
+    "priority": "high",
+    "queries": [
+      "monocyte development stages",
+      "monoblast promonocyte monocyte",
+      "monocyte maturation hierarchy",
+      "monocyte precursors",
+      "stages of monocyte formation",
+      "monocyte differentiation"
+    ]
+  },
+  {
+    "fact": "Differentiation and growth of CFU-GM into monocytes is stimulated by GM-CSF, IL-3, and M-CSF.",
+    "concept": "Monocyte growth factors",
+    "objective": 3,
+    "priority": "high",
+    "queries": [
+      "monocyte growth factors",
+      "CFU-GM monocyte stimulation",
+      "GM-CSF IL-3 M-CSF monocytes",
+      "monocyte differentiation cytokines",
+      "growth factors for monocyte development",
+      "monocyte CSF IL-3"
+    ]
+  },
+  {
+    "fact": "Precursors of monocytes in bone marrow are monoblasts and promonocytes.",
+    "concept": "Monocyte precursors",
+    "objective": 3,
+    "priority": "high",
+    "queries": [
+      "monocyte precursors bone marrow",
+      "monoblast promonocyte marrow",
+      "monocyte bone marrow stages",
+      "monocyte immature forms",
+      "monoblast promonocyte identification",
+      "monocyte precursors BM"
+    ]
+  },
+  {
+    "fact": "Monocytes remain in circulation for approximately 16 hours before emigrating to tissues where they differentiate into macrophages.",
+    "concept": "Monocyte circulation time",
+    "objective": 3,
+    "priority": "medium",
+    "queries": [
+      "monocyte circulation time",
+      "monocyte 16 hours blood",
+      "monocyte lifespan circulation",
+      "monocyte emigration to tissue",
+      "monocyte to macrophage timing",
+      "monocyte circulation duration"
+    ]
+  },
+  {
+    "fact": "Mature monocytes enter the bloodstream, circulate for a few hours, and then enter tissues where they mature into macrophages or other phagocytic cells.",
+    "concept": "Monocyte-macrophage transition",
+    "objective": 3,
+    "priority": "high",
+    "queries": [
+      "monocyte to macrophage transition",
+      "monocyte tissue migration",
+      "monocyte maturation macrophage",
+      "monocyte phagocytic cells",
+      "monocyte tissue differentiation",
+      "monocyte macrophage conversion"
+    ]
+  },
+  {
+    "fact": "Lymphoblasts are the earliest precursors in lymphocyte development.",
+    "concept": "Lymphoblast definition",
+    "objective": 3,
+    "priority": "medium",
+    "queries": [
+      "lymphoblast definition",
+      "earliest lymphocyte precursor",
+      "lymphoblast lymphocyte development",
+      "lymphoblast bone marrow",
+      "immature lymphocyte lymphoblast",
+      "lymphoblast stage"
+    ]
+  },
+  {
+    "fact": "Under the influence of erythropoietin, GM-CSF, IL-3, and IL-4, erythrocytes develop from CFU-GEMM into CFU-E.",
+    "concept": "Erythrocyte growth factors",
+    "objective": 4,
+    "priority": "high",
+    "queries": [
+      "erythrocyte growth factors",
+      "erythropoietin red blood cell development",
+      "CFU-E stimulation factors",
+      "erythrocyte cytokines",
+      "EPO GM-CSF IL-3 IL-4 RBC",
+      "red blood cell growth factors"
+    ]
+  },
+  {
+    "fact": "Erythrocyte development progresses: proerythroblast, basophilic erythroblast, polychromatophilic erythroblast, normoblast (orthochromatophilic erythroblast), reticulocyte, erythrocyte.",
+    "concept": "Erythrocyte development stages",
+    "objective": 4,
+    "priority": "high",
+    "queries": [
+      "erythrocyte development stages",
+      "red blood cell maturation hierarchy",
+      "proerythroblast to erythrocyte",
+      "stages of RBC formation",
+      "erythrocyte differentiation stages",
+      "RBC precursors order"
+    ]
+  },
+  {
+    "fact": "The proerythroblast is a large cell with a large spherical nucleus, 1-2 nucleoli, and very basophilic (blue) cytoplasm due to free ribosomes.",
+    "concept": "Proerythroblast morphology",
+    "objective": 4,
+    "priority": "high",
+    "queries": [
+      "proerythroblast morphology",
+      "proerythroblast appearance",
+      "proerythroblast basophilic cytoplasm",
+      "proerythroblast nucleus nucleoli",
+      "proerythroblast ribosomes",
+      "earliest RBC precursor morphology"
+    ]
+  },
+  {
+    "fact": "The basophilic erythroblast has a smaller nucleus and very basophilic cytoplasm; as hemoglobin accumulates, cytoplasm begins staining with eosin (pink).",
+    "concept": "Basophilic erythroblast morphology",
+    "objective": 4,
+    "priority": "high",
+    "queries": [
+      "basophilic erythroblast morphology",
+      "basophilic erythroblast appearance",
+      "basophilic erythroblast cytoplasm color",
+      "basophilic erythroblast hemoglobin",
+      "basophilic erythroblast eosin staining",
+      "RBC precursor basophilic"
+    ]
+  },
+  {
+    "fact": "The polychromatophilic erythroblast has both basophilic and acidophilic (eosinophilic) cytoplasm color (grey/lilac), with a smaller, coarser nucleus.",
+    "concept": "Polychromatophilic erythroblast morphology",
+    "objective": 4,
+    "priority": "high",
+    "queries": [
+      "polychromatophilic erythroblast morphology",
+      "polychromatophilic erythroblast grey lilac cytoplasm",
+      "polychromatophilic erythroblast appearance",
+      "polychromatic erythroblast mixed color",
+      "polychromatophilic erythroblast nucleus",
+      "RBC precursor polychromatic"
+    ]
+  },
+  {
+    "fact": "The normoblast (orthochromatophilic erythroblast) has a small, compact, densely stained nucleus and eosinophilic cytoplasm with lots of hemoglobin.",
+    "concept": "Normoblast morphology",
+    "objective": 4,
+    "priority": "high",
+    "queries": [
+      "normoblast morphology",
+      "orthochromatophilic erythroblast appearance",
+      "normoblast compact nucleus",
+      "normoblast eosinophilic cytoplasm",
+      "normoblast hemoglobin",
+      "orthochromatic erythroblast"
+    ]
+  },
+  {
+    "fact": "The reticulocyte is formed after the nucleus is extruded from the normoblast and is ready to pass into blood sinusoids of marrow.",
+    "concept": "Reticulocyte formation",
+    "objective": 4,
+    "priority": "high",
+    "queries": [
+      "reticulocyte formation",
+      "reticulocyte nucleus extruded",
+      "reticulocyte from normoblast",
+      "reticulocyte enters blood",
+      "reticulocyte bone marrow release",
+      "reticulocyte development"
+    ]
+  },
+  {
+    "fact": "Normally, reticulocytes should only be 1-2% in peripheral blood.",
+    "concept": "Normal reticulocyte count",
+    "objective": 4,
+    "priority": "high",
+    "queries": [
+      "normal reticulocyte count",
+      "reticulocyte percentage normal",
+      "reticulocyte 1-2% peripheral blood",
+      "normal reticulocyte range",
+      "reticulocyte count normal value",
+      "reticulocyte percentage blood"
+    ]
+  },
+  {
+    "fact": "The reticulocyte is also called a polychromatophilic erythrocyte.",
+    "concept": "Reticulocyte terminology",
+    "objective": 4,
+    "priority": "low",
+    "queries": [
+      "reticulocyte alternate name",
+      "polychromatophilic erythrocyte",
+      "reticulocyte terminology",
+      "reticulocyte also called",
+      "polychromatophilic RBC",
+      "reticulocyte synonym"
+    ]
+  },
+  {
+    "fact": "An elevated reticulocyte count means the bone marrow is producing and releasing many red blood cell precursors, often indicating bleeding or hemolysis.",
+    "concept": "Elevated reticulocyte count meaning",
+    "objective": 4,
+    "priority": "high",
+    "queries": [
+      "elevated reticulocyte count meaning",
+      "high reticulocyte count causes",
+      "reticulocytosis bleeding hemolysis",
+      "increased reticulocytes significance",
+      "reticulocyte count elevated interpretation",
+      "high reticulocyte count marrow response"
+    ]
+  },
+  {
+    "fact": "Platelets are small, anucleate cytoplasmic fragments derived from megakaryocytes.",
+    "concept": "Platelet structure",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "platelet structure",
+      "platelets anucleate fragments",
+      "platelets from megakaryocytes",
+      "platelet morphology",
+      "platelet cytoplasmic fragments",
+      "thrombocyte structure"
+    ]
+  },
+  {
+    "fact": "Platelets have a lifespan of 10 days.",
+    "concept": "Platelet lifespan",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "platelet lifespan",
+      "platelet 10 days",
+      "platelet survival time",
+      "thrombocyte lifespan",
+      "platelet circulation duration",
+      "platelet life expectancy"
+    ]
+  },
+  {
+    "fact": "Platelets play a role in forming the primary hemostatic plug.",
+    "concept": "Platelet function hemostasis",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "platelet function",
+      "primary hemostatic plug",
+      "platelet hemostasis role",
+      "platelets stop bleeding",
+      "platelet plug formation",
+      "thrombocyte hemostasis"
+    ]
+  },
+  {
+    "fact": "CFU-GEMM differentiates into CFU-Meg under the influence of GM-CSF, IL-3, and thrombopoietin.",
+    "concept": "Megakaryocyte growth factors",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "megakaryocyte growth factors",
+      "CFU-Meg stimulation",
+      "thrombopoietin GM-CSF IL-3",
+      "platelet production cytokines",
+      "megakaryocyte differentiation factors",
+      "CFU-Meg growth factors"
+    ]
+  },
+  {
+    "fact": "Platelet development progresses: megakaryoblast, pro-megakaryocyte, megakaryocyte, platelets.",
+    "concept": "Platelet development stages",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "platelet development stages",
+      "megakaryocyte maturation hierarchy",
+      "megakaryoblast to platelet",
+      "stages of platelet formation",
+      "thrombocyte differentiation stages",
+      "platelet precursors order"
+    ]
+  },
+  {
+    "fact": "The megakaryoblast is a large cell with a non-lobed nucleus.",
+    "concept": "Megakaryoblast morphology",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "megakaryoblast morphology",
+      "megakaryoblast non-lobed nucleus",
+      "megakaryoblast appearance",
+      "earliest platelet precursor",
+      "megakaryoblast large cell",
+      "megakaryoblast nucleus"
+    ]
+  },
+  {
+    "fact": "The pro-megakaryocyte and megakaryocyte have a multilobulated nucleus and azurophilic granules.",
+    "concept": "Megakaryocyte morphology",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "megakaryocyte morphology",
+      "megakaryocyte multilobulated nucleus",
+      "megakaryocyte azurophilic granules",
+      "megakaryocyte appearance",
+      "pro-megakaryocyte morphology",
+      "megakaryocyte lobed nucleus"
+    ]
+  },
+  {
+    "fact": "Platelets derive from the megakaryocyte stage.",
+    "concept": "Platelet origin",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "platelets from megakaryocyte",
+      "platelet derivation",
+      "megakaryocyte produces platelets",
+      "platelet origin megakaryocyte",
+      "thrombocyte from megakaryocyte",
+      "platelet formation megakaryocyte"
+    ]
+  },
+  {
+    "fact": "Platelets are produced in bone marrow from the same multipotential stem cell (CFU-GEMM) as erythroid and myeloid series.",
+    "concept": "Platelet stem cell origin",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "platelet stem cell origin",
+      "CFU-GEMM platelets",
+      "platelet multipotential stem cell",
+      "platelet marrow production",
+      "thrombocyte stem cell",
+      "platelet from CFU-GEMM"
+    ]
+  },
+  {
+    "fact": "Under stimulation by thrombopoietin, ploidy increases in the megakaryoblast before chromosomal replication ceases, eventually becoming a megakaryocyte.",
+    "concept": "Megakaryocyte ploidy",
+    "objective": 5,
+    "priority": "medium",
+    "queries": [
+      "megakaryocyte ploidy",
+      "thrombopoietin ploidy increase",
+      "megakaryocyte polyploidy",
+      "megakaryocyte chromosomal replication",
+      "megakaryocyte endomitosis",
+      "thrombopoietin megakaryocyte maturation"
+    ]
+  },
+  {
+    "fact": "The megakaryocyte has a complex, multilobulated nucleus and scattered azurophilic granules.",
+    "concept": "Megakaryocyte features",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "megakaryocyte features",
+      "megakaryocyte multilobulated nucleus",
+      "megakaryocyte azurophilic granules",
+      "megakaryocyte complex nucleus",
+      "megakaryocyte characteristics",
+      "megakaryocyte morphology details"
+    ]
+  },
+  {
+    "fact": "On TEM, the peripheral cytoplasm of the megakaryocyte appears divided into small compartments by invagination of the plasma membrane, called platelet demarcation channels.",
+    "concept": "Platelet demarcation channels",
+    "objective": 5,
+    "priority": "medium",
+    "queries": [
+      "platelet demarcation channels",
+      "megakaryocyte demarcation channels",
+      "platelet formation channels",
+      "megakaryocyte plasma membrane invagination",
+      "platelet compartments megakaryocyte",
+      "demarcation channels TEM"
+    ]
+  },
+  {
+    "fact": "Megakaryocytes are the largest cells in the bone marrow and are easily recognizable.",
+    "concept": "Megakaryocyte size",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "megakaryocyte size",
+      "largest bone marrow cell",
+      "megakaryocyte easily recognizable",
+      "megakaryocyte huge cell",
+      "megakaryocyte identification size",
+      "largest cell in marrow"
+    ]
+  },
+  {
+    "fact": "Platelets bud off from the periphery of the megakaryocyte as the granular cytoplasm fragments from separate demarcation regions.",
+    "concept": "Platelet budding mechanism",
+    "objective": 5,
+    "priority": "medium",
+    "queries": [
+      "platelet budding megakaryocyte",
+      "platelet formation mechanism",
+      "platelets bud off megakaryocyte",
+      "platelet fragmentation demarcation",
+      "megakaryocyte platelet release",
+      "platelet production budding"
+    ]
+  },
+  {
+    "fact": "Monocytes have a bigger cytoplasm, lack visible granules, and have a larger nucleus compared to neutrophil bands.",
+    "concept": "Monocyte vs band neutrophil",
+    "objective": 3,
+    "priority": "high",
+    "queries": [
+      "monocyte vs band neutrophil",
+      "differentiate monocyte from band",
+      "monocyte larger cytoplasm",
+      "monocyte no granules vs neutrophil",
+      "monocyte band cell differences",
+      "monocyte vs neutrophil band morphology"
+    ]
+  },
+  {
+    "fact": "Blasts of any type (myeloblast, lymphoblast, megakaryoblast, proerythroblast) look similar under the microscope without CD stains.",
+    "concept": "Blast cell similarity",
+    "objective": null,
+    "priority": "high",
+    "queries": [
+      "blasts look similar microscope",
+      "all blasts morphologically similar",
+      "differentiate blasts CD stains",
+      "blast cells require flow cytometry",
+      "myeloblast lymphoblast similar appearance",
+      "blast identification requires CD markers"
+    ]
+  },
+  {
+    "fact": "CD stains by flow cytometry are helpful in distinguishing the type of blast cell.",
+    "concept": "Blast identification by CD markers",
+    "objective": null,
+    "priority": "high",
+    "queries": [
+      "CD stains blast identification",
+      "flow cytometry blast type",
+      "CD markers differentiate blasts",
+      "blast cell flow cytometry",
+      "immunophenotyping blasts",
+      "CD stains distinguish blasts"
+    ]
+  },
+  {
+    "fact": "In acute cholecystitis, neutrophils are the white blood cell line most likely to be elevated.",
+    "concept": "Neutrophilia in infection",
+    "objective": null,
+    "priority": "high",
+    "queries": [
+      "neutrophilia acute infection",
+      "neutrophils elevated cholecystitis",
+      "neutrophil response infection",
+      "acute infection neutrophil increase",
+      "neutrophils bacterial infection",
+      "neutrophilia acute bacterial infection"
+    ]
+  },
+  {
+    "fact": "An elevated white blood count can represent infection, inflammation, or stress.",
+    "concept": "Causes of leukocytosis",
+    "objective": null,
+    "priority": "high",
+    "queries": [
+      "causes of leukocytosis",
+      "elevated WBC infection inflammation stress",
+      "high white count causes",
+      "leukocytosis etiology",
+      "WBC elevation reasons",
+      "increased white blood cells causes"
+    ]
+  },
+  {
+    "fact": "Bleeding gums in a patient with thrombocytopenia (platelet count 12,000) are caused by the low platelet count.",
+    "concept": "Thrombocytopenia bleeding",
+    "objective": null,
+    "priority": "high",
+    "queries": [
+      "thrombocytopenia bleeding",
+      "low platelets bleeding gums",
+      "platelet count 12000 bleeding",
+      "thrombocytopenia gingival bleeding",
+      "low platelet hemorrhage",
+      "thrombocytopenia causes bleeding"
+    ]
+  },
+  {
+    "fact": "Thrombopoietin is the hormone that regulates platelet production.",
+    "concept": "Platelet regulation hormone",
+    "objective": 2,
+    "priority": "high",
+    "queries": [
+      "thrombopoietin regulates platelets",
+      "platelet production hormone",
+      "TPO platelet regulation",
+      "thrombopoietin function",
+      "hormone regulates thrombocytes",
+      "platelet growth factor thrombopoietin"
+    ]
+  },
+  {
+    "fact": "A high white blood cell count with 44% blasts indicates leukemia, where the blasts are immature and cannot fight infections.",
+    "concept": "Blasts do not fight infection",
+    "objective": null,
+    "priority": "high",
+    "queries": [
+      "blasts cannot fight infection",
+      "immature WBC do not fight infection",
+      "leukemia blasts nonfunctional",
+      "blasts ineffective against infection",
+      "high blast count infection risk",
+      "blasts are baby cells infection"
+    ]
+  },
+  {
+    "fact": "When blasts and white cells take over the marrow, there is no room for platelets or erythroid precursors, leading to anemia and thrombocytopenia.",
+    "concept": "Marrow replacement by blasts",
+    "objective": null,
+    "priority": "high",
+    "queries": [
+      "marrow replacement by blasts",
+      "blasts crowd out normal marrow",
+      "leukemia anemia thrombocytopenia",
+      "blast infiltration marrow",
+      "blasts take over marrow",
+      "marrow crowding leukemia"
+    ]
+  },
+  {
+    "fact": "Eosinophils are elevated in allergic conditions and hypersensitivity reactions.",
+    "concept": "Eosinophilia in allergy",
+    "objective": null,
+    "priority": "high",
+    "queries": [
+      "eosinophilia allergy",
+      "eosinophils elevated allergic reaction",
+      "eosinophil count hypersensitivity",
+      "eosinophilia atopy",
+      "eosinophils increased allergy",
+      "eosinophil elevation causes"
+    ]
+  },
+  {
+    "fact": "Mast cells, basophils, and plasma cells producing IgE are associated with allergic reactions.",
+    "concept": "Cells in allergic reactions",
+    "objective": null,
+    "priority": "medium",
+    "queries": [
+      "cells in allergic reactions",
+      "mast cells basophils IgE allergy",
+      "plasma cells IgE hypersensitivity",
+      "mast cell basophil allergy",
+      "IgE producing cells",
+      "allergy associated cells"
+    ]
+  },
+  {
+    "fact": "Normal RBC count is 4.5-5.9 million/mm3 in males and 4.0-5.2 million/mm3 in females.",
+    "concept": "Normal RBC count",
+    "objective": null,
+    "priority": "medium",
+    "queries": [
+      "normal RBC count",
+      "red blood cell count normal range",
+      "RBC normal male female",
+      "normal erythrocyte count",
+      "RBC count reference range",
+      "red blood cell normal values"
+    ]
+  },
+  {
+    "fact": "Normal hematocrit is 41-53% in males and 36-46% in females.",
+    "concept": "Normal hematocrit",
+    "objective": null,
+    "priority": "medium",
+    "queries": [
+      "normal hematocrit",
+      "hematocrit normal range",
+      "Hct normal male female",
+      "normal hematocrit values",
+      "hematocrit reference range",
+      "Hct normal percentage"
+    ]
+  },
+  {
+    "fact": "Normal hemoglobin is 13.5-17.5 g/dL in males and 12.0-16.0 g/dL in females.",
+    "concept": "Normal hemoglobin",
+    "objective": null,
+    "priority": "medium",
+    "queries": [
+      "normal hemoglobin",
+      "hemoglobin normal range",
+      "Hgb normal male female",
+      "normal hemoglobin values",
+      "hemoglobin reference range",
+      "Hb normal levels"
+    ]
+  },
+  {
+    "fact": "Normal mean corpuscular volume (MCV) is 80-100 micrometers cubed.",
+    "concept": "Normal MCV",
+    "objective": null,
+    "priority": "medium",
+    "queries": [
+      "normal MCV",
+      "mean corpuscular volume normal",
+      "MCV normal range",
+      "MCV 80-100",
+      "normal RBC volume",
+      "MCV reference range"
+    ]
+  },
+  {
+    "fact": "Normal mean corpuscular hemoglobin (MCH) is 26.0-34.0 pg/cell.",
+    "concept": "Normal MCH",
+    "objective": null,
+    "priority": "medium",
+    "queries": [
+      "normal MCH",
+      "mean corpuscular hemoglobin normal",
+      "MCH normal range",
+      "MCH 26-34",
+      "normal hemoglobin per cell",
+      "MCH reference range"
+    ]
+  },
+  {
+    "fact": "Normal mean corpuscular hemoglobin concentration (MCHC) is 31.0-37.0 g/dL.",
+    "concept": "Normal MCHC",
+    "objective": null,
+    "priority": "medium",
+    "queries": [
+      "normal MCHC",
+      "mean corpuscular hemoglobin concentration normal",
+      "MCHC normal range",
+      "MCHC 31-37",
+      "normal hemoglobin concentration RBC",
+      "MCHC reference range"
+    ]
+  },
+  {
+    "fact": "Normal reticulocyte count is 0.5-2.5%.",
+    "concept": "Normal reticulocyte count",
+    "objective": 4,
+    "priority": "high",
+    "queries": [
+      "normal reticulocyte count",
+      "reticulocyte percentage normal",
+      "reticulocyte count 0.5-2.5%",
+      "normal reticulocyte range",
+      "reticulocyte count reference",
+      "reticulocyte normal values"
+    ]
+  },
+  {
+    "fact": "Normal platelet count is 150,000-350,000/mm3.",
+    "concept": "Normal platelet count",
+    "objective": null,
+    "priority": "high",
+    "queries": [
+      "normal platelet count",
+      "platelet count normal range",
+      "thrombocyte normal count",
+      "platelet count 150-350k",
+      "normal platelet values",
+      "platelet reference range"
+    ]
+  },
+  {
+    "fact": "Normal leukocyte count is 4,500-11,000/mm3.",
+    "concept": "Normal WBC count",
+    "objective": null,
+    "priority": "high",
+    "queries": [
+      "normal WBC count",
+      "leukocyte count normal range",
+      "normal white blood cell count",
+      "WBC 4500-11000",
+      "normal leukocyte values",
+      "WBC reference range"
+    ]
+  },
+  {
+    "fact": "Normal segmented neutrophils are 40-70% of leukocytes.",
+    "concept": "Normal neutrophil percentage",
+    "objective": null,
+    "priority": "high",
+    "queries": [
+      "normal neutrophil percentage",
+      "segmented neutrophils 40-70%",
+      "normal neutrophil count differential",
+      "neutrophil normal range",
+      "segmented neutrophil percentage",
+      "neutrophil differential normal"
+    ]
+  },
+  {
+    "fact": "Normal bands are 0-10% of leukocytes.",
+    "concept": "Normal band percentage",
+    "objective": null,
+    "priority": "medium",
+    "queries": [
+      "normal band percentage",
+      "band neutrophils 0-10%",
+      "normal band count",
+      "band cell normal range",
+      "band neutrophil differential",
+      "bands normal percentage"
+    ]
+  },
+  {
+    "fact": "Normal eosinophils are 0-8% of leukocytes.",
+    "concept": "Normal eosinophil percentage",
+    "objective": null,
+    "priority": "medium",
+    "queries": [
+      "normal eosinophil percentage",
+      "eosinophils 0-8%",
+      "normal eosinophil count differential",
+      "eosinophil normal range",
+      "eosinophil differential normal",
+      "eosinophils normal percentage"
+    ]
+  },
+  {
+    "fact": "Normal basophils are 0-3% of leukocytes.",
+    "concept": "Normal basophil percentage",
+    "objective": null,
+    "priority": "medium",
+    "queries": [
+      "normal basophil percentage",
+      "basophils 0-3%",
+      "normal basophil count differential",
+      "basophil normal range",
+      "basophil differential normal",
+      "basophils normal percentage"
+    ]
+  },
+  {
+    "fact": "Normal lymphocytes are 22-44% of leukocytes.",
+    "concept": "Normal lymphocyte percentage",
+    "objective": null,
+    "priority": "medium",
+    "queries": [
+      "normal lymphocyte percentage",
+      "lymphocytes 22-44%",
+      "normal lymphocyte count differential",
+      "lymphocyte normal range",
+      "lymphocyte differential normal",
+      "lymphocytes normal percentage"
+    ]
+  },
+  {
+    "fact": "Normal monocytes are 4-11% of leukocytes.",
+    "concept": "Normal monocyte percentage",
+    "objective": null,
+    "priority": "medium",
+    "queries": [
+      "normal monocyte percentage",
+      "monocytes 4-11%",
+      "normal monocyte count differential",
+      "monocyte normal range",
+      "monocyte differential normal",
+      "monocytes normal percentage"
+    ]
+  },
+  {
+    "fact": "Anemia is any condition where the number of RBCs, hemoglobin, or hematocrit are decreased.",
+    "concept": "Anemia definition",
+    "objective": null,
+    "priority": "high",
+    "queries": [
+      "anemia definition",
+      "decreased RBC hemoglobin hematocrit",
+      "what is anemia",
+      "anemia low RBC",
+      "anemia low Hgb Hct",
+      "definition of anemia"
+    ]
+  },
+  {
+    "fact": "Polycythemia is an increase in the total number of RBCs in peripheral blood.",
+    "concept": "Polycythemia definition",
+    "objective": null,
+    "priority": "high",
+    "queries": [
+      "polycythemia definition",
+      "increased RBC count",
+      "what is polycythemia",
+      "high red blood cell count",
+      "polycythemia elevated RBC",
+      "definition of polycythemia"
+    ]
+  },
+  {
+    "fact": "Thrombocytopenia is an abnormally low platelet count in peripheral blood.",
+    "concept": "Thrombocytopenia definition",
+    "objective": null,
+    "priority": "high",
+    "queries": [
+      "thrombocytopenia definition",
+      "low platelet count",
+      "what is thrombocytopenia",
+      "decreased platelets",
+      "thrombocytopenia low thrombocytes",
+      "definition of thrombocytopenia"
+    ]
+  },
+  {
+    "fact": "Thrombocytosis is an increase in the number of platelets in peripheral blood.",
+    "concept": "Thrombocytosis definition",
+    "objective": null,
+    "priority": "high",
+    "queries": [
+      "thrombocytosis definition",
+      "high platelet count",
+      "what is thrombocytosis",
+      "increased platelets",
+      "thrombocytosis elevated thrombocytes",
+      "definition of thrombocytosis"
+    ]
+  },
+  {
+    "fact": "Monocytosis is an increased number of monocytes in peripheral blood.",
+    "concept": "Monocytosis definition",
+    "objective": null,
+    "priority": "medium",
+    "queries": [
+      "monocytosis definition",
+      "increased monocyte count",
+      "what is monocytosis",
+      "high monocytes",
+      "monocytosis elevated monocytes",
+      "definition of monocytosis"
+    ]
+  },
+  {
+    "fact": "Eosinophilia is an increased number of eosinophils in peripheral blood.",
+    "concept": "Eosinophilia definition",
+    "objective": null,
+    "priority": "high",
+    "queries": [
+      "eosinophilia definition",
+      "increased eosinophil count",
+      "what is eosinophilia",
+      "high eosinophils",
+      "eosinophilia elevated eosinophils",
+      "definition of eosinophilia"
+    ]
+  },
+  {
+    "fact": "Leukopenia is a total number of leukocytes in peripheral blood less than normal.",
+    "concept": "Leukopenia definition",
+    "objective": null,
+    "priority": "high",
+    "queries": [
+      "leukopenia definition",
+      "low WBC count",
+      "what is leukopenia",
+      "decreased leukocytes",
+      "leukopenia low white blood cells",
+      "definition of leukopenia"
+    ]
+  },
+  {
+    "fact": "Leukocytosis is a total number of leukocytes in peripheral blood greater than normal.",
+    "concept": "Leukocytosis definition",
+    "objective": null,
+    "priority": "high",
+    "queries": [
+      "leukocytosis definition",
+      "high WBC count",
+      "what is leukocytosis",
+      "increased leukocytes",
+      "leukocytosis elevated white blood cells",
+      "definition of leukocytosis"
+    ]
+  },
+  {
+    "fact": "Neutropenia is an abnormally small number of neutrophils in peripheral blood.",
+    "concept": "Neutropenia definition",
+    "objective": null,
+    "priority": "high",
+    "queries": [
+      "neutropenia definition",
+      "low neutrophil count",
+      "what is neutropenia",
+      "decreased neutrophils",
+      "neutropenia low PMN",
+      "definition of neutropenia"
+    ]
+  },
+  {
+    "fact": "Neutrophilia is an increased number of neutrophils in peripheral blood.",
+    "concept": "Neutrophilia definition",
+    "objective": null,
+    "priority": "high",
+    "queries": [
+      "neutrophilia definition",
+      "high neutrophil count",
+      "what is neutrophilia",
+      "increased neutrophils",
+      "neutrophilia elevated PMN",
+      "definition of neutrophilia"
+    ]
+  },
+  {
+    "fact": "Lymphopenia is a reduction, relative or absolute, in the number of lymphocytes in peripheral blood.",
+    "concept": "Lymphopenia definition",
+    "objective": null,
+    "priority": "medium",
+    "queries": [
+      "lymphopenia definition",
+      "low lymphocyte count",
+      "what is lymphopenia",
+      "decreased lymphocytes",
+      "lymphopenia reduced lymphocytes",
+      "definition of lymphopenia"
+    ]
+  },
+  {
+    "fact": "Lymphocytosis is an increase, actual or relative, in the number of lymphocytes in peripheral blood.",
+    "concept": "Lymphocytosis definition",
+    "objective": null,
+    "priority": "high",
+    "queries": [
+      "lymphocytosis definition",
+      "high lymphocyte count",
+      "what is lymphocytosis",
+      "increased lymphocytes",
+      "lymphocytosis elevated lymphocytes",
+      "definition of lymphocytosis"
+    ]
+  },
+  {
+    "fact": "Hemoglobin is the red respiratory protein of RBCs that carries oxygen from lungs to tissue.",
+    "concept": "Hemoglobin definition",
+    "objective": null,
+    "priority": "high",
+    "queries": [
+      "hemoglobin definition",
+      "hemoglobin function",
+      "Hgb oxygen transport",
+      "red respiratory protein RBC",
+      "hemoglobin carries oxygen",
+      "what is hemoglobin"
+    ]
+  },
+  {
+    "fact": "Hematocrit is the percentage of the volume of a blood sample occupied by cells.",
+    "concept": "Hematocrit definition",
+    "objective": null,
+    "priority": "high",
+    "queries": [
+      "hematocrit definition",
+      "Hct percentage blood volume cells",
+      "what is hematocrit",
+      "hematocrit packed cell volume",
+      "hematocrit meaning",
+      "Hct definition"
+    ]
+  },
+  {
+    "fact": "Mean corpuscular volume is the average volume of RBCs.",
+    "concept": "MCV definition",
+    "objective": null,
+    "priority": "high",
+    "queries": [
+      "MCV definition",
+      "mean corpuscular volume",
+      "average RBC volume",
+      "what is MCV",
+      "MCV meaning",
+      "mean cell volume"
+    ]
+  },
+  {
+    "fact": "Mean corpuscular hemoglobin is the hemoglobin content of the average RBC.",
+    "concept": "MCH definition",
+    "objective": null,
+    "priority": "medium",
+    "queries": [
+      "MCH definition",
+      "mean corpuscular hemoglobin",
+      "average RBC hemoglobin content",
+      "what is MCH",
+      "MCH meaning",
+      "mean cell hemoglobin"
+    ]
+  },
+  {
+    "fact": "Mean corpuscular hemoglobin concentration is the average hemoglobin concentration in a given volume of packed red blood cells.",
+    "concept": "MCHC definition",
+    "objective": null,
+    "priority": "medium",
+    "queries": [
+      "MCHC definition",
+      "mean corpuscular hemoglobin concentration",
+      "average Hgb concentration RBC",
+      "what is MCHC",
+      "MCHC meaning",
+      "mean cell hemoglobin concentration"
+    ]
+  },
+  {
+    "fact": "Neutrophil is also called polymorphonuclear cell (PMN).",
+    "concept": "Neutrophil terminology",
+    "objective": null,
+    "priority": "high",
+    "queries": [
+      "neutrophil terminology",
+      "PMN polymorphonuclear cell",
+      "neutrophil also called PMN",
+      "polymorphonuclear neutrophil",
+      "neutrophil alternate names",
+      "PMN neutrophil"
+    ]
+  },
+  {
+    "fact": "Bands can be seen in peripheral blood during severe infections or severe granulocytic release.",
+    "concept": "Bands in peripheral blood",
+    "objective": 3,
+    "priority": "high",
+    "queries": [
+      "bands in peripheral blood",
+      "band cells infection",
+      "bands severe infection",
+      "left shift bands",
+      "immature neutrophils peripheral blood",
+      "band forms blood smear infection"
+    ]
+  },
+  {
+    "fact": "Bone marrow biopsy is often performed in the hip bone or sternum because those are the best areas to obtain red marrow.",
+    "concept": "Bone marrow biopsy sites",
+    "objective": 1,
+    "priority": "medium",
+    "queries": [
+      "bone marrow biopsy site",
+      "hip bone sternum marrow biopsy",
+      "where is bone marrow biopsy done",
+      "best site for marrow biopsy",
+      "iliac crest marrow aspiration",
+      "bone marrow biopsy location"
+    ]
+  },
+  {
+    "fact": "Megakaryocytes are easily identifiable in bone marrow histology due to their large size.",
+    "concept": "Megakaryocyte identification",
+    "objective": 5,
+    "priority": "high",
+    "queries": [
+      "megakaryocyte identification bone marrow",
+      "megakaryocyte large size easy to see",
+      "identifying megakaryocytes marrow",
+      "megakaryocyte recognition histology",
+      "megakaryocyte bone marrow smear",
+      "megakaryocyte easily identified"
+    ]
+  },
+  {
+    "fact": "Bone spicules appear as bright pink structures in bone marrow biopsy histology.",
+    "concept": "Bone spicules histology",
+    "objective": 1,
+    "priority": "low",
+    "queries": [
+      "bone spicules histology",
+      "bone spicules pink bone marrow",
+      "bone marrow biopsy bone spicules",
+      "bone trabeculae marrow biopsy",
+      "bone spicules appearance",
+      "pink bone in marrow biopsy"
+    ]
+  },
+  {
+    "fact": "Fat appears as clear holes or vacuoles in bone marrow histology.",
+    "concept": "Fat in bone marrow histology",
+    "objective": 1,
+    "priority": "medium",
+    "queries": [
+      "fat in bone marrow histology",
+      "adipocytes bone marrow appearance",
+      "fat vacuoles marrow biopsy",
+      "clear spaces bone marrow fat",
+      "bone marrow fat histology",
+      "adipose tissue marrow biopsy"
+    ]
+  },
+  {
+    "fact": "Erythroid precursors in bone marrow appear as smaller, darker blue cells.",
+    "concept": "Erythroid precursors appearance",
+    "objective": 4,
+    "priority": "medium",
+    "queries": [
+      "erythroid precursors bone marrow",
+      "RBC precursors dark blue cells",
+      "erythroid cells marrow appearance",
+      "basophilic erythroid precursors",
+      "erythroid lineage marrow histology",
+      "red blood cell precursors marrow"
+    ]
+  },
+  {
+    "fact": "Acute promyelocytic leukemia is associated with promyelocytes that have large, thick granules.",
+    "concept": "Acute promyelocytic leukemia",
+    "objective": 3,
+    "priority": "high",
+    "queries": [
+      "acute promyelocytic leukemia",
+      "APL promyelocytes granules",
+      "promyelocytic leukemia thick granules",
+      "APL large granules",
+      "acute promyelocytic leukemia morphology",
+      "APL promyelocyte appearance"
+    ]
+  },
+  {
+    "fact": "Macrophages in tissues are also called histiocytes.",
+    "concept": "Macrophage terminology",
+    "objective": 3,
+    "priority": "medium",
+    "queries": [
+      "macrophages histiocytes",
+      "histiocyte macrophage",
+      "macrophage alternate name",
+      "tissue macrophage histiocyte",
+      "histiocyte definition",
+      "macrophage also called histiocyte"
+    ]
+  },
+  {
+    "fact": "Langerhans histiocytes are macrophages in the skin.",
+    "concept": "Langerhans cells skin",
+    "objective": 3,
+    "priority": "low",
+    "queries": [
+      "Langerhans cells skin",
+      "Langerhans histiocytes macrophages",
+      "skin macrophages Langerhans",
+      "Langerhans cells definition",
+      "dermal macrophages",
+      "Langerhans histiocytes"
+    ]
+  },
+  {
+    "fact": "Kupffer cells are macrophages in the liver.",
+    "concept": "Kupffer cells liver",
+    "objective": 3,
+    "priority": "low",
+    "queries": [
+      "Kupffer cells liver",
+      "liver macrophages Kupffer",
+      "hepatic macrophages",
+      "Kupffer cells definition",
+      "Kupffer cells function",
+      "liver resident macrophages"
+    ]
+  },
+  {
+    "fact": "Hypercellular bone marrow can be seen in leukemia or lymphoma.",
+    "concept": "Hypercellular marrow causes",
+    "objective": 1,
+    "priority": "high",
+    "queries": [
+      "hypercellular marrow leukemia",
+      "hypercellular bone marrow lymphoma",
+      "causes of hypercellular marrow",
+      "hypercellularity marrow malignancy",
+      "leukemia hypercellular marrow",
+      "hypercellular marrow differential"
+    ]
+  },
+  {
+    "fact": "A bone marrow with a white blood cell count of 194,000 with 44% blasts indicates leukemia.",
+    "concept": "Leukemia diagnosis blasts",
+    "objective": null,
+    "priority": "high",
+    "queries": [
+      "leukemia blasts in blood",
+      "high WBC blasts leukemia",
+      "44% blasts diagnosis",
+      "leukemia peripheral blood blasts",
+      "blasts in blood leukemia",
+      "leukemia blast percentage"
+    ]
+  },
+  {
+    "fact": "Blasts should not be present in peripheral blood under normal circumstances.",
+    "concept": "Blasts absent in normal blood",
+    "objective": null,
+    "priority": "high",
+    "queries": [
+      "blasts in peripheral blood abnormal",
+      "normal blood no blasts",
+      "blasts should not be in blood",
+      "blasts peripheral blood significance",
+      "no blasts normal circulation",
+      "blast cells abnormal in blood"
+    ]
+  },
+  {
+    "fact": "Gingival hyperplasia can be seen in patients with leukemia.",
+    "concept": "Gingival hyperplasia leukemia",
+    "objective": null,
+    "priority": "medium",
+    "queries": [
+      "gingival hyperplasia leukemia",
+      "gum swelling leukemia",
+      "leukemia gingival involvement",
+      "gingival enlargement leukemia",
+      "gums hyperplastic leukemia",
+      "leukemia oral manifestations"
+    ]
+  },
+  {
+    "fact": "Splenomegaly (palpable spleen) is abnormal and can indicate hematologic disease.",
+    "concept": "Splenomegaly significance",
+    "objective": null,
+    "priority": "high",
+    "queries": [
+      "splenomegaly abnormal",
+      "palpable spleen significance",
+      "splenomegaly hematologic disease",
+      "enlarged spleen causes",
+      "splenomegaly leukemia lymphoma",
+      "palpable spleen clinical significance"
+    ]
+  },
+  {
+    "fact": "As red blood cell precursors mature, they get smaller and the nucleus gets smaller and more condensed.",
+    "concept": "RBC maturation size changes",
+    "objective": 4,
+    "priority": "medium",
+    "queries": [
+      "RBC precursors get smaller",
+      "erythroid maturation cell size",
+      "nucleus condensation RBC maturation",
+      "RBC precursors size decreases",
+      "erythroid cell maturation morphology",
+      "RBC nucleus condenses maturation"
+    ]
+  },
+  {
+    "fact": "Erythroid hyperplasia in bone marrow occurs when there is increased demand for red blood cells, such as in hemolysis or bleeding.",
+    "concept": "Erythroid hyperplasia causes",
+    "objective": 4,
+    "priority": "high",
+    "queries": [
+      "erythroid hyperplasia causes",
+      "increased RBC production marrow",
+      "erythroid hyperplasia hemolysis bleeding",
+      "marrow response anemia",
+      "erythroid hyperplasia bone marrow",
+      "causes of erythroid hyperplasia"
+    ]
+  },
+  {
+    "fact": "Mature neutrophils, not blasts, are needed to fight bacterial infections effectively.",
+    "concept": "Mature neutrophils fight infection",
+    "objective": null,
+    "priority": "high",
+    "queries": [
+      "mature neutrophils fight infection",
+      "neutrophils bacterial infection",
+      "mature PMN infection defense",
+      "segmented neutrophils immunity",
+      "neutrophil role infection",
+      "mature neutrophils vs blasts infection"
+    ]
+  },
+  {
+    "fact": "A 5-year-old with lymphocytosis, 30% blasts, anemia, bone pain, and hepatosplenomegaly likely has acute lymphoblastic leukemia (ALL).",
+    "concept": "Pediatric ALL presentation",
+    "objective": null,
+    "priority": "high",
+    "queries": [
+      "pediatric ALL presentation",
+      "acute lymphoblastic leukemia child",
+      "ALL bone pain lymphocytosis",
+      "child leukemia blasts anemia",
+      "ALL hepatosplenomegaly",
+      "pediatric leukemia clinical features"
+    ]
+  },
+  {
+    "fact": "Bone pain in leukemia is caused by marrow expansion from proliferating malignant cells.",
+    "concept": "Bone pain leukemia mechanism",
+    "objective": null,
+    "priority": "medium",
+    "queries": [
+      "bone pain leukemia",
+      "marrow expansion leukemia pain",
+      "leukemia bone pain cause",
+      "why bone pain in leukemia",
+      "malignant cells marrow expansion pain",
+      "leukemia skeletal pain"
+    ]
+  },
+  {
+    "fact": "Hypercellular marrow in a child with blasts indicates marrow replacement by leukemic cells, not trilineage maturation.",
+    "concept": "Leukemia marrow hypercellularity",
+    "objective": null,
+    "priority": "high",
+    "queries": [
+      "hypercellular marrow leukemia",
+      "leukemia blasts replace marrow",
+      "marrow hypercellularity malignancy",
+      "leukemia no trilineage maturation",
+      "blasts replace normal marrow",
+      "leukemia marrow infiltration"
+    ]
+  }
+]

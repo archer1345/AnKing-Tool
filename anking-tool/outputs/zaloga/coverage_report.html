@@ -1,0 +1,1171 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>AnKing Coverage: Zaloga ABO</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+         background: #0f1117; color: #e8eaf0; margin: 0; padding: 40px 24px; }
+  .container { max-width: 980px; margin: 0 auto; }
+  h1 { margin: 0 0 8px; font-size: 28px; font-weight: 600; }
+  .subtitle { color: #9ba8c8; margin-bottom: 32px; font-size: 14px; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 32px; }
+  .stat { background: #1a1d27; border: 1px solid #2a2d3a; border-radius: 12px; padding: 16px 20px; }
+  .stat .label { font-size: 11px; color: #7b8cde; text-transform: uppercase; letter-spacing: 0.08em; font-weight: 600; }
+  .stat .value { font-size: 28px; font-weight: 600; margin-top: 6px; }
+  .stat .value.warn { color: #ffb86c; }
+  .stat .value.ok   { color: #6eb5ff; }
+  .progress-wrap { margin: 16px 0 32px; }
+  .progress { height: 8px; background: #1a1d27; border-radius: 4px; overflow: hidden; }
+  .progress > div { height: 100%; background: #6eb5ff; }
+  .objective { background: #1a1d27; border: 1px solid #2a2d3a; border-radius: 12px;
+                padding: 18px 22px; margin-bottom: 12px; }
+  .objective h3 { margin: 0 0 8px; font-size: 15px; font-weight: 500; }
+  .objective .meta { font-size: 13px; color: #9ba8c8; }
+  .fact { padding: 12px 16px; margin: 8px 0; border-left: 3px solid #2a2d3a; background: #14171f; border-radius: 0 8px 8px 0; }
+  .fact.uncovered { border-left-color: #ffb86c; }
+  .fact.covered { border-left-color: #6eb5ff; }
+  .fact .text { font-size: 14px; line-height: 1.55; }
+  .fact .matches { font-size: 12px; color: #9ba8c8; margin-top: 6px; }
+  .tier { display: inline-block; font-size: 10px; padding: 2px 8px; border-radius: 10px;
+           font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; margin-right: 4px; }
+  .tier.high { background: rgba(110,181,255,0.15); color: #6eb5ff; }
+  .tier.medium { background: rgba(123,140,222,0.15); color: #7b8cde; }
+  .tier.borderline { background: rgba(255,184,108,0.15); color: #ffb86c; }
+</style></head><body><div class="container">
+<h1>AnKing Coverage: Zaloga ABO</h1>
+<div class="subtitle">66% of testable facts covered by AnKing</div>
+
+<div class="stats">
+  <div class="stat"><div class="label">Facts extracted</div><div class="value">273</div></div>
+  <div class="stat"><div class="label">Coverage</div><div class="value ok">65%</div></div>
+  <div class="stat"><div class="label">Cards matched</div><div class="value">1978</div></div>
+  <div class="stat"><div class="label">Gaps to fill</div><div class="value warn">94</div></div>
+</div>
+
+<div class="progress-wrap">
+  <div class="progress"><div style="width: 65%"></div></div>
+</div>
+
+
+        <div class="objective">
+          <h3>Objective 1</h3>
+          <div class="meta">37 covered, 33 uncovered</div>
+          
+            <div class="fact covered">
+              <div class="text">Blood is approximately 60% plasma and 40% formed elements.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 4 card(s) matched · Blood composition</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Plasma contains antigens and antibodies.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 10 card(s) matched · Plasma composition</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Formed elements of blood include RBCs and WBCs which contain antigens.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 8 card(s) matched · Formed elements antigens</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">The immune system reacts with antigens different from self by producing antibodies against antigens they lack.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 10 card(s) matched · Transfusion immunology</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Natural antibodies are never formed by transfusion, injection, or pregnancy.</div>
+              <div class="matches"> 0 card(s) matched · Natural antibodies definition</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Natural antibodies are mostly cold reacting antibodies that are IgM and react at room temperature or below body temperature.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 9 card(s) matched · Natural antibodies characteristics</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Natural antibodies activate complement.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 11 card(s) matched · Natural antibodies complement</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Most common natural antibodies are against RBC ABO/ABH antigens.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 5 card(s) matched · ABO natural antibodies</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Natural anti-ABH antibodies are clinically significant when active at 37C and cause intravascular hemolysis.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 8 card(s) matched · ABO antibody pathology</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Immune antibodies are formed in people exposed to RBC antigens.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 4 card(s) matched · Immune antibodies definition</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Immune antibodies are mostly warm reacting antibodies that are IgG and bind antigen best at 37C.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier medium">medium</span><span class="tier borderline">borderline</span> 7 card(s) matched · Immune antibodies characteristics</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Most common immune antibodies include anti-Rh, anti-Kell, anti-Duffy, and anti-Kidd.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier medium">medium</span><span class="tier borderline">borderline</span> 8 card(s) matched · Common immune antibodies</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Immune antibodies may be hemolytic via opsonization and extravascular hemolysis.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 18 card(s) matched · Immune antibody mechanism</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Anti-human globulin (Coombs reagent) is required for detection of immune antibodies.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 11 card(s) matched · Coombs reagent use</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">After antigen stimulation is removed, antibody titers fall to undetectable levels within days to weeks.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 4 card(s) matched · Antibody titer decline</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Memory B cells remain after antibody titers decline.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 11 card(s) matched · Immunologic memory</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Most cold antibodies are clinically insignificant.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 13 card(s) matched · Cold antibody significance</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Common clinically insignificant cold antibodies include anti-Lea, anti-Leb, anti-M, anti-N, and anti-P.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 4 card(s) matched · Insignificant cold antibodies</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">ABO antibodies are a major exception to cold antibodies being clinically insignificant.</div>
+              <div class="matches"> 0 card(s) matched · ABO antibody exception</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">IgM has five antibodies bound together with ten antigen binding sites total.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 15 card(s) matched · IgM structure</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">IgM is a large molecule that can span red cells in circulation.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 6 card(s) matched · IgM size function</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">IgG has two antigen binding sites.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 16 card(s) matched · IgG structure</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">IgG is the vast majority of antibody within a person&#x27;s circulation.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 19 card(s) matched · IgG predominance</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">IgM is excellent at activating complement.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier medium">medium</span><span class="tier borderline">borderline</span> 6 card(s) matched · IgM complement activation</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">IgG can activate complement.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 11 card(s) matched · IgG complement activation</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">IgG can cross the placenta.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 13 card(s) matched · IgG placental transfer</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">IgE antibodies bind to mast cells and basophils and are involved in type 1 hypersensitivity reactions.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 13 card(s) matched · IgE hypersensitivity</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">ABO antigens are the most immunogenic of all blood group antigens.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 3 card(s) matched · ABO antigen immunogenicity</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">ABO genes produce enzymes that form complex carbohydrates.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 3 card(s) matched · ABO antigen synthesis</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">ABO antigens vary due to terminal sugar epitopes.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 6 card(s) matched · ABO antigen structure</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Blood type O (H antigen) has a terminal fucose sugar.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 1 card(s) matched · Type O antigen structure</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Blood type A has a terminal N-acetyl-galactosamine sugar.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 2 card(s) matched · Type A antigen structure</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Blood type B has a terminal galactose sugar.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 2 card(s) matched · Type B antigen structure</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Blood type O is the most common worldwide.</div>
+              <div class="matches"> 0 card(s) matched · Blood type prevalence</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Blood type A is the second most common, then B, then AB.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 7 card(s) matched · Blood type prevalence order</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Bombay phenotype is rare and due to lack of H antigen.</div>
+              <div class="matches"> 0 card(s) matched · Bombay phenotype definition</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Bombay phenotype naturally produces anti-A, anti-B, and anti-H antibodies that may cause intravascular hemolysis.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 4 card(s) matched · Bombay phenotype antibodies</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Glycosyltransferases add carbohydrates to a basic precursor substance called paragloboside.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 2 card(s) matched · ABO antigen biosynthesis</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">H gene transfers a terminal fucose to paragloboside to form H antigen/substance.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 1 card(s) matched · H antigen formation</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">O gene does not produce active enzyme, so H substance remains unmodified.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 1 card(s) matched · O gene function</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Type O is unmodified H precursor without A or B antigens.</div>
+              <div class="matches"> 0 card(s) matched · Type O definition</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Agglutinins are antibodies that cause agglutination.</div>
+              <div class="matches"><span class="tier medium">medium</span><span class="tier borderline">borderline</span> 3 card(s) matched · Agglutinins definition</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Antigen-antibody complex forms visible clumping in testing systems.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 3 card(s) matched · Hemagglutination testing</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Laboratory forward grouping detects patient&#x27;s RBC sample ABO antigens using anti-A and anti-B reagent antibodies.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 9 card(s) matched · Forward blood typing</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Forward grouping uses immediate spin centrifugation at room temperature and is checked for hemagglutination.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 2 card(s) matched · Forward typing method</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Laboratory reverse grouping serves as confirmation of RBC forward grouping results.</div>
+              <div class="matches"> 0 card(s) matched · Reverse blood typing</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Reverse grouping adds patient&#x27;s serum (antibodies) to reagent A and B cells and tests at immediate spin for hemagglutination.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 4 card(s) matched · Reverse typing method</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Typical blood typing routinely involves both ABO (forward and reverse testing) and Rh typing.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 2 card(s) matched · Blood typing protocol</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">IgG is 14 nanometers from tip to tip, too small to span red cells separated by 25 nanometer ionic cloud.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 5 card(s) matched · IgG size limitation</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">IgM is about 35 nanometers and can span the distance between red cells separated by ionic cloud.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 6 card(s) matched · IgM agglutination capability</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Red blood cells are repelled from each other by an ionic cloud of approximately 25 nanometers.</div>
+              <div class="matches"> 0 card(s) matched · RBC ionic cloud</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Direct antiglobulin test (DAT) detects IgG or C3 attached to patient RBCs.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 11 card(s) matched · DAT definition</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">DAT requires anti-human globulin reagent (AHG, Coombs reagent) that acts as a bridge to sensitized cells.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 6 card(s) matched · DAT methodology</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Indirect antiglobulin test (IAT) requires incubating patient&#x27;s IgG antibodies (serum) with reagent cells.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 11 card(s) matched · IAT definition</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">DAT and IAT tests detect antibodies that do not cause direct agglutination, particularly IgG.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 13 card(s) matched · Antiglobulin test purpose</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">C3 can be detected on RBCs by DAT when IgM binds and activates complement then detaches.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 8 card(s) matched · C3 detection by DAT</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">DAT detects in-vivo sensitization of patient&#x27;s RBCs with IgG or C3.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 13 card(s) matched · DAT in-vivo sensitization</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">IAT detects patient&#x27;s serum unexpected antibodies via in-vitro sensitization of reagent RBCs.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 7 card(s) matched · IAT in-vitro sensitization</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">The Rh blood group system is the most important blood group after ABO.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 1 card(s) matched · Rh system importance</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Rh is the most frequent target of alloantibodies caused by transfusions.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 6 card(s) matched · Rh alloimmunization</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Rh is the most frequent target of alloantibodies in mothers alloimmunized to fetal antigen causing HDFN.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier medium">medium</span><span class="tier borderline">borderline</span> 19 card(s) matched · Rh HDFN alloimmunization</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">The first Rh antigen defined was the D antigen.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 1 card(s) matched · Rh D antigen discovery</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">The term Rh positive/negative refers to the D phenotype.</div>
+              <div class="matches"><span class="tier medium">medium</span><span class="tier borderline">borderline</span> 7 card(s) matched · Rh status definition</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Blood type is denoted as A, B, AB, or O with + or - denoting Rh(D) status.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 10 card(s) matched · Blood type nomenclature</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">The Rh blood group system is comprised of more than 40 individual antigens.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 3 card(s) matched · Rh system complexity</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Most common Rh antigens routinely identified are D (most immunogenic), c, E, C, and e.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier medium">medium</span><span class="tier borderline">borderline</span> 7 card(s) matched · Common Rh antigens</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">D is the most immunogenic Rh antigen.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 2 card(s) matched · D antigen immunogenicity</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">RBC antigens that are proteins (e.g., Rh) are direct gene products.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 4 card(s) matched · Rh antigen synthesis</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">RBC antigens that are carbohydrates (e.g., ABO) are determined indirectly by enzyme action.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 6 card(s) matched · ABO antigen synthesis</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">ABO antibodies are thought to be derived from constant stimulation from environmental features similar to those antigens, such as pollen grains and bacteria.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 4 card(s) matched · ABO antibody origin</div>
+            </div>
+        </div>
+        <div class="objective">
+          <h3>Objective 2</h3>
+          <div class="meta">14 covered, 20 uncovered</div>
+          
+            <div class="fact uncovered">
+              <div class="text">Whole blood consists of 450-500 ml with 60 ml of citrate anticoagulant/preservative solution.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 1 card(s) matched · Whole blood composition</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Citrate anticoagulant can cause citrate toxicity manifesting as hypocalcemia.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 8 card(s) matched · Citrate toxicity</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Whole blood has a shelf life of 21-35 days when refrigerated.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 1 card(s) matched · Whole blood storage</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Whole blood is uncommon use today except for trauma/massive transfusions.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 4 card(s) matched · Whole blood indications</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Packed red blood cells (pRBCs) are made by removing plasma and platelets from whole blood.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 7 card(s) matched · pRBC preparation</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Packed red blood cells are mixed with additive solution (e.g., Adsol) which lowers volume.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 5 card(s) matched · pRBC additive solution</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Packed red blood cells with additive solution have a storage period extended to 42 days when refrigerated.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 7 card(s) matched · pRBC storage duration</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Leukocytes are contaminants of cellular blood components.</div>
+              <div class="matches"> 0 card(s) matched · Leukocyte contamination</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Leukocyte contamination causes adverse consequences including FNHTRs, platelet refractoriness, transplant rejection, GVHD, and immunosuppression.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 7 card(s) matched · Leukocyte contamination immunologic consequences</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Leukocyte contamination can cause transmission or reactivation of viral diseases.</div>
+              <div class="matches"> 0 card(s) matched · Leukocyte viral transmission</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Leukoreduction uses filters to remove leukocytes from blood products.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 5 card(s) matched · Leukoreduction definition</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Leukoreduction prevents FNHTRs, HLA alloimmunization, and CMV transmission.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 6 card(s) matched · Leukoreduction benefits</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Neutrophils are occasionally transfused for severely neutropenic patients or those with infections unresponsive to antibiotics.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 6 card(s) matched · Granulocyte transfusion indication</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Neutrophil transfusion risks may outweigh benefits.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 5 card(s) matched · Granulocyte transfusion risk-benefit</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Gamma or X-ray irradiation inactivates contaminating T lymphocytes in blood/tissue transplants preventing TA-GVHD.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier medium">medium</span><span class="tier borderline">borderline</span> 6 card(s) matched · Irradiation purpose</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Irradiation indications include premature, low-birthweight infants.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 2 card(s) matched · Irradiation indication premature infants</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Irradiation indications include congenital immune deficiencies.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 5 card(s) matched · Irradiation indication immunodeficiency</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Irradiation indications include hematologic malignancies and solid tumors.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 5 card(s) matched · Irradiation indication malignancy</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Irradiation indications include peripheral blood stem cell or bone marrow transplantation.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 6 card(s) matched · Irradiation indication transplant</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Irradiation indications include HLA-matched components or directed donations.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 2 card(s) matched · Irradiation indication HLA-matched</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Granulocyte components should be irradiated and transfused with minimum delay.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 4 card(s) matched · Granulocyte irradiation urgency</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Red cells and platelets can be washed using isotonic saline to remove plasma proteins for severe/recurrent allergic transfusion reactions.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 4 card(s) matched · Washed components indication</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Major indication for freezing red cells is to collect rare donor units.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 3 card(s) matched · Frozen RBC indication</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Normal platelet lifespan is 5-10 days when stored at room temperature with gentle agitation.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 1 card(s) matched · Platelet storage</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Platelets are usually transfused within 5 days.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 6 card(s) matched · Platelet transfusion timing</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Liquid plasma (never frozen) is used for rapid, immediate transfusion in MTPs, trauma/hemorrhage until FFP is thawed.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 8 card(s) matched · Liquid plasma use</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Cryoprecipitate contains 80-100 units Factor VIII or more.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 4 card(s) matched · Cryoprecipitate Factor VIII content</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Cryoprecipitate contains 150 mg fibrinogen or more.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 4 card(s) matched · Cryoprecipitate fibrinogen content</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Cryoprecipitate contains 40-70% of the von Willebrand factor (vWF).</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 7 card(s) matched · Cryoprecipitate vWF content</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Cryoprecipitate contains Factor XIII.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 4 card(s) matched · Cryoprecipitate Factor XIII content</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Cryoprecipitate contains fibronectin.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 4 card(s) matched · Cryoprecipitate fibronectin content</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Albumin comprises approximately 60% of protein in plasma.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 11 card(s) matched · Albumin plasma proportion</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Albumin maintains plasma colloid oncotic pressure.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 14 card(s) matched · Albumin function</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">IVIG is prepared by fractionation of pools of human plasma.</div>
+              <div class="matches"> 0 card(s) matched · IVIG preparation</div>
+            </div>
+        </div>
+        <div class="objective">
+          <h3>Objective 3</h3>
+          <div class="meta">41 covered, 12 uncovered</div>
+          
+            <div class="fact covered">
+              <div class="text">For safe transfusions, transfused antigens must match the patient&#x27;s blood type.</div>
+              <div class="matches"><span class="tier high">high</span> 1 card(s) matched · Transfusion safety</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Bombay phenotype individuals may only receive blood from another person with Bombay phenotype.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 5 card(s) matched · Bombay phenotype transfusion</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Antibody screen is part of type and screen (T&amp;S) and determines blood type and screens for patient unexpected antibodies against reagent screening cells.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 7 card(s) matched · Type and screen</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Major crossmatch tests donor red blood cells against recipient serum and is necessary for all transfusions.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 9 card(s) matched · Major crossmatch definition</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Immediate spin crossmatch detects ABO incompatibility only.</div>
+              <div class="matches"> 0 card(s) matched · Immediate spin crossmatch</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Crossmatch incubation at 37C detects significant unexpected IgG antibodies during incubation and antiglobulin phases.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 4 card(s) matched · Full crossmatch method</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Type and cross (T&amp;C) involves typing and major crossmatch.</div>
+              <div class="matches"><span class="tier high">high</span> 1 card(s) matched · Type and cross</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Type and cross removes requested blood from inventory and makes it unavailable for others.</div>
+              <div class="matches"> 0 card(s) matched · Type and cross inventory</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">RBC transfusion is indicated when alternative treatment is not available or clinical manifestations demand treatment.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 6 card(s) matched · RBC transfusion indication general</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">RBC transfusion threshold is hemoglobin less than 7 gm/dL as a current guideline for most patients.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 2 card(s) matched · RBC transfusion threshold</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Patients with active coronary artery disease are often transfused at higher hemoglobin levels (less than 8 gm/dL).</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 4 card(s) matched · RBC transfusion CAD threshold</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">One red cell unit is expected to increase hemoglobin by 1 gm/dL or hematocrit by 3%.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 7 card(s) matched · RBC transfusion response</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Most surgical procedures do not require blood transfusion.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 1 card(s) matched · Surgery transfusion need</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Most patients with hemoglobin less than 7 gm/dL will have transfusion during surgery.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 4 card(s) matched · Perioperative transfusion threshold</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Greater than 25% estimated blood loss indicates pRBC transfusion with crystalloid resuscitation during surgery.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 12 card(s) matched · Surgical blood loss transfusion</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Type and screen is prudent to obtain if blood products are anticipated prior to surgery.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 9 card(s) matched · Preoperative type and screen</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Type and cross for surgical procedures with low likelihood of transfusion wastes time and resources.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 3 card(s) matched · Unnecessary type and cross</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Massive bleeding is defined as replacement of 1 entire blood volume within 24 hours.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 7 card(s) matched · Massive bleeding definition</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Massive transfusion protocol (MTP) describes the process of management of blood transfusion requirements in major bleeding episodes.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 10 card(s) matched · MTP definition</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">MTP involves locally agreed and specific guidelines covering clinical, laboratory, blood bank, and logistic responses.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 7 card(s) matched · MTP components</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">MTP is activated by a clinician in response to massive/severe bleeding.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 6 card(s) matched · MTP activation</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">MTP uses balanced transfusions including pRBCs and clotting factors to avoid dilutional coagulopathy.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 5 card(s) matched · MTP balanced transfusion</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Platelet transfusion is indicated for thrombocytopenia less than 10,000/uL to avoid spontaneous hemorrhage.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 7 card(s) matched · Platelet transfusion threshold prophylactic</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Platelet transfusion is indicated for thrombocytopenia less than 50,000/uL with bleeding or surgery.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 5 card(s) matched · Platelet transfusion threshold bleeding/surgery</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Platelet transfusion is indicated for thrombocytopenia less than 100,000/uL with CNS bleed or surgery.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 6 card(s) matched · Platelet transfusion threshold CNS</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Platelet transfusion is indicated for bleeding or invasive procedures in patients with platelet dysfunction.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 14 card(s) matched · Platelet transfusion qualitative defect</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">FFP is indicated for bleeding with multiple coagulation factor deficiency.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier medium">medium</span><span class="tier borderline">borderline</span> 17 card(s) matched · FFP indication coagulopathy</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">FFP is indicated for liver disease causing coagulopathy.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 1 card(s) matched · FFP indication liver disease</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">FFP is indicated for DIC (disseminated intravascular coagulation).</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 17 card(s) matched · FFP indication DIC</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">FFP is indicated for fluid replacement during plasma exchange.</div>
+              <div class="matches"><span class="tier medium">medium</span><span class="tier borderline">borderline</span> 2 card(s) matched · FFP indication plasmapheresis</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">FFP is indicated for rapid reversal of warfarin effect if factor concentrates are unavailable.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 12 card(s) matched · FFP indication warfarin reversal</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Cryoprecipitate is indicated for fibrinogen deficiency.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 4 card(s) matched · Cryoprecipitate indication fibrinogen</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Cryoprecipitate is indicated for DIC.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 8 card(s) matched · Cryoprecipitate indication DIC</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Cryoprecipitate is indicated for uremic bleeding.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 9 card(s) matched · Cryoprecipitate indication uremia</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Cryoprecipitate is indicated for von Willebrand disease (vWD).</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 5 card(s) matched · Cryoprecipitate indication vWD</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Albumin is indicated for nephrotic syndrome resistant to diuretics.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 17 card(s) matched · Albumin indication nephrotic syndrome</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Albumin is indicated for volume/fluid replacement in plasmapheresis.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 3 card(s) matched · Albumin indication plasmapheresis</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Albumin is indicated for large volume paracentesis.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 9 card(s) matched · Albumin indication paracentesis</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">IVIG is indicated for primary immunodeficiency syndromes.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 4 card(s) matched · IVIG indication primary immunodeficiency</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">IVIG is indicated for acquired immunodeficiency such as chronic lymphocytic leukemia (CLL).</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 3 card(s) matched · IVIG indication acquired immunodeficiency</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">IVIG is indicated for some autoimmune diseases such as autoimmune hemolytic anemia.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 19 card(s) matched · IVIG indication AIHA</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">IVIG is indicated for immune thrombocytopenia (ITP).</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 11 card(s) matched · IVIG indication ITP</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Hemophilia A is treated with recombinant Factor VIII (also called antihemophilic factor).</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 28 card(s) matched · Hemophilia A treatment rFVIII</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Hemophilia A is treated with plasma-derived Factor VIII concentrates.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 18 card(s) matched · Hemophilia A treatment pdFVIII</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Hemophilia A can be treated with recombinant factor VIIa.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 20 card(s) matched · Hemophilia A treatment rFVIIa</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Hemophilia A can be treated with DDAVP (desmopressin).</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier medium">medium</span><span class="tier borderline">borderline</span> 9 card(s) matched · Hemophilia A treatment DDAVP</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Hemophilia A can be treated with cryoprecipitate.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 4 card(s) matched · Hemophilia A treatment cryoprecipitate</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Hemophilia B is treated with recombinant Factor IX.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 21 card(s) matched · Hemophilia B treatment rFIX</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Hemophilia B is treated with plasma-derived Factor IX concentrates.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 8 card(s) matched · Hemophilia B treatment pdFIX</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Hemophilia B can be treated with Factor VIIa.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 11 card(s) matched · Hemophilia B treatment FVIIa</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Von Willebrand disease is treated with Humate-P.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 17 card(s) matched · vWD treatment Humate-P</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Von Willebrand disease is treated with DDAVP.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier medium">medium</span><span class="tier borderline">borderline</span> 10 card(s) matched · vWD treatment DDAVP</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Von Willebrand disease can be treated with cryoprecipitate if factor concentrates are unavailable.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 2 card(s) matched · vWD treatment cryoprecipitate</div>
+            </div>
+        </div>
+        <div class="objective">
+          <h3>Objective 4</h3>
+          <div class="meta">3 covered, 3 uncovered</div>
+          
+            <div class="fact covered">
+              <div class="text">Alternatives to donor RBC transfusion include treating the underlying cause of anemia.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 9 card(s) matched · Transfusion alternative treat cause</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Erythropoietin is an alternative to donor RBC transfusion.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier medium">medium</span><span class="tier borderline">borderline</span> 6 card(s) matched · Erythropoietin transfusion alternative</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Autologous transfusions for mainly elective surgical procedures involve collection and reinfusion of a patient&#x27;s own blood.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 8 card(s) matched · Autologous transfusion definition</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Pre-deposit self-transfusion is a type of autologous transfusion.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 2 card(s) matched · Pre-deposit autologous transfusion</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Acute normovolemic hemodilution is a type of autologous transfusion.</div>
+              <div class="matches"> 0 card(s) matched · Acute normovolemic hemodilution</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Cell savers are a type of autologous transfusion method.</div>
+              <div class="matches"> 0 card(s) matched · Cell saver</div>
+            </div>
+        </div>
+        <div class="objective">
+          <h3>Objective 5</h3>
+          <div class="meta">76 covered, 11 uncovered</div>
+          
+            <div class="fact covered">
+              <div class="text">Hemolysis from incompatible transfusion can lead to shock, acute renal failure, and DIC.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 7 card(s) matched · Hemolytic transfusion complications</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Anaphylaxis from transfusion can range from urticaria to shock.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 18 card(s) matched · Anaphylactic transfusion reaction</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">ABO antibodies cause acute/immediate hemolytic transfusion reactions at body temperature.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 11 card(s) matched · ABO hemolytic reaction</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Warm antibodies are usually associated with delayed hemolytic transfusion reactions.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 18 card(s) matched · Warm antibody reactions</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Warm antibodies are associated with hemolytic disease of the fetus and newborn (HDFN).</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 17 card(s) matched · HDFN etiology</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">DAT is part of clinical work-ups for hemolytic transfusion reactions (HTR) and HDFN.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 21 card(s) matched · DAT clinical indication</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">IAT is part of clinical work-ups for HTR and HDFN.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 18 card(s) matched · IAT clinical indication</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Approximately 95% of HDFN cases were caused by maternal antibodies against Rh(D) before use of Rh immune globulin.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 19 card(s) matched · HDFN Rh D prevalence</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">HDFN is also known as erythroblastosis fetalis.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 14 card(s) matched · HDFN nomenclature</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Overall incidence of transfusion reactions is approximately 1%.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 17 card(s) matched · Transfusion reaction incidence</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Allergic (urticarial) transfusion reactions occur in 1-3% of transfusions.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier medium">medium</span><span class="tier borderline">borderline</span> 10 card(s) matched · Allergic reaction incidence</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Febrile non-hemolytic transfusion reactions occur in 1-3% of transfusions.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 8 card(s) matched · FNHTR incidence</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">TACO (Transfusion-Associated Circulatory Overload) occurs in 1/200 transfusions.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 2 card(s) matched · TACO incidence</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Delayed hemolytic reactions occur in 1/2,500 transfusions and happen more than 24 hours post-transfusion with extravascular hemolysis.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 6 card(s) matched · DHTR incidence timing</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Septic transfusion reaction from bacterial contamination occurs in 1/5,000 transfusions.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 1 card(s) matched · Septic reaction incidence</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">TRALI (Transfusion-Related Acute Lung Injury) occurs in 1/10,000 transfusions.</div>
+              <div class="matches"><span class="tier high">high</span> 2 card(s) matched · TRALI incidence</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Anaphylactic transfusion reactions occur in 1/50,000 transfusions.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier medium">medium</span><span class="tier borderline">borderline</span> 8 card(s) matched · Anaphylaxis incidence</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Acute/immediate hemolytic reactions occur in 1/75,000 transfusions and happen within 24 hours with intravascular hemolysis.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 10 card(s) matched · AHTR incidence timing</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Transfusion-associated graft-versus-host disease (TA-GVHD) occurs in 1/500,000 transfusions.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 8 card(s) matched · TA-GVHD incidence</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Delayed hemolytic transfusion reactions often involve the Rh system.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 7 card(s) matched · DHTR etiology</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">DHTR is characterized by decreased hemoglobin, increased bilirubin, and new antibody detection.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 12 card(s) matched · DHTR laboratory findings</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">DHTR is characterized by hematocrit that fails to rise or decreases.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 3 card(s) matched · DHTR hematocrit finding</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">DHTR is characterized by development of a positive DAT.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 9 card(s) matched · DHTR DAT finding</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Most common cause of acute hemolytic transfusion reaction is ABO incompatibility.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 11 card(s) matched · AHTR etiology</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Kidd, Rh, Kell, and Duffy antigen incompatibility can rarely cause acute hemolytic transfusion reactions.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 11 card(s) matched · AHTR rare causes</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">For acute hemolytic transfusion reaction, stop blood transfusion immediately.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 9 card(s) matched · AHTR management</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">AHTR management includes maintaining blood pressure with intravenous fluid, vasopressors, and diuretics.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 10 card(s) matched · AHTR supportive care</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">AHTR management includes maintaining airway.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 9 card(s) matched · AHTR airway management</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">AHTR workup includes returning blood and transfusion set to lab.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 9 card(s) matched · AHTR laboratory workup</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">AHTR workup includes checking for serum hemolysis which appears as brown serum.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 10 card(s) matched · AHTR serum hemolysis</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">AHTR workup includes checking peripheral blood for schistocytes.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 15 card(s) matched · AHTR schistocytes</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">AHTR causes increased LDH due to RBC lysis.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 11 card(s) matched · AHTR LDH elevation</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">AHTR causes increased total and indirect bilirubin leading to jaundice.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 9 card(s) matched · AHTR hyperbilirubinemia</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">AHTR causes decreased haptoglobin because it is overwhelmed binding free hemoglobin.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 11 card(s) matched · AHTR haptoglobin</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">AHTR causes hemoglobinuria which appears as pink urine due to free hemoglobin in urine.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 11 card(s) matched · AHTR hemoglobinuria</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">AHTR causes hemoglobinemia which is free hemoglobin in the blood.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 12 card(s) matched · AHTR hemoglobinemia</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">AHTR workup includes monitoring renal function with BUN and creatinine.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 10 card(s) matched · AHTR renal monitoring</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">AHTR workup includes repeating compatibility testing (crossmatch).</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 10 card(s) matched · AHTR repeat crossmatch</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">AHTR workup includes repeating DAT and IAT.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 12 card(s) matched · AHTR repeat serologic tests</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Febrile non-hemolytic transfusion reactions are due to cytokines released during component storage.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 16 card(s) matched · FNHTR cytokine etiology</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Febrile non-hemolytic transfusion reactions are due to antibodies in patient&#x27;s plasma to donor leukocytes or platelets.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 6 card(s) matched · FNHTR antibody etiology</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">FNHTR is more common in multiply transfused patients or multiparous women.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 6 card(s) matched · FNHTR risk factors</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">FNHTR presents with fever often accompanied by chills and sometimes nausea/vomiting without evidence of hemolysis or allergic reaction.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 9 card(s) matched · FNHTR presentation</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">FNHTR reactions are usually more uncomfortable than clinically serious.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 6 card(s) matched · FNHTR severity</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">FNHTR management includes stopping transfusion and monitoring for progression of symptoms.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 7 card(s) matched · FNHTR management</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">FNHTR can be treated with antipyretics.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 6 card(s) matched · FNHTR treatment</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Allergic transfusion reactions are caused by antibodies from prior exposure to donor plasma proteins.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 8 card(s) matched · Allergic reaction etiology</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Allergic transfusion reactions are most common with plasma-rich components like platelets or FFP.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 3 card(s) matched · Allergic reaction product association</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Allergic transfusion reactions manifest immediately with urticaria being common.</div>
+              <div class="matches"><span class="tier medium">medium</span><span class="tier borderline">borderline</span> 9 card(s) matched · Allergic reaction presentation</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Allergic transfusion reactions can present with bronchospasm.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier medium">medium</span><span class="tier borderline">borderline</span> 10 card(s) matched · Allergic reaction bronchospasm</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Allergic transfusion reactions can progress to anaphylaxis.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier medium">medium</span><span class="tier borderline">borderline</span> 9 card(s) matched · Allergic reaction anaphylaxis</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Difficulty breathing symptoms of anaphylaxis require rapid treatment.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 11 card(s) matched · Anaphylaxis urgency</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Allergic transfusion reaction treatment includes stopping transfusion and monitoring for progression.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier medium">medium</span><span class="tier borderline">borderline</span> 5 card(s) matched · Allergic reaction management</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Allergic transfusion reaction can be treated with diphenhydramine.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 8 card(s) matched · Allergic reaction antihistamine</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Allergic transfusion reaction may require oxygen for respiratory symptoms.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 10 card(s) matched · Allergic reaction oxygen</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Allergic transfusion reaction may be treated with hydrocortisone.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 5 card(s) matched · Allergic reaction steroid</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Anaphylaxis from transfusion may require epinephrine.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 14 card(s) matched · Anaphylaxis epinephrine</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">TACO is cardiogenic pulmonary edema due to volume overload (hypervolemia).</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 6 card(s) matched · TACO definition</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">TACO presents with systolic hypertension, dyspnea, hypoxemia, tachycardia, and crackles.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 3 card(s) matched · TACO presentation</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">TACO risk factors include diseases that increase blood volume such as liver, heart, or kidney failure.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier medium">medium</span><span class="tier borderline">borderline</span> 11 card(s) matched · TACO risk factors</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">TACO risk factor includes receiving many transfusions.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 4 card(s) matched · TACO transfusion volume risk</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">TACO is managed similar to congestive heart failure.</div>
+              <div class="matches"><span class="tier medium">medium</span><span class="tier borderline">borderline</span> 7 card(s) matched · TACO management</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">TRALI is non-cardiogenic pulmonary edema presenting with acute respiratory distress, tachypnea, dyspnea, and hypotension.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 5 card(s) matched · TRALI definition presentation</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">TRALI can occur from previous transfusion or transplantation leading to donor sensitization.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 2 card(s) matched · TRALI donor sensitization</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">TRALI occurs when pre-existing patient pulmonary pathology causes neutrophils to accumulate in pulmonary microvasculature, then anti-neutrophil antibodies are transfused and react with recipient leukocytes.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 4 card(s) matched · TRALI pathophysiology</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Multiparous female donors have higher risk of TRALI for recipients.</div>
+              <div class="matches"><span class="tier high">high</span> 2 card(s) matched · TRALI donor risk</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">TRALI typically occurs from products containing plasma.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 5 card(s) matched · TRALI product association</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">TRALI treatment is supportive.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 3 card(s) matched · TRALI management</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">TA-GVHD occurs in immunocompetent hosts when donor T lymphocytes engraft and attack the host.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 6 card(s) matched · TA-GVHD pathophysiology</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">TA-GVHD presents with pancytopenia and multiorgan failure affecting skin, liver, and gut.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 6 card(s) matched · TA-GVHD presentation</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">TA-GVHD is usually fatal in more than 90% of cases.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier medium">medium</span><span class="tier borderline">borderline</span> 8 card(s) matched · TA-GVHD prognosis</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Most common causes of death in TA-GVHD are infections and hemorrhages.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 4 card(s) matched · TA-GVHD mortality causes</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">TA-GVHD is prevented by gamma irradiation of blood products.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 5 card(s) matched · TA-GVHD prevention</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Bacterial contamination incidence is higher with platelets than with RBCs.</div>
+              <div class="matches"> 0 card(s) matched · Bacterial contamination product risk</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Gram-negative bacteria (e.g., Yersinia and Pseudomonas) contaminate RBCs.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 1 card(s) matched · RBC bacterial contamination</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Gram-positive organisms (e.g., Staphylococcus) contaminate platelets.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 1 card(s) matched · Platelet bacterial contamination</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Septic transfusion reaction presents with fever, rigors, hypotension (septic shock), and can cause death.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 16 card(s) matched · Septic transfusion presentation</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Septic transfusion reaction management includes stopping transfusion, administering antibiotics, and culturing the blood product.</div>
+              <div class="matches"> 0 card(s) matched · Septic transfusion management</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Neonatal alloimmune thrombocytopenia (NAIT) is due to sensitization to platelet specific alloantigens, most commonly HPA-1a.</div>
+              <div class="matches"> 0 card(s) matched · NAIT etiology</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">NAIT is caused by placental transfer of maternal antibody.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 2 card(s) matched · NAIT mechanism</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Post-transfusion purpura (PTP) is due to sensitization to platelet specific alloantigens, most commonly HPA-1a.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 1 card(s) matched · PTP etiology</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Post-transfusion purpura most often occurs in previously non-transfused multiparous women.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 6 card(s) matched · PTP risk factors</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">In HDFN, first exposure to Rh antigen produces some IgG antibody but not high titers or high affinity.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier medium">medium</span><span class="tier borderline">borderline</span> 13 card(s) matched · HDFN first pregnancy response</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">In HDFN, second exposure to Rh antigen produces high titer, high affinity antibodies that cross the placenta and cause lysis of fetal RBCs.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier medium">medium</span><span class="tier borderline">borderline</span> 18 card(s) matched · HDFN second pregnancy response</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Rh immune globulin (RhIG) is anti-D antibody given to mothers to prevent HDFN.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 19 card(s) matched · RhIG definition</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">RhIG binds to fetal Rh-positive RBCs that leak into maternal circulation and inactivates them so the mother does not form antibody.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 12 card(s) matched · RhIG mechanism</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">HDFN can occur when an Rh-negative mother carries an Rh-positive fetus.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 21 card(s) matched · HDFN maternal-fetal incompatibility</div>
+            </div>
+        </div>
+        <div class="objective">
+          <h3>Objective 6</h3>
+          <div class="meta">8 covered, 15 uncovered</div>
+          
+            <div class="fact covered">
+              <div class="text">Blood donors must generally be in good health and feeling well.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 2 card(s) matched · Donor health requirement</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Blood donors must be at least 17 years old in most states.</div>
+              <div class="matches"> 0 card(s) matched · Donor age requirement</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Blood donors must be at least 110 pounds.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 2 card(s) matched · Donor weight requirement</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Blood donors must not have donated blood in the last 56 days.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 3 card(s) matched · Donor deferral interval</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Blood donors are generally temporarily excluded for recent infection, fever, travel to endemic disease areas, certain drugs (e.g., teratogens), and illicit drug use.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 5 card(s) matched · Donor temporary exclusions</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Hepatitis B transfusion-transmitted disease occurs in less than 1/800,000 transfusions.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 10 card(s) matched · Hepatitis B transmission risk</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Hepatitis C transfusion-transmitted disease occurs in less than 1/1,000,000 transfusions.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 8 card(s) matched · Hepatitis C transmission risk</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">HIV transfusion-transmitted disease occurs in less than 1/1,000,000 transfusions.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 7 card(s) matched · HIV transmission risk</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">HTLV I and II transfusion-transmitted disease occurs in less than 1/250,000 transfusions.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 9 card(s) matched · HTLV transmission risk</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Syphilis has had no transfusion-transmitted cases in over 40 years.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 7 card(s) matched · Syphilis transmission absence</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">T. cruzi (Chagas disease) occurs in approximately 1/200,000 transfusions in endemic areas with screening, with approximately 20 cases in the US in the past 20 years.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 10 card(s) matched · Chagas disease transmission</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Babesia transfusion-transmitted disease occurs in less than 1/100,000 transfusions from 2011-2015.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 6 card(s) matched · Babesia transmission risk</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">West Nile virus transfusion-transmitted disease occurred in 1 per 35 million donations from 2003-2016.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 10 card(s) matched · West Nile transmission risk</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Zika virus had no transfusion-transmitted cases from 2016-2019, with few cases worldwide.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 11 card(s) matched · Zika virus transmission absence</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Donor screening for Hepatitis B includes HBsAg, Anti-HBc, and HBV DNA tests.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 14 card(s) matched · Hepatitis B donor screening</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Donor screening for Hepatitis C includes Anti-HCV and HCV DNA tests.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 3 card(s) matched · Hepatitis C donor screening</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Donor screening for HIV includes Anti-HIV 1/2 and HIV-1 RNA tests.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 7 card(s) matched · HIV donor screening</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Donor screening for HTLV includes Anti-HTLV I/II test.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 6 card(s) matched · HTLV donor screening</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Donor screening for syphilis includes RPR or IgG to T. pallidum.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 6 card(s) matched · Syphilis donor screening</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Donor screening for West Nile virus includes WNV RNA test.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 8 card(s) matched · West Nile donor screening</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Donor screening for Chagas disease includes IgG to T. cruzi test.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 7 card(s) matched · Chagas donor screening</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Donor screening for Babesia includes Babesia antibodies test.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 8 card(s) matched · Babesia donor screening</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Donor screening for Zika virus includes Zika virus RNA test.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 7 card(s) matched · Zika donor screening</div>
+            </div>
+        </div>
+
+</div></body></html>

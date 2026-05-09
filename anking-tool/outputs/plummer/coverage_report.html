@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>AnKing Coverage: Plummer Hematopoiesis</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+         background: #0f1117; color: #e8eaf0; margin: 0; padding: 40px 24px; }
+  .container { max-width: 980px; margin: 0 auto; }
+  h1 { margin: 0 0 8px; font-size: 28px; font-weight: 600; }
+  .subtitle { color: #9ba8c8; margin-bottom: 32px; font-size: 14px; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 32px; }
+  .stat { background: #1a1d27; border: 1px solid #2a2d3a; border-radius: 12px; padding: 16px 20px; }
+  .stat .label { font-size: 11px; color: #7b8cde; text-transform: uppercase; letter-spacing: 0.08em; font-weight: 600; }
+  .stat .value { font-size: 28px; font-weight: 600; margin-top: 6px; }
+  .stat .value.warn { color: #ffb86c; }
+  .stat .value.ok   { color: #6eb5ff; }
+  .progress-wrap { margin: 16px 0 32px; }
+  .progress { height: 8px; background: #1a1d27; border-radius: 4px; overflow: hidden; }
+  .progress > div { height: 100%; background: #6eb5ff; }
+  .objective { background: #1a1d27; border: 1px solid #2a2d3a; border-radius: 12px;
+                padding: 18px 22px; margin-bottom: 12px; }
+  .objective h3 { margin: 0 0 8px; font-size: 15px; font-weight: 500; }
+  .objective .meta { font-size: 13px; color: #9ba8c8; }
+  .fact { padding: 12px 16px; margin: 8px 0; border-left: 3px solid #2a2d3a; background: #14171f; border-radius: 0 8px 8px 0; }
+  .fact.uncovered { border-left-color: #ffb86c; }
+  .fact.covered { border-left-color: #6eb5ff; }
+  .fact .text { font-size: 14px; line-height: 1.55; }
+  .fact .matches { font-size: 12px; color: #9ba8c8; margin-top: 6px; }
+  .tier { display: inline-block; font-size: 10px; padding: 2px 8px; border-radius: 10px;
+           font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; margin-right: 4px; }
+  .tier.high { background: rgba(110,181,255,0.15); color: #6eb5ff; }
+  .tier.medium { background: rgba(123,140,222,0.15); color: #7b8cde; }
+  .tier.borderline { background: rgba(255,184,108,0.15); color: #ffb86c; }
+</style></head><body><div class="container">
+<h1>AnKing Coverage: Plummer Hematopoiesis</h1>
+<div class="subtitle">62% of testable facts covered by AnKing</div>
+
+<div class="stats">
+  <div class="stat"><div class="label">Facts extracted</div><div class="value">154</div></div>
+  <div class="stat"><div class="label">Coverage</div><div class="value ok">62%</div></div>
+  <div class="stat"><div class="label">Cards matched</div><div class="value">1087</div></div>
+  <div class="stat"><div class="label">Gaps to fill</div><div class="value warn">58</div></div>
+</div>
+
+<div class="progress-wrap">
+  <div class="progress"><div style="width: 62%"></div></div>
+</div>
+
+
+        <div class="objective">
+          <h3>Other</h3>
+          <div class="meta">38 covered, 11 uncovered</div>
+          
+            <div class="fact uncovered">
+              <div class="text">Blasts of any type (myeloblast, lymphoblast, megakaryoblast, proerythroblast) look similar under the microscope without CD stains.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 6 card(s) matched · Blast cell similarity</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">CD stains by flow cytometry are helpful in distinguishing the type of blast cell.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 9 card(s) matched · Blast identification by CD markers</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">In acute cholecystitis, neutrophils are the white blood cell line most likely to be elevated.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier medium">medium</span><span class="tier borderline">borderline</span> 6 card(s) matched · Neutrophilia in infection</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">An elevated white blood count can represent infection, inflammation, or stress.</div>
+              <div class="matches"><span class="tier medium">medium</span><span class="tier borderline">borderline</span> 8 card(s) matched · Causes of leukocytosis</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Bleeding gums in a patient with thrombocytopenia (platelet count 12,000) are caused by the low platelet count.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 17 card(s) matched · Thrombocytopenia bleeding</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">A high white blood cell count with 44% blasts indicates leukemia, where the blasts are immature and cannot fight infections.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 6 card(s) matched · Blasts do not fight infection</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">When blasts and white cells take over the marrow, there is no room for platelets or erythroid precursors, leading to anemia and thrombocytopenia.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier medium">medium</span><span class="tier borderline">borderline</span> 12 card(s) matched · Marrow replacement by blasts</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Eosinophils are elevated in allergic conditions and hypersensitivity reactions.</div>
+              <div class="matches"><span class="tier medium">medium</span><span class="tier borderline">borderline</span> 11 card(s) matched · Eosinophilia in allergy</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Mast cells, basophils, and plasma cells producing IgE are associated with allergic reactions.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 11 card(s) matched · Cells in allergic reactions</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Normal RBC count is 4.5-5.9 million/mm3 in males and 4.0-5.2 million/mm3 in females.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 2 card(s) matched · Normal RBC count</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Normal hematocrit is 41-53% in males and 36-46% in females.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 3 card(s) matched · Normal hematocrit</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Normal hemoglobin is 13.5-17.5 g/dL in males and 12.0-16.0 g/dL in females.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 7 card(s) matched · Normal hemoglobin</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Normal mean corpuscular volume (MCV) is 80-100 micrometers cubed.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier medium">medium</span> 4 card(s) matched · Normal MCV</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Normal mean corpuscular hemoglobin (MCH) is 26.0-34.0 pg/cell.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 3 card(s) matched · Normal MCH</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Normal mean corpuscular hemoglobin concentration (MCHC) is 31.0-37.0 g/dL.</div>
+              <div class="matches"><span class="tier high">high</span> 1 card(s) matched · Normal MCHC</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Normal platelet count is 150,000-350,000/mm3.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 17 card(s) matched · Normal platelet count</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Normal leukocyte count is 4,500-11,000/mm3.</div>
+              <div class="matches"><span class="tier high">high</span> 3 card(s) matched · Normal WBC count</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Normal segmented neutrophils are 40-70% of leukocytes.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 5 card(s) matched · Normal neutrophil percentage</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Normal bands are 0-10% of leukocytes.</div>
+              <div class="matches"> 0 card(s) matched · Normal band percentage</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Normal eosinophils are 0-8% of leukocytes.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 4 card(s) matched · Normal eosinophil percentage</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Normal basophils are 0-3% of leukocytes.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 1 card(s) matched · Normal basophil percentage</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Normal lymphocytes are 22-44% of leukocytes.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 3 card(s) matched · Normal lymphocyte percentage</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Normal monocytes are 4-11% of leukocytes.</div>
+              <div class="matches"> 0 card(s) matched · Normal monocyte percentage</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Anemia is any condition where the number of RBCs, hemoglobin, or hematocrit are decreased.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 17 card(s) matched · Anemia definition</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Polycythemia is an increase in the total number of RBCs in peripheral blood.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier medium">medium</span><span class="tier borderline">borderline</span> 9 card(s) matched · Polycythemia definition</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Thrombocytopenia is an abnormally low platelet count in peripheral blood.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 13 card(s) matched · Thrombocytopenia definition</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Thrombocytosis is an increase in the number of platelets in peripheral blood.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 5 card(s) matched · Thrombocytosis definition</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Monocytosis is an increased number of monocytes in peripheral blood.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 7 card(s) matched · Monocytosis definition</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Eosinophilia is an increased number of eosinophils in peripheral blood.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 13 card(s) matched · Eosinophilia definition</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Leukopenia is a total number of leukocytes in peripheral blood less than normal.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 6 card(s) matched · Leukopenia definition</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Leukocytosis is a total number of leukocytes in peripheral blood greater than normal.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 7 card(s) matched · Leukocytosis definition</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Neutropenia is an abnormally small number of neutrophils in peripheral blood.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 14 card(s) matched · Neutropenia definition</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Neutrophilia is an increased number of neutrophils in peripheral blood.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 11 card(s) matched · Neutrophilia definition</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Lymphopenia is a reduction, relative or absolute, in the number of lymphocytes in peripheral blood.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 9 card(s) matched · Lymphopenia definition</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Lymphocytosis is an increase, actual or relative, in the number of lymphocytes in peripheral blood.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 7 card(s) matched · Lymphocytosis definition</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Hemoglobin is the red respiratory protein of RBCs that carries oxygen from lungs to tissue.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 10 card(s) matched · Hemoglobin definition</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Hematocrit is the percentage of the volume of a blood sample occupied by cells.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 15 card(s) matched · Hematocrit definition</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Mean corpuscular volume is the average volume of RBCs.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 4 card(s) matched · MCV definition</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Mean corpuscular hemoglobin is the hemoglobin content of the average RBC.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 2 card(s) matched · MCH definition</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Mean corpuscular hemoglobin concentration is the average hemoglobin concentration in a given volume of packed red blood cells.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 3 card(s) matched · MCHC definition</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Neutrophil is also called polymorphonuclear cell (PMN).</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 11 card(s) matched · Neutrophil terminology</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">A bone marrow with a white blood cell count of 194,000 with 44% blasts indicates leukemia.</div>
+              <div class="matches"><span class="tier medium">medium</span><span class="tier borderline">borderline</span> 6 card(s) matched · Leukemia diagnosis blasts</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Blasts should not be present in peripheral blood under normal circumstances.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 2 card(s) matched · Blasts absent in normal blood</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Gingival hyperplasia can be seen in patients with leukemia.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 7 card(s) matched · Gingival hyperplasia leukemia</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Splenomegaly (palpable spleen) is abnormal and can indicate hematologic disease.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 13 card(s) matched · Splenomegaly significance</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Mature neutrophils, not blasts, are needed to fight bacterial infections effectively.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 12 card(s) matched · Mature neutrophils fight infection</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">A 5-year-old with lymphocytosis, 30% blasts, anemia, bone pain, and hepatosplenomegaly likely has acute lymphoblastic leukemia (ALL).</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 13 card(s) matched · Pediatric ALL presentation</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Bone pain in leukemia is caused by marrow expansion from proliferating malignant cells.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 5 card(s) matched · Bone pain leukemia mechanism</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Hypercellular marrow in a child with blasts indicates marrow replacement by leukemic cells, not trilineage maturation.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 11 card(s) matched · Leukemia marrow hypercellularity</div>
+            </div>
+        </div>
+        <div class="objective">
+          <h3>Objective 1</h3>
+          <div class="meta">15 covered, 16 uncovered</div>
+          
+            <div class="fact covered">
+              <div class="text">In the fetus, hematopoiesis begins in the yolk sac at the 3rd week of gestation with formation of blood islands.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 4 card(s) matched · Fetal hematopoiesis location</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">After the yolk sac phase, hematopoiesis shifts to the hepatic phase in the fetal liver, mostly producing erythropoiesis.</div>
+              <div class="matches"><span class="tier high">high</span> 4 card(s) matched · Fetal hepatic hematopoiesis</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Bone marrow begins hematopoiesis in the fetus during the 2nd trimester.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 8 card(s) matched · Fetal bone marrow hematopoiesis</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">In infants, hematopoiesis occurs in the bone marrow of all bones.</div>
+              <div class="matches"> 0 card(s) matched · Infant hematopoiesis location</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">In adults, hematopoiesis occurs mostly in flat bones and the proximal femur.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 4 card(s) matched · Adult hematopoiesis location</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Red bone marrow is highly vascular and composed of stroma, irregular sinusoids, and hematopoietic stem cells.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 4 card(s) matched · Red bone marrow composition</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Red bone marrow is the site of blood cell formation.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 16 card(s) matched · Red bone marrow function</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Yellow bone marrow is filled with adipocytes and is located in long bones of adults.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 12 card(s) matched · Yellow bone marrow composition</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">In newborns, all bone marrow is red and active in blood cell production.</div>
+              <div class="matches"> 0 card(s) matched · Newborn bone marrow</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">As a child grows, most red bone marrow converts to yellow bone marrow.</div>
+              <div class="matches"> 0 card(s) matched · Bone marrow conversion</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Red bone marrow is also called medulla ossium rubra.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 20 card(s) matched · Red bone marrow terminology</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Yellow bone marrow is also called medulla ossium flava.</div>
+              <div class="matches"> 0 card(s) matched · Yellow bone marrow terminology</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Red bone marrow produces RBCs, WBCs, and platelets.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 6 card(s) matched · Red bone marrow products</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Yellow bone marrow produces fat cells, cartilage, and bones, and stores fat.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 4 card(s) matched · Yellow bone marrow function</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Red bone marrow is present at the ends of long bones such as shoulder blades, ribs, skull, and spine.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 15 card(s) matched · Red bone marrow distribution</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Yellow bone marrow is present in the marrow cavity of most long human bones.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 1 card(s) matched · Yellow bone marrow location</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Normal bone marrow consists of three cell lines: myeloid, erythroid, and megakaryocytic lines, known as trilineage maturation.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 11 card(s) matched · Trilineage bone marrow</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Bone marrow cellularity changes with age and is estimated by the formula: 100 minus age plus or minus 10%.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 8 card(s) matched · Bone marrow cellularity formula</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Hypercellular bone marrow has too many cells with little to no visible fat.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 9 card(s) matched · Hypercellular bone marrow</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Hypocellular bone marrow has too much fat and not enough hematopoietic cells.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 6 card(s) matched · Hypocellular bone marrow</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Aplastic bone marrow has very few cells except for fat.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 12 card(s) matched · Aplastic bone marrow</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">The monophyletic theory of hematopoiesis states that all blood cells arise from a common pluripotential stem cell.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 7 card(s) matched · Monophyletic theory hematopoiesis</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">The pluripotential stem cell gives rise to all other progenitor stem cells.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 5 card(s) matched · Pluripotential stem cell role</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Stem cells are defined by the presence of the CD34+ surface marker protein.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 8 card(s) matched · Stem cell CD34 marker</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Extramedullary hematopoiesis occurs when bone marrow cannot meet the demands for blood cell production.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 10 card(s) matched · Extramedullary hematopoiesis definition</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">In extramedullary hematopoiesis, the liver, spleen, and lymph nodes may resume their embryonic hematopoietic activity.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 3 card(s) matched · Extramedullary hematopoiesis sites</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Extramedullary hematopoiesis is observed in hemoglobinopathies, myeloproliferative disorders, neoplasms involving bone marrow, and other conditions.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 16 card(s) matched · Extramedullary hematopoiesis causes</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Bone marrow biopsy is often performed in the hip bone or sternum because those are the best areas to obtain red marrow.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 4 card(s) matched · Bone marrow biopsy sites</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Bone spicules appear as bright pink structures in bone marrow biopsy histology.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 10 card(s) matched · Bone spicules histology</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Fat appears as clear holes or vacuoles in bone marrow histology.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 8 card(s) matched · Fat in bone marrow histology</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Hypercellular bone marrow can be seen in leukemia or lymphoma.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 16 card(s) matched · Hypercellular marrow causes</div>
+            </div>
+        </div>
+        <div class="objective">
+          <h3>Objective 2</h3>
+          <div class="meta">15 covered, 8 uncovered</div>
+          
+            <div class="fact uncovered">
+              <div class="text">Progenitor stem cells are also called colony forming units (CFU).</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 6 card(s) matched · Progenitor stem cells terminology</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">The myeloid lineage CFU is CFU-GEMM, which differentiates into granulocytes, erythrocytes, megakaryocytes, and monocytes.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 4 card(s) matched · CFU-GEMM differentiation</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">CFU-GEMM differentiates into CFU-GM, CFU-E, CFU-Meg, CFU-Eo, and CFU-B.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 6 card(s) matched · CFU-GEMM progenitors</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">The lymphoid lineage CFU is CFU-L, which produces T-cells and B-cells.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 14 card(s) matched · Lymphoid CFU</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">CFU-E differentiates into erythrocytes (red blood cells).</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 2 card(s) matched · Erythroid CFU</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">CFU-Meg differentiates into megakaryocytes and platelets.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 4 card(s) matched · Megakaryocytic CFU</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">CFU-GM differentiates into granulocytes and monocytes.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 5 card(s) matched · Granulocyte-monocyte CFU</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">CFU-Eo differentiates into eosinophils.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 7 card(s) matched · Eosinophil CFU</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">CFU-B differentiates into basophils.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 6 card(s) matched · Basophil CFU</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Hematopoietic growth factors are cytokines that stimulate proliferation and differentiation of progenitor and precursor cells.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 4 card(s) matched · Hematopoietic growth factors</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Colony stimulating factors (CSF), interleukins, erythropoietin, and thrombopoietin are the three main types of hematopoietic growth factors.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 11 card(s) matched · Types of growth factors</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">GM-CSF promotes CFU-GM mitosis and differentiation and is produced by T cells and endothelial cells.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 5 card(s) matched · GM-CSF function</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">G-CSF promotes CFU-G mitosis and differentiation, facilitates neutrophil activity, and is produced by macrophages and endothelial cells.</div>
+              <div class="matches"> 0 card(s) matched · G-CSF function</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">M-CSF promotes CFU-M mitosis and differentiation and is produced by macrophages and endothelial cells.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 2 card(s) matched · M-CSF function</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">IL-1 promotes proliferation of pluripotent hematopoietic stem cells and is produced by macrophages and helper T-cells.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 5 card(s) matched · IL-1 function</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">IL-2 stimulates activated T and B cell mitosis and induces differentiation of NK cells, produced by helper T cells.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 6 card(s) matched · IL-2 function</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">IL-3 promotes proliferation of pluripotent hematopoietic stem cells and is produced by helper T cells.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 5 card(s) matched · IL-3 function</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">IL-4 stimulates B and T cell activation and development of mast cells and basophils, produced by helper T cells.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 12 card(s) matched · IL-4 function</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">IL-5 promotes CFU-Eo mitosis and activates eosinophils, produced by helper T cells.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 10 card(s) matched · IL-5 function</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">IL-6 promotes proliferation of pluripotent hematopoietic stem cells and is produced by macrophages, neutrophils, and endothelial cells.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier medium">medium</span><span class="tier borderline">borderline</span> 7 card(s) matched · IL-6 function</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Erythropoietin (EPO) stimulates CFU-E differentiation and is produced by peritubular endothelial cells of kidney capillaries.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 5 card(s) matched · Erythropoietin function source</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Thrombopoietin (TPO) stimulates CFU-Meg proliferation and differentiation and is produced by the kidney and liver.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 3 card(s) matched · Thrombopoietin function source</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Thrombopoietin is the hormone that regulates platelet production.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 25 card(s) matched · Platelet regulation hormone</div>
+            </div>
+        </div>
+        <div class="objective">
+          <h3>Objective 3</h3>
+          <div class="meta">14 covered, 8 uncovered</div>
+          
+            <div class="fact uncovered">
+              <div class="text">The myeloblast is the earliest recognizable neutrophil precursor in bone marrow, with a large spherical nucleus, 3-5 nucleoli, and basophilic cytoplasm.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 4 card(s) matched · Myeloblast morphology</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Promyelocytes have a large spherical nucleus with azurophilic (primary) granules, which are only made in promyelocytes.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 4 card(s) matched · Promyelocyte morphology</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">In myelocytes, the nucleus becomes more heterochromatic and indented, and specific (secondary) granules begin to form.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 2 card(s) matched · Myelocyte morphology</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">In metamyelocytes, the nucleus indentation deepens and becomes kidney-bean shaped, and many specific granules are present.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 2 card(s) matched · Metamyelocyte morphology</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">At the metamyelocyte stage, neutrophils, eosinophils, and basophils can be more definitely identified based on the presence of many specific granules.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 5 card(s) matched · Metamyelocyte differentiation</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">The band (stab) form has an elongated, horseshoe-shaped nucleus and precedes development of the first distinct nuclear lobe.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 5 card(s) matched · Band neutrophil morphology</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">When a neutrophil has 2 to 4 nuclear lobes, it is a mature neutrophil or PMN (polymorphonuclear neutrophil), also called a segmented neutrophil.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 6 card(s) matched · Mature neutrophil morphology</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Eosinophils develop through the stages: myeloblast, promyelocyte, eosinophilic myelocyte, eosinophilic metamyelocyte, and eosinophil.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 2 card(s) matched · Eosinophil development stages</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Basophils develop through the stages: myeloblast, promyelocyte, basophilic myelocyte, basophilic metamyelocyte, and basophil.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 7 card(s) matched · Basophil development stages</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Eosinophilic or basophilic precursors cannot be differentiated from neutrophilic precursors morphologically until late myelocyte or early metamyelocyte stage when specific granules appear.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 2 card(s) matched · Granulocyte differentiation timing</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Monocytes develop from monoblast to promonocyte to monocyte/macrophage.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 3 card(s) matched · Monocyte development stages</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Differentiation and growth of CFU-GM into monocytes is stimulated by GM-CSF, IL-3, and M-CSF.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 6 card(s) matched · Monocyte growth factors</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Precursors of monocytes in bone marrow are monoblasts and promonocytes.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 3 card(s) matched · Monocyte precursors</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Monocytes remain in circulation for approximately 16 hours before emigrating to tissues where they differentiate into macrophages.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 11 card(s) matched · Monocyte circulation time</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Mature monocytes enter the bloodstream, circulate for a few hours, and then enter tissues where they mature into macrophages or other phagocytic cells.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 22 card(s) matched · Monocyte-macrophage transition</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Lymphoblasts are the earliest precursors in lymphocyte development.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 8 card(s) matched · Lymphoblast definition</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Monocytes have a bigger cytoplasm, lack visible granules, and have a larger nucleus compared to neutrophil bands.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 2 card(s) matched · Monocyte vs band neutrophil</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Bands can be seen in peripheral blood during severe infections or severe granulocytic release.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 3 card(s) matched · Bands in peripheral blood</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Acute promyelocytic leukemia is associated with promyelocytes that have large, thick granules.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 8 card(s) matched · Acute promyelocytic leukemia</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Macrophages in tissues are also called histiocytes.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 8 card(s) matched · Macrophage terminology</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Langerhans histiocytes are macrophages in the skin.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 7 card(s) matched · Langerhans cells skin</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Kupffer cells are macrophages in the liver.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 4 card(s) matched · Kupffer cells liver</div>
+            </div>
+        </div>
+        <div class="objective">
+          <h3>Objective 4</h3>
+          <div class="meta">6 covered, 8 uncovered</div>
+          
+            <div class="fact covered">
+              <div class="text">Under the influence of erythropoietin, GM-CSF, IL-3, and IL-4, erythrocytes develop from CFU-GEMM into CFU-E.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 3 card(s) matched · Erythrocyte growth factors</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Erythrocyte development progresses: proerythroblast, basophilic erythroblast, polychromatophilic erythroblast, normoblast (orthochromatophilic erythroblast), reticulocyte, erythrocyte.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 5 card(s) matched · Erythrocyte development stages</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">The proerythroblast is a large cell with a large spherical nucleus, 1-2 nucleoli, and very basophilic (blue) cytoplasm due to free ribosomes.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 6 card(s) matched · Proerythroblast morphology</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">The basophilic erythroblast has a smaller nucleus and very basophilic cytoplasm; as hemoglobin accumulates, cytoplasm begins staining with eosin (pink).</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 4 card(s) matched · Basophilic erythroblast morphology</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">The polychromatophilic erythroblast has both basophilic and acidophilic (eosinophilic) cytoplasm color (grey/lilac), with a smaller, coarser nucleus.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 2 card(s) matched · Polychromatophilic erythroblast morphology</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">The normoblast (orthochromatophilic erythroblast) has a small, compact, densely stained nucleus and eosinophilic cytoplasm with lots of hemoglobin.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 2 card(s) matched · Normoblast morphology</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">The reticulocyte is formed after the nucleus is extruded from the normoblast and is ready to pass into blood sinusoids of marrow.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 6 card(s) matched · Reticulocyte formation</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Normally, reticulocytes should only be 1-2% in peripheral blood.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 14 card(s) matched · Normal reticulocyte count</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">The reticulocyte is also called a polychromatophilic erythrocyte.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 2 card(s) matched · Reticulocyte terminology</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">An elevated reticulocyte count means the bone marrow is producing and releasing many red blood cell precursors, often indicating bleeding or hemolysis.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 12 card(s) matched · Elevated reticulocyte count meaning</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Normal reticulocyte count is 0.5-2.5%.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 18 card(s) matched · Normal reticulocyte count</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Erythroid precursors in bone marrow appear as smaller, darker blue cells.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 4 card(s) matched · Erythroid precursors appearance</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">As red blood cell precursors mature, they get smaller and the nucleus gets smaller and more condensed.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 4 card(s) matched · RBC maturation size changes</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Erythroid hyperplasia in bone marrow occurs when there is increased demand for red blood cells, such as in hemolysis or bleeding.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 15 card(s) matched · Erythroid hyperplasia causes</div>
+            </div>
+        </div>
+        <div class="objective">
+          <h3>Objective 5</h3>
+          <div class="meta">8 covered, 7 uncovered</div>
+          
+            <div class="fact covered">
+              <div class="text">Platelets are small, anucleate cytoplasmic fragments derived from megakaryocytes.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 21 card(s) matched · Platelet structure</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Platelets have a lifespan of 10 days.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 10 card(s) matched · Platelet lifespan</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Platelets play a role in forming the primary hemostatic plug.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 25 card(s) matched · Platelet function hemostasis</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">CFU-GEMM differentiates into CFU-Meg under the influence of GM-CSF, IL-3, and thrombopoietin.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 4 card(s) matched · Megakaryocyte growth factors</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Platelet development progresses: megakaryoblast, pro-megakaryocyte, megakaryocyte, platelets.</div>
+              <div class="matches"><span class="tier high">high</span> 1 card(s) matched · Platelet development stages</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">The megakaryoblast is a large cell with a non-lobed nucleus.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 3 card(s) matched · Megakaryoblast morphology</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">The pro-megakaryocyte and megakaryocyte have a multilobulated nucleus and azurophilic granules.</div>
+              <div class="matches"> 0 card(s) matched · Megakaryocyte morphology</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Platelets derive from the megakaryocyte stage.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 23 card(s) matched · Platelet origin</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Platelets are produced in bone marrow from the same multipotential stem cell (CFU-GEMM) as erythroid and myeloid series.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 6 card(s) matched · Platelet stem cell origin</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Under stimulation by thrombopoietin, ploidy increases in the megakaryoblast before chromosomal replication ceases, eventually becoming a megakaryocyte.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 4 card(s) matched · Megakaryocyte ploidy</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">The megakaryocyte has a complex, multilobulated nucleus and scattered azurophilic granules.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 2 card(s) matched · Megakaryocyte features</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">On TEM, the peripheral cytoplasm of the megakaryocyte appears divided into small compartments by invagination of the plasma membrane, called platelet demarcation channels.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 2 card(s) matched · Platelet demarcation channels</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Megakaryocytes are the largest cells in the bone marrow and are easily recognizable.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 3 card(s) matched · Megakaryocyte size</div>
+            </div>
+            <div class="fact covered">
+              <div class="text">Platelets bud off from the periphery of the megakaryocyte as the granular cytoplasm fragments from separate demarcation regions.</div>
+              <div class="matches"><span class="tier high">high</span><span class="tier borderline">borderline</span> 2 card(s) matched · Platelet budding mechanism</div>
+            </div>
+            <div class="fact uncovered">
+              <div class="text">Megakaryocytes are easily identifiable in bone marrow histology due to their large size.</div>
+              <div class="matches"><span class="tier borderline">borderline</span> 4 card(s) matched · Megakaryocyte identification</div>
+            </div>
+        </div>
+
+</div></body></html>
